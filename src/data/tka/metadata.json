@@ -1,0 +1,88 @@
+{
+  "system": "MZKYZAK TKA CENTER",
+  "version": "2.0.0",
+  "description": "Sistem Tes Kemampuan Akademik (TKA) Berbasis Web & WhatsApp AIRich",
+  "lastUpdated": "2026-10-11T13:00:00.000Z",
+  "subjects": [
+    {
+      "id": "bindo",
+      "name": "Bahasa Indonesia",
+      "code": "BINDO",
+      "icon": "📖",
+      "color": "#e74c3c",
+      "category": "wajib",
+      "description": "Literasi bahasa, pemahaman teks, ejaan, sintaksis, dan penalaran wacana.",
+      "file": "bindo.json",
+      "defaultDurationMinutes": 90,
+      "defaultQuestionCount": 75
+    },
+    {
+      "id": "bing",
+      "name": "Bahasa Inggris",
+      "code": "BING",
+      "icon": "🌐",
+      "color": "#3498db",
+      "category": "wajib",
+      "description": "Reading comprehension, grammar, vocabulary, error recognition, and context clues.",
+      "file": "bing.json",
+      "defaultDurationMinutes": 90,
+      "defaultQuestionCount": 75
+    },
+    {
+      "id": "mtk",
+      "name": "Matematika",
+      "code": "MTK",
+      "icon": "📐",
+      "color": "#9b59b6",
+      "category": "wajib",
+      "description": "Aljabar, kalkulus dasar, geometri, statistika, dan pemecahan masalah numerik.",
+      "file": "mtk.json",
+      "defaultDurationMinutes": 90,
+      "defaultQuestionCount": 75
+    },
+    {
+      "id": "pplg",
+      "name": "PPLG",
+      "code": "PPLG",
+      "icon": "💻",
+      "color": "#27ae60",
+      "category": "pilihan",
+      "description": "Pengembangan Perangkat Lunak dan GIM — Logika pemrograman, algoritma, basis data, dan rekayasa perangkat lunak.",
+      "file": "pplg.json",
+      "defaultDurationMinutes": 90,
+      "defaultQuestionCount": 75
+    },
+    {
+      "id": "kik",
+      "name": "KIK",
+      "code": "KIK",
+      "icon": "🛡️",
+      "color": "#e67e22",
+      "category": "pilihan",
+      "description": "Kreatif Inovasi Kewirausahaan (PKK) — Perencanaan produksi, prototipe produk, manajemen mutu, biaya, pemasaran digital, dan HaKI.",
+      "file": "kik.json",
+      "defaultDurationMinutes": 90,
+      "defaultQuestionCount": 75
+    }
+  ],
+  "majors": [
+    {
+      "id": "pplg",
+      "name": "Pengembangan Perangkat Lunak dan GIM"
+    },
+    {
+      "id": "kik",
+      "name": "Kreatif Inovasi Kewirausahaan (PKK)"
+    }
+  ],
+  "status": {
+    "isBankReady": {
+      "bindo": true,
+      "bing": true,
+      "mtk": true,
+      "pplg": true,
+      "kik": true
+    },
+    "note": "Bank soal resmi Bahasa Indonesia (30 soal), Bahasa Inggris (50 soal), MTK (50 soal), PPLG (75 soal lengkap + 10 Pilar Kompetensi RPL Pusmendik), dan KIK/PKK (75 soal) siap aktif 100%."
+  }
+}

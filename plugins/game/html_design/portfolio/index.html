@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Taufiq Ikhsan Muzaky - Full Portfolio</title>
+  <link rel="icon" href="https://portfolio-mzkyzak.vercel.app/Profile.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #dc2626;
+      --primary-light: #ef4444;
+      --primary-glow: rgba(220, 38, 38, 0.55);
+      --accent-cyan: #06b6d4;
+      --accent-purple: #8b5cf6;
+      --bg: #030014;
+      --card-bg: rgba(6, 2, 28, 0.85);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text-muted: #94a3b8;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Ambient Glow Circles */
+    .glow-blob {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(100px);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .blob-1 {
+      top: -10vw;
+      left: 10vw;
+      width: 45vw;
+      height: 45vw;
+      background: radial-gradient(circle, rgba(139, 92, 246, 0.16) 0%, transparent 70%);
+    }
+    .blob-2 {
+      top: 40vh;
+      right: 5vw;
+      width: 40vw;
+      height: 40vw;
+      background: radial-gradient(circle, rgba(220, 38, 38, 0.14) 0%, transparent 70%);
+    }
+    .blob-3 {
+      bottom: -10vw;
+      left: 20vw;
+      width: 50vw;
+      height: 50vw;
+      background: radial-gradient(circle, rgba(6, 182, 212, 0.12) 0%, transparent 70%);
+    }
+
+    /* Top Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(3, 0, 20, 0.82);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 900;
+      font-size: 1.1rem;
+      letter-spacing: -0.5px;
+    }
+    .nav-brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 2px solid var(--primary);
+      object-fit: cover;
+    }
+    .nav-links {
+      display: none;
+      gap: 24px;
+      align-items: center;
+    }
+    @media (min-width: 860px) {
+      .nav-links { display: flex; }
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover {
+      color: #fff;
+    }
+    .btn-live-badge {
+      background: linear-gradient(135deg, rgba(220, 38, 38, 0.2), rgba(139, 92, 246, 0.2));
+      border: 1px solid rgba(220, 38, 38, 0.4);
+      color: #fff;
+      padding: 7px 18px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+    .btn-live-badge:hover {
+      background: var(--primary);
+      box-shadow: 0 0 20px var(--primary-glow);
+    }
+
+    /* Container Wrapper */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px 100px;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* ─── 1. HERO SECTION ─── */
+    .hero-section {
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      padding: 40px 0 80px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+      width: 100%;
+    }
+    @media (min-width: 992px) {
+      .hero-grid { grid-template-columns: 7fr 5fr; }
+    }
+    .hero-card {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(24px);
+      border: 1px solid var(--card-border);
+      border-radius: 2.5rem;
+      padding: 32px 24px;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+    }
+    @media (min-width: 768px) {
+      .hero-card { padding: 48px; }
+    }
+    .hello-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #ef4444;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.35em;
+      margin-bottom: 12px;
+    }
+    .hero-title {
+      font-size: 2.6rem;
+      font-weight: 900;
+      line-height: 1.1;
+      text-transform: uppercase;
+      letter-spacing: -1px;
+      margin-bottom: 14px;
+    }
+    @media (min-width: 768px) {
+      .hero-title { font-size: 3.8rem; }
+    }
+    .title-grad-red {
+      background: linear-gradient(135deg, #ef4444, #f97316, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .title-grad-cyan {
+      background: linear-gradient(135deg, #06b6d4, #3b82f6, #a855f7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .rotating-word-box {
+      height: 42px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+    }
+    .rotating-word {
+      color: #ef4444;
+      font-weight: 900;
+      font-size: 1.6rem;
+      font-style: italic;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      animation: rotateWord 6s infinite;
+    }
+    @keyframes rotateWord {
+      0%, 28% { transform: translateY(0); opacity: 1; }
+      33%, 61% { transform: translateY(-40px); opacity: 1; }
+      66%, 95% { transform: translateY(-80px); opacity: 1; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+    .hero-desc {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 28px;
+      text-align: justify;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+    .btn-hero-primary {
+      background: linear-gradient(135deg, #dc2626, #2563eb);
+      color: #fff;
+      padding: 13px 28px;
+      border-radius: 1.2rem;
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(220, 38, 38, 0.35);
+      transition: all 0.25s;
+    }
+    .btn-hero-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(220, 38, 38, 0.5);
+    }
+    .btn-hero-secondary {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #fff;
+      padding: 13px 28px;
+      border-radius: 1.2rem;
+      font-size: 0.85rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      text-decoration: none;
+      transition: all 0.25s;
+    }
+    .btn-hero-secondary:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: translateY(-2px);
+    }
+    .hero-badges-title {
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: #94a3b8;
+      margin-bottom: 12px;
+    }
+    .badges-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .badge-pill {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #e2e8f0;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s;
+    }
+    .badge-pill:hover {
+      background: rgba(220, 38, 38, 0.15);
+      border-color: rgba(220, 38, 38, 0.4);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+    .hero-graphic-wrap {
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+    .hero-graphic {
+      width: 100%;
+      max-width: 440px;
+      border-radius: 2rem;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 25px 60px rgba(220, 38, 38, 0.25);
+      animation: floatGraphic 5s ease-in-out infinite;
+    }
+    @keyframes floatGraphic {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-16px); }
+    }
+
+    /* ─── SECTION COMMON HEADER ─── */
+    .section-wrap {
+      padding: 80px 0 40px;
+    }
+    .section-heading-box {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .section-tag {
+      color: #ef4444;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      display: block;
+    }
+    .section-main-title {
+      font-size: 2.6rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      font-style: italic;
+      letter-spacing: -1px;
+    }
+    @media (min-width: 768px) {
+      .section-main-title { font-size: 3.5rem; }
+    }
+    .section-bar {
+      width: 80px;
+      height: 6px;
+      background: var(--primary);
+      margin: 14px auto 0;
+      border-radius: 999px;
+      box-shadow: 0 0 20px var(--primary-glow);
+    }
+
+    /* ─── 2. ABOUT SECTION ─── */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    @media (min-width: 992px) {
+      .about-grid { grid-template-columns: 5fr 7fr; }
+    }
+    .polaroid-box {
+      background: #ffffff;
+      padding: 14px 14px 38px;
+      border-radius: 6px;
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.7);
+      width: 100%;
+      max-width: 290px;
+      margin: 0 auto 30px;
+      transform: rotate(-3deg);
+      transition: transform 0.3s ease;
+    }
+    .polaroid-box:hover {
+      transform: rotate(0deg) scale(1.04);
+    }
+    .polaroid-img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+      border: 1px solid #e2e8f0;
+    }
+    .polaroid-label {
+      color: #0f172a;
+      font-weight: 900;
+      text-align: center;
+      margin-top: 14px;
+      font-family: monospace;
+      font-size: 0.95rem;
+      letter-spacing: 0.2em;
+    }
+    .about-stats-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      max-width: 380px;
+      margin: 0 auto;
+    }
+    .about-stat-pill {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--card-border);
+      border-radius: 1.2rem;
+      padding: 16px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+    .stat-pill-label {
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: #64748b;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: 4px;
+    }
+    .stat-pill-val {
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: #fff;
+    }
+    .about-content-card {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--card-border);
+      border-radius: 2.5rem;
+      padding: 36px 28px;
+    }
+    @media (min-width: 768px) {
+      .about-content-card { padding: 48px; }
+    }
+    .about-intro-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: #f8fafc;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .about-body-text {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      line-height: 1.8;
+      margin-bottom: 28px;
+      text-align: justify;
+    }
+
+    /* ─── 3. JOURNEY SECTION (TIMELINE) ─── */
+    .timeline-container {
+      position: relative;
+      max-width: 900px;
+      margin: 0 auto;
+      padding-left: 20px;
+    }
+    @media (min-width: 768px) {
+      .timeline-container {
+        padding-left: 0;
+      }
+      .timeline-container::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 3px;
+        background: linear-gradient(to bottom, #ef4444, #3b82f6, #10b981);
+        border-radius: 999px;
+      }
+    }
+    .timeline-item {
+      position: relative;
+      margin-bottom: 50px;
+    }
+    @media (min-width: 768px) {
+      .timeline-item {
+        width: 50%;
+      }
+      .timeline-item:nth-child(odd) {
+        left: 0;
+        padding-right: 40px;
+      }
+      .timeline-item:nth-child(even) {
+        left: 50%;
+        padding-left: 40px;
+      }
+    }
+    .timeline-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 1.8rem;
+      padding: 24px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s, border-color 0.3s;
+    }
+    .timeline-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(220, 38, 38, 0.4);
+    }
+    .timeline-date {
+      color: #ef4444;
+      font-weight: 900;
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      margin-bottom: 6px;
+    }
+    .timeline-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .timeline-desc {
+      color: #cbd5e1;
+      font-size: 0.88rem;
+      line-height: 1.6;
+      margin-bottom: 18px;
+    }
+    .timeline-photo-preview {
+      width: 100%;
+      height: 180px;
+      border-radius: 1.2rem;
+      overflow: hidden;
+      cursor: pointer;
+      position: relative;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .timeline-photo-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .timeline-photo-preview:hover img {
+      transform: scale(1.08);
+    }
+    .photo-overlay-tag {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(0, 0, 0, 0.75);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(8px);
+    }
+
+    /* ─── 4. PORTFOLIO TABS SECTION ─── */
+    .tabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 45px;
+      padding: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 2rem;
+      border: 1px solid var(--card-border);
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      padding: 10px 22px;
+      border-radius: 1.5rem;
+      font-size: 0.75rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      cursor: pointer;
+      transition: all 0.25s;
+    }
+    .tab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 6px 20px var(--primary-glow);
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+    @media (min-width: 768px) {
+      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .project-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 2rem;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+    .project-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(220, 38, 38, 0.5);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8), 0 0 25px rgba(220, 38, 38, 0.2);
+    }
+    .p-img-box {
+      width: 100%;
+      height: 220px;
+      background: #080320;
+      overflow: hidden;
+    }
+    .p-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .project-card:hover .p-img-box img {
+      transform: scale(1.06);
+    }
+    .p-body {
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .p-sub {
+      color: #ef4444;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: 6px;
+    }
+    .p-title {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .p-desc {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      flex: 1;
+    }
+    .p-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .p-btn-view {
+      background: rgba(220, 38, 38, 0.15);
+      color: #ff8080;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .project-card:hover .p-btn-view {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Certificates Grid */
+    .certs-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 640px) {
+      .certs-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 1024px) {
+      .certs-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .cert-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 1.4rem;
+      overflow: hidden;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .cert-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(139, 92, 246, 0.5);
+    }
+    .cert-img-box {
+      width: 100%;
+      height: 170px;
+      overflow: hidden;
+      background: #090326;
+    }
+    .cert-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+    .cert-card:hover .cert-img-box img {
+      transform: scale(1.06);
+    }
+    .cert-body {
+      padding: 16px 18px;
+    }
+    .cert-issuer {
+      color: #a78bfa;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 4px;
+    }
+    .cert-title {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+    .cert-date {
+      color: var(--text-muted);
+      font-size: 0.75rem;
+    }
+
+    /* Tools & OS Grid */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    @media (min-width: 640px) {
+      .tools-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (min-width: 1024px) {
+      .tools-grid { grid-template-columns: repeat(6, 1fr); }
+    }
+    .tool-box {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--card-border);
+      border-radius: 1.2rem;
+      padding: 22px 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      transition: all 0.2s;
+    }
+    .tool-box:hover {
+      background: rgba(255, 255, 255, 0.07);
+      transform: translateY(-4px);
+    }
+    .tool-box img {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+    }
+    .tool-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      text-align: center;
+    }
+
+    /* ─── 5. CONTACT SECTION ─── */
+    .marquee-bar {
+      overflow: hidden;
+      white-space: nowrap;
+      background: rgba(220, 38, 38, 0.08);
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 12px 0;
+      margin-bottom: 50px;
+    }
+    .marquee-text {
+      display: inline-block;
+      animation: marquee 22s linear infinite;
+      color: rgba(255, 255, 255, 0.35);
+      font-size: 0.85rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.4em;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .contact-card {
+      background: rgba(255, 255, 255, 0.02);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--card-border);
+      border-radius: 2.5rem;
+      padding: 36px 24px;
+    }
+    @media (min-width: 768px) {
+      .contact-card { padding: 50px; }
+    }
+    .socials-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 640px) {
+      .socials-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 992px) {
+      .socials-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .social-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--card-border);
+      border-radius: 1.2rem;
+      padding: 16px 20px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.95rem;
+      transition: all 0.25s;
+    }
+    .social-item:hover {
+      background: rgba(220, 38, 38, 0.15);
+      border-color: rgba(220, 38, 38, 0.4);
+      transform: translateY(-3px);
+    }
+    .social-item img {
+      width: 28px;
+      height: 28px;
+      object-fit: contain;
+    }
+
+    /* ─── 6. FOOTER ─── */
+    footer {
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 40px 20px;
+      text-align: center;
+      color: #64748b;
+      font-size: 0.85rem;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* ─── MODAL SLIDER & LIGHTBOX ─── */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.88);
+      backdrop-filter: blur(14px);
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal-box {
+      background: #060120;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 2rem;
+      max-width: 760px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+    }
+    .modal-close-btn {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.15);
+      border: none;
+      color: #fff;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.1rem;
+      z-index: 20;
+    }
+    .slider-wrap {
+      position: relative;
+      width: 100%;
+      height: 320px;
+      background: #000;
+    }
+    .slider-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .slide-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0, 0, 0, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .arrow-left { left: 14px; }
+    .arrow-right { right: 14px; }
+    .slide-counter {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0, 0, 0, 0.7);
+      color: #fff;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 800;
+    }
+    .modal-body {
+      padding: 28px;
+    }
+    .modal-tag {
+      color: #ef4444;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .modal-head {
+      font-size: 1.6rem;
+      font-weight: 900;
+      margin-bottom: 14px;
+    }
+    .modal-text {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 24px;
+      white-space: pre-line;
+    }
+    .btn-modal-github {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #dc2626, #b91c1c);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      box-shadow: 0 8px 25px rgba(220, 38, 38, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="glow-blob blob-1"></div>
+  <div class="glow-blob blob-2"></div>
+  <div class="glow-blob blob-3"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="#home" class="nav-brand">
+      <img src="https://portfolio-mzkyzak.vercel.app/Profile.jpg" alt="Profile">
+      <span>MZKYZAK</span>
+    </a>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#journey">Journey</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="https://portfolio-mzkyzak.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live-badge">
+      Live Vercel ↗
+    </a>
+  </nav>
+
+  <div class="container">
+
+    <!-- ─── 1. HERO SECTION ─── -->
+    <section id="home" class="hero-section">
+      <div class="hero-grid">
+        <div class="hero-card">
+          <div class="hello-tag">✦ Hello, I am</div>
+          <h1 class="hero-title">
+            <span class="title-grad-red">Taufiq Ikhsan</span><br>
+            <span class="title-grad-cyan">Muzaky</span>
+          </h1>
+
+          <div class="rotating-word-box">
+            <div class="rotating-word">Kreatif &bull; Inovatif &bull; Usaha</div>
+          </div>
+
+          <p class="hero-desc">
+            Kepribadian saya terbentuk melalui kegiatan yang melatih kedisiplinan, kerja sama tim, tanggung jawab, kepemimpinan, serta kepedulian sosial. Saya menciptakan dan mengembangkan website, game, serta aplikasi untuk membangun solusi digital yang fungsional dan ramah pengguna.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn-hero-primary">Lihat Portfolio ❯</a>
+            <a href="#about" class="btn-hero-secondary">Tentang Saya 👤</a>
+          </div>
+
+          <div class="hero-badges-title">WEBSITE MY TAUFIQ IKHSAN MUZAKY</div>
+          <div class="badges-cloud">
+            <a href="https://portfolio-mzkyzak.vercel.app/pkl-dashboard" target="_blank" class="badge-pill">📊 Dashboard PKL (BPS)</a>
+            <a href="https://portfolio-mzkyzak.vercel.app/dashboard-statistik" target="_blank" class="badge-pill">📈 Dashboard Statistik</a>
+            <a href="https://portfolio-mzkyzak.vercel.app/study-assistant" target="_blank" class="badge-pill">✨ Study MZKYZAK AI</a>
+            <a href="https://portfolio-mzkyzak.vercel.app/link_download/index.html" target="_blank" class="badge-pill">📥 Video Downloader Sosmed</a>
+            <a href="https://portfolio-mzkyzak.vercel.app/birthday_3d/index.html" target="_blank" class="badge-pill">🎁 2026 Birthday 3D</a>
+            <a href="https://portfolio-mzkyzak.vercel.app/bithday_indonesia_81/index.html" target="_blank" class="badge-pill">❤️ Birthday Indonesia 81</a>
+            <a href="https://portfolio-mzkyzak.vercel.app/web_installer/index.html" target="_blank" class="badge-pill">📱 APK Store Installer</a>
+          </div>
+        </div>
+
+        <div class="hero-graphic-wrap">
+          <img src="https://portfolio-mzkyzak.vercel.app/website_mzkyzak.gif" alt="Development Graphics" class="hero-graphic">
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 2. ABOUT SECTION ─── -->
+    <section id="about" class="section-wrap">
+      <div class="section-heading-box">
+        <span class="section-tag">✦ TENTANG GUE</span>
+        <h2 class="section-main-title">About <span class="title-grad-red">Me</span></h2>
+        <div class="section-bar"></div>
+      </div>
+
+      <div class="about-grid">
+        <div>
+          <!-- Polaroid Photo -->
+          <div class="polaroid-box">
+            <img src="https://portfolio-mzkyzak.vercel.app/Profile.jpg" alt="Profile Zaky" class="polaroid-img">
+            <div class="polaroid-label">@mzkyzak</div>
+          </div>
+
+          <!-- Stats Grid -->
+          <div class="about-stats-row">
+            <div class="about-stat-pill">
+              <div class="stat-pill-label">Location</div>
+              <div class="stat-pill-val">Jakarta, ID</div>
+            </div>
+            <div class="about-stat-pill">
+              <div class="stat-pill-label">Education</div>
+              <div class="stat-pill-val">SMKN 2 JKT</div>
+            </div>
+            <div class="about-stat-pill">
+              <div class="stat-pill-label">Projects</div>
+              <div class="stat-pill-val" style="color:#ef4444;">21+</div>
+            </div>
+            <div class="about-stat-pill">
+              <div class="stat-pill-label">Certificates</div>
+              <div class="stat-pill-val" style="color:#06b6d4;">34+</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content-card">
+          <h3 class="about-intro-title">Perkenalkan, nama saya Taufiq Ikhsan Muzaky (Zaky)</h3>
+          <p class="about-body-text">
+            Saya adalah Seorang siswa Dari jurusan Rekayasa Perangkat Lunak Di sekolah Smkn 2 Jakarta Pusat karena saya memiliki minat dalam pengembangan aplikasi, game dan website. Dan Berpengalaman mengerjakan berbagai proyek sekolah dan mandiri, saya berfokus pada pembuatan solusi digital yang responsif, fungsional, dan ramah pengguna.
+          </p>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+            <a href="https://portfolio-mzkyzak.vercel.app/CV_Taufiq_ikhsan_muzaky.pdf" target="_blank" class="btn-hero-primary" style="padding:11px 22px; font-size:0.8rem;">
+              Download CV 📥
+            </a>
+            <a href="https://portfolio-mzkyzak.vercel.app/study-assistant" target="_blank" class="btn-hero-secondary" style="padding:11px 22px; font-size:0.8rem; border-color:rgba(6,182,212,0.4); color:#38bdf8;">
+              MZKYZAK AI ✨
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 3. JOURNEY SECTION ─── -->
+    <section id="journey" class="section-wrap">
+      <div class="section-heading-box">
+        <span class="section-tag">✦ ALUR PERJALANAN</span>
+        <h2 class="section-main-title">My <span class="title-grad-red">Journey</span></h2>
+        <div class="section-bar"></div>
+      </div>
+
+      <div class="timeline-container">
+        
+          <div class="timeline-item">
+            <div class="timeline-card">
+              <div class="timeline-date">2021</div>
+              <h3 class="timeline-title">Masa Awal & Kompetisi</h3>
+              <p class="timeline-desc">Lomba Tingkat III (LT-III) adalah kompetisi regu Pramuka Penggalang yang diselenggarakan di tingkat Kwartir Ranting (Kecamatan Jakarta Utara). Peserta lomba ini merupakan regu-regu terbaik yang telah memenangkan seleksi di tingkat sekolah atau Gugusdepan.</p>
+              
+                <div class="timeline-photo-preview" onclick="openJourneyPhoto('https://portfolio-mzkyzak.vercel.app/photo_smpn/LOMBA_LT3_pramuka2021/2021 november 20 (1).jpg', 'Masa Awal & Kompetisi')">
+                  <img src="https://portfolio-mzkyzak.vercel.app/photo_smpn/LOMBA_LT3_pramuka2021/2021 november 20 (1).jpg" alt="Masa Awal & Kompetisi" loading="lazy" onerror="this.src='https://portfolio-mzkyzak.vercel.app/antigravity.jpg'">
+                  <div class="photo-overlay-tag">🔍 Perbesar Foto</div>
+                </div>
+              
+            </div>
+          </div>
+        
+          <div class="timeline-item">
+            <div class="timeline-card">
+              <div class="timeline-date">2022</div>
+              <h3 class="timeline-title">Aktif Berorganisasi</h3>
+              <p class="timeline-desc">Tahun ini penuh dengan kegiatan organisasi. Turut serta dalam perayaan Hari Pramuka dan aktif dalam Latihan Gabungan Palang Merah Remaja (PMR), membangun jiwa kepemimpinan dan kerja sama tim.</p>
+              
+                <div class="timeline-photo-preview" onclick="openJourneyPhoto('https://portfolio-mzkyzak.vercel.app/photo_smpn/Hari_pramuka ke2022/AGUSTUS_19_2022 (1).jpg', 'Aktif Berorganisasi')">
+                  <img src="https://portfolio-mzkyzak.vercel.app/photo_smpn/Hari_pramuka ke2022/AGUSTUS_19_2022 (1).jpg" alt="Aktif Berorganisasi" loading="lazy" onerror="this.src='https://portfolio-mzkyzak.vercel.app/antigravity.jpg'">
+                  <div class="photo-overlay-tag">🔍 Perbesar Foto</div>
+                </div>
+              
+            </div>
+          </div>
+        
+          <div class="timeline-item">
+            <div class="timeline-card">
+              <div class="timeline-date">2023</div>
+              <h3 class="timeline-title">Pengembangan Diri & Ujian</h3>
+              <p class="timeline-desc">Tahun yang sibuk dengan berbagai ujian dan demonstrasi keterampilan. Mulai dari Demos Pramuka, menghadapi Ujian PMR, hingga mengikuti Perjusa (Perkemahan Jumat Sabtu) PMR.</p>
+              
+                <div class="timeline-photo-preview" onclick="openJourneyPhoto('https://portfolio-mzkyzak.vercel.app/photo_smpn/demos_pramuka2023/jul 10 2023 (1).jpg', 'Pengembangan Diri & Ujian')">
+                  <img src="https://portfolio-mzkyzak.vercel.app/photo_smpn/demos_pramuka2023/jul 10 2023 (1).jpg" alt="Pengembangan Diri & Ujian" loading="lazy" onerror="this.src='https://portfolio-mzkyzak.vercel.app/antigravity.jpg'">
+                  <div class="photo-overlay-tag">🔍 Perbesar Foto</div>
+                </div>
+              
+            </div>
+          </div>
+        
+          <div class="timeline-item">
+            <div class="timeline-card">
+              <div class="timeline-date">2024</div>
+              <h3 class="timeline-title">kelulusan smpn</h3>
+              <p class="timeline-desc"> mulai Menjalani berbagai kegiatan di bulan Maret, Mei, dan Juni sebagai bentuk penyelesaian masa SMP dan persiapan menuju jenjang pendidikan selanjutnya.</p>
+              
+                <div class="timeline-photo-preview" onclick="openJourneyPhoto('https://portfolio-mzkyzak.vercel.app/photo_smpn/2024-05/photo_1_2026-06-30_13-59-16.jpg', 'kelulusan smpn')">
+                  <img src="https://portfolio-mzkyzak.vercel.app/photo_smpn/2024-05/photo_1_2026-06-30_13-59-16.jpg" alt="kelulusan smpn" loading="lazy" onerror="this.src='https://portfolio-mzkyzak.vercel.app/antigravity.jpg'">
+                  <div class="photo-overlay-tag">🔍 Perbesar Foto</div>
+                </div>
+              
+            </div>
+          </div>
+        
+          <div class="timeline-item">
+            <div class="timeline-card">
+              <div class="timeline-date">2024–2027</div>
+              <h3 class="timeline-title">SMKN 2 Jakarta RPL 1 — Memory Journey 2024–2027</h3>
+              <p class="timeline-desc">Work in Progress — Sebuah website galeri 3D interaktif yang mendokumentasikan seluruh perjalanan siswa RPL 1 SMKN 2 Jakarta dari tahun 2024 hingga 2027. Proyek ini akan menghadirkan timeline sinematik, dokumentasi foto dan video, motivation, pesan & kesan, hingga portal penutup sebagai arsip digital angkatan.</p>
+              
+                <div class="timeline-photo-preview" onclick="openJourneyPhoto('https://portfolio-mzkyzak.vercel.app/web_3d_perpisahan.jpeg', 'SMKN 2 Jakarta RPL 1 — Memory Journey 2024–2027')">
+                  <img src="https://portfolio-mzkyzak.vercel.app/web_3d_perpisahan.jpeg" alt="SMKN 2 Jakarta RPL 1 — Memory Journey 2024–2027" loading="lazy" onerror="this.src='https://portfolio-mzkyzak.vercel.app/antigravity.jpg'">
+                  <div class="photo-overlay-tag">🔍 Perbesar Foto</div>
+                </div>
+              
+            </div>
+          </div>
+        
+      </div>
+    </section>
+
+    <!-- ─── 4. PORTFOLIO TABS SECTION ─── -->
+    <section id="portfolio" class="section-wrap">
+      <div class="section-heading-box">
+        <span class="section-tag">✦ KARYA & PROYEK</span>
+        <h2 class="section-main-title">Portfolio</h2>
+        <div class="section-bar"></div>
+      </div>
+
+      <!-- TABS BAR -->
+      <div class="tabs-bar">
+        <button class="tab-btn active" onclick="switchTab('projects', this)">Projects (21)</button>
+        <button class="tab-btn" onclick="switchTab('certificates', this)">Certificates (34)</button>
+        <button class="tab-btn" onclick="switchTab('tech', this)">Tech (29)</button>
+        <button class="tab-btn" onclick="switchTab('design', this)">Design (5)</button>
+        <button class="tab-btn" onclick="switchTab('os', this)">OS (4)</button>
+      </div>
+
+      <!-- TAB CONTENT: PROJECTS -->
+      <div id="tab-projects" class="tab-pane">
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+
+      <!-- TAB CONTENT: CERTIFICATES -->
+      <div id="tab-certificates" class="tab-pane" style="display:none;">
+        <div class="certs-grid" id="certsGrid"></div>
+      </div>
+
+      <!-- TAB CONTENT: TECH -->
+      <div id="tab-tech" class="tab-pane" style="display:none;">
+        <div class="tools-grid" id="techGrid"></div>
+      </div>
+
+      <!-- TAB CONTENT: DESIGN -->
+      <div id="tab-design" class="tab-pane" style="display:none;">
+        <div class="tools-grid" id="designGrid"></div>
+      </div>
+
+      <!-- TAB CONTENT: OS -->
+      <div id="tab-os" class="tab-pane" style="display:none;">
+        <div class="tools-grid" id="osGrid"></div>
+      </div>
+    </section>
+
+    <!-- ─── 5. CONTACT SECTION ─── -->
+    <section id="contact" class="section-wrap">
+      <div class="marquee-bar">
+        <div class="marquee-text">
+          MARI &bull; KITA &bull; BERKOLABORASI &bull; TERBUKA UNTUK PROYEK &bull; MARI &bull; KITA &bull; BERKOLABORASI &bull; TERBUKA UNTUK PROYEK &bull; MARI &bull; KITA &bull; BERKOLABORASI &bull; TERBUKA UNTUK PROYEK &bull;
+        </div>
+      </div>
+
+      <div class="section-heading-box">
+        <span class="section-tag">✦ HUBUNGI KAMI</span>
+        <h2 class="section-main-title">Contact <span class="title-grad-red">Me</span></h2>
+        <div class="section-bar"></div>
+      </div>
+
+      <div class="contact-card">
+        <p style="color:#cbd5e1; font-size:1.1rem; text-align:center; max-width:600px; margin:0 auto 36px;">
+          Ada yang ingin ditanyakan? Ingin diskusi proyek atau kolaborasi? Let's connect with me ❤️
+        </p>
+
+        <div class="socials-grid">
+          
+            <a href="https://www.linkedin.com/in/taufiq-ikhsan-muzaky-42ab26388" target="_blank" rel="noopener noreferrer" class="social-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" onerror="this.style.display='none'">
+              <span>LinkedIn</span>
+            </a>
+          
+            <a href="https://wa.me/6285810192529" target="_blank" rel="noopener noreferrer" class="social-item">
+              <img src="https://raw.githubusercontent.com/mzkyzak/assets/main/whatsapp-logo.svg" alt="WhatsApp" onerror="this.style.display='none'">
+              <span>WhatsApp</span>
+            </a>
+          
+            <a href="https://www.instagram.com/mzky_zak?igsh=eWN2cjlzeXhuMmR0" target="_blank" rel="noopener noreferrer" class="social-item">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram" onerror="this.style.display='none'">
+              <span>Instagram</span>
+            </a>
+          
+            <a href="https://github.com/mzkyzak" target="_blank" rel="noopener noreferrer" class="social-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" onerror="this.style.display='none'">
+              <span>GitHub</span>
+            </a>
+          
+            <a href="https://www.tiktok.com/@mzky896?_r=1&_t=ZS-94NhHqsvv1R" target="_blank" rel="noopener noreferrer" class="social-item">
+              <img src="https://raw.githubusercontent.com/mzkyzak/assets/main/tiktok-logo.svg" alt="TikTok" onerror="this.style.display='none'">
+              <span>TikTok</span>
+            </a>
+          
+            <a href="https://youtube.com/@muzaky_2023?si=oe32_JqtG5jXNakL" target="_blank" rel="noopener noreferrer" class="social-item">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/0/09/YouTube_full-color_icon_%282017%29.svg" alt="Youtube" onerror="this.style.display='none'">
+              <span>Youtube</span>
+            </a>
+          
+            <a href="/study-assistant" target="_blank" rel="noopener noreferrer" class="social-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/openai/openai-original.svg" alt="Study AI" onerror="this.style.display='none'">
+              <span>Study AI</span>
+            </a>
+          
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Taufiq Ikhsan Muzaky. Designed and Coded with ❤️ by Mzkyzak.</p>
+  </footer>
+
+  <!-- MODAL DETAIL -->
+  <div class="modal-overlay" id="commonModal" onclick="closeModalOnOverlay(event)">
+    <div class="modal-box">
+      <button class="modal-close-btn" onclick="closeModal()">✕</button>
+      <div class="slider-wrap" id="modalSliderWrap">
+        <img id="modalImg" src="" alt="Preview">
+        <button class="slide-arrow arrow-left" onclick="prevSlide(event)">❮</button>
+        <button class="slide-arrow arrow-right" onclick="nextSlide(event)">❯</button>
+        <div class="slide-counter" id="slideCounter">1 / 1</div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-tag" id="modalTag"></div>
+        <h3 class="modal-head" id="modalHead"></h3>
+        <p class="modal-text" id="modalText"></p>
+        <div id="modalBtnWrap"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const projectsList = [{"id":1,"title":"APP_DOS","subtitle":"Attack websites testing cyber","img":"https://portfolio-mzkyzak.vercel.app/app_dos 1.jpg","images":["https://portfolio-mzkyzak.vercel.app/app_dos 6.jpg","https://portfolio-mzkyzak.vercel.app/app_dos 3.jpg","https://portfolio-mzkyzak.vercel.app/app_dos 4.jpg","https://portfolio-mzkyzak.vercel.app/app_dos 5.jpg"],"description":"Aplikasi DOS ini Cyber attack, adalah Serangan cyber attack/ujicoba testing dengan ekosistem audit keamanan dan stress testing terlengkap untuk Android Seperti overload hp menjadi Jaringan ngelag serta untuk flood brutal untuk testing android. dan untuk serangan siber yang membuat situs web atau server menjadi down atau tidak bisa diakses oleh pengguna, dan untuk fitur = Menyatukan kekuatan framework MHDDoS Python untuk validasi antara pengelola attack, membuat web menjadi 510/515 code error dengan efisiensi Java Native Apex Engine untuk system utama agar android bisa berfungsi dengan dos.","link":"https://github.com/mzkyzak/dos_mzkyzak.git"},{"id":2,"title":"APP_terjemahan","subtitle":"translate bahasa lengkap","img":"https://portfolio-mzkyzak.vercel.app/APP_terjemahan 1.jpg","images":["https://portfolio-mzkyzak.vercel.app/APP_terjemahan 2.jpg","https://portfolio-mzkyzak.vercel.app/APP_terjemahan 3.jpg","https://portfolio-mzkyzak.vercel.app/APP_terjemahan 4.jpg","https://portfolio-mzkyzak.vercel.app/APP_terjemahan 5.jpg","https://portfolio-mzkyzak.vercel.app/APP_terjemahan 6.jpg","https://portfolio-mzkyzak.vercel.app/APP_terjemahan 7.jpg"],"description":"Aplikasi ini untuk penerjemah suara & teks real-time berbasis Flutter & Dart, dirancang untuk pengalaman terjemahan yang cepat, akurat, dan alami. Didukung oleh multi-engine AI (Google Free, Google Cloud, DeepL, OpenAI GPT), pengenal suara native Android, serta sistem pembacaan teks dengan pilihan suara Pria Bas dan Wanita Merdu sangat modern dan teks terjemahan secara instan dan akurat.","link":"https://github.com/mzkyzak/APP_clayrat.git"},{"id":3,"title":"APP_Clayrat","subtitle":"apk malware untuk mengambil data seseorang ","img":"https://portfolio-mzkyzak.vercel.app/app_clayrat 1.jpg","images":["https://portfolio-mzkyzak.vercel.app/app_clayrat 2.jpg","https://portfolio-mzkyzak.vercel.app/app_clayrat 3.jpg"],"description":"Aplikasi ClayRat adalah Remote Access Trojan (RAT) sebuah malware untuk sistem Android, dirancang untuk mengambil data sih korban secara real time lewat (sms,lokasi,record,camera,log panggilan,device info) melalui Telegram Bot API.","link":"https://github.com/mzkyzak/APP_clayrat.git"},{"id":4,"title":"Websites_3D_HUT ID","subtitle":"website animasi 3D pesan & kesan ","img":"https://portfolio-mzkyzak.vercel.app/web_id_3d 1.png","images":["https://portfolio-mzkyzak.vercel.app/web_id_3d 2.png","https://portfolio-mzkyzak.vercel.app/web_id_3d 3.png","https://portfolio-mzkyzak.vercel.app/web_id_3d 4.png","https://portfolio-mzkyzak.vercel.app/web_id_3d 5.png","https://portfolio-mzkyzak.vercel.app/web_id_3d 6.png","https://portfolio-mzkyzak.vercel.app/web_id_3d 7.png"],"description":"DIRGAHAYU REPUBLIK INDONESIA — HUT RI KE-81. Indonesia Berdaulat, Adil, dan Makmur. Sebuah pengalaman web sinematik 3D untuk merayakan 81 Tahun Kemerdekaan Indonesia. Dibangun dengan React, GSAP, Framer Motion, Three.js, dan Firebase menghadirkan perjalanan visual dari proklamasi hingga suara rakyat masa kini.","link":"https://github.com/mzkyzak/Website-3D-ID.git"},{"id":5,"title":"App_record_Background_","subtitle":"Aplikasi perekam suara secara diem diem ","img":"https://portfolio-mzkyzak.vercel.app/App_record0.jpg","images":["https://portfolio-mzkyzak.vercel.app/App_record1.png"],"description":"Perekam_mzky adalah aplikasi perekam suara latar belakang yang dirancang untuk dokumentasi audio berkualitas tinggi dengan mode siluman penuh.Aplikasi ini memungkinkan pengguna merekam suara secara diam- diam tanpa notifikasi, tanpa indikasi visual, dan tetap berjalan meskipun aplikasi ditutup dari daftar aplikasi terbaru(Recent Apps), Dokumentasi diam - diam untuk pembelajaran, panduan edukasi, dan pengujian audio tanpa mengganggu aktivitas pengguna lain.","link":"https://github.com/mzkyzak/APP_RECORD.git"},{"id":6,"title":"App_Camera_Background","subtitle":"Aplikasi kamera secara diem diem ","img":"https://portfolio-mzkyzak.vercel.app/App_camera0.jpg","images":["https://portfolio-mzkyzak.vercel.app/app_camera1.png","https://portfolio-mzkyzak.vercel.app/app_camera2.png"],"description":"CAMERA_MZKYZAK adalah aplikasi perekam secara diem diem, video latar belakang (background) paling canggih dan licin yang dirancang untuk rekam vidoe kerahasiaan total. Aplikasi ini mampu menembus batasan sistem Android 14 untuk tetap merekam dalam kualitas Ultra HD tanpa terdeteksi, dan memiliki fitur yang di pakai Ghost Recent Apps Aplikasi hilang dari daftar aplikasi terbaru setelah ditutup tidak meninggalkan jejak, Notifikasi Tersembunyi tapi harus nonaktifkan dulu bagian setting biar gak ketahuan, rekam secara Mulai dan hentikan rekaman tanpa suara getaran, atau pratinjau layar.","link":"https://github.com/mzkyzak/APP_CAMERA_BACKGROUND.git"},{"id":7,"title":"Bot_absen_otomatis","subtitle":"Absensi PKL bot WhatsApp using js","img":"https://portfolio-mzkyzak.vercel.app/absen_bot.jpg","images":["https://portfolio-mzkyzak.vercel.app/absen_bot1.jpg","https://portfolio-mzkyzak.vercel.app/absen_bot2.jpg"],"description":"Sistem ini adalah bot WhatsApp yang dirancang khusus sebagai auto submit kehadiran selama masa Praktek Kerja Lapangan (PKL) di BPS Jakarta Pusat. Bot ini menggantikan pencatatan manual yang melelahkan menjadi sangat efisien; cukup kirim pesan WhatsApp, dan seluruh data (Absensi, Lokasi, Foto Bukti, Jurnal Kerja, dan Tugas) akan langsung tersinkronisasi secara real-time ke Website Portfolio Dashboard, data kehadiran rekap bakal masuk ke system firestore/database untuk menyimpan data pkl seperti absensi,jurnal,tugas harian dan dokumentasi.","link":"https://github.com/mzkyzak/-APP_music.git"},{"id":8,"title":"APP_music","subtitle":"aplikasi music offline","img":"https://portfolio-mzkyzak.vercel.app/music_0.jpg","images":["https://portfolio-mzkyzak.vercel.app/music_1.jpg","https://portfolio-mzkyzak.vercel.app/music_3.jpg","https://portfolio-mzkyzak.vercel.app/music_4.jpg","https://portfolio-mzkyzak.vercel.app/music_5.jpg","https://portfolio-mzkyzak.vercel.app/music_6.jpg","https://portfolio-mzkyzak.vercel.app/music_7.jpg"],"description":"Aplikasi musik offline mzkyzak berbasis Flutter yang menawarkan pengalaman mendengarkan lagu dengan fitur jalan di latar depan, memiliki lagu bebas kuota dan tanpa iklan, dengan dilengkapi dengan sistem penyimpanan internal yang cocok dan memastikan lagumu tetap aman dan bisa diputar meskipun file aslinya di HP tidak sengaja terhapus.","link":"https://github.com/mzkyzak/-APP_music.git"},{"id":9,"title":"Birthday_mzky_3D","subtitle":"Website 3D perayaan Ulang Tahun","img":"https://portfolio-mzkyzak.vercel.app/ultah_mzky1.png","images":["https://portfolio-mzkyzak.vercel.app/ultah_mzky2.png","https://portfolio-mzkyzak.vercel.app/ultah_mzky3.png","https://portfolio-mzkyzak.vercel.app/ultah_mzky4.png","https://portfolio-mzkyzak.vercel.app/ultah_mzky5.png"],"description":"saya ulang tahun lalu membuat website interaktif 3D yang dibuat secara khusus untuk merayakan ulang tahun ke - 18 2008-06 - 18. Proyek ini menggabungkan animasi kompleks, rendering 3D, dan transisi sinematik untuk memberikan pengalaman visual kelas atas dan memberikan kesan dan pesan untuk saya di masa depan sekarang dan memiliki cita cita.","link":"https://github.com/mzkyzak/birthday_3d.git"},{"id":10,"title":"APP_Alarm_ProZak ","subtitle":"Aplikasi mengingat waktu","img":"https://portfolio-mzkyzak.vercel.app/alarm_0.jpg","images":["https://portfolio-mzkyzak.vercel.app/alarm_1.jpg","https://portfolio-mzkyzak.vercel.app/alarm_2.jpg","https://portfolio-mzkyzak.vercel.app/alarm_4.jpg","https://portfolio-mzkyzak.vercel.app/alarm_3.jpg","https://portfolio-mzkyzak.vercel.app/alarm_5.jpg","https://portfolio-mzkyzak.vercel.app/alarm_6.png","https://portfolio-mzkyzak.vercel.app/alarm_12.jpg","https://portfolio-mzkyzak.vercel.app/alarm_6.jpg","https://portfolio-mzkyzak.vercel.app/alarm_6.jpg","https://portfolio-mzkyzak.vercel.app/alarm_7.jpg","https://portfolio-mzkyzak.vercel.app/alarm_8.jpg","https://portfolio-mzkyzak.vercel.app/alarm_9.jpg","https://portfolio-mzkyzak.vercel.app/alarm_10.jpg","https://portfolio-mzkyzak.vercel.app/alarm_11.jpg"],"description":"Aplikasi ini berbasis Dart & Kotlin native yang dirancang untuk membantu kita, untuk mengatur berbagai aktivitas sehari-hari, mulai dari bekerja, belajar, berolahraga, hingga bangun tidur tepat waktu, melalui sistem alarm yang presisi dan premium. Berbagai teknologi Android modern seperti Foreground Service, Exact Alarm, Wake Lock, Full Screen Intent, Boot Receiver, serta Overlay Alarm diterapkan agar alarm tetap berjalan latar depan & belakang dan secara optimal dalam berbagai kondisi perangkat yang tertentu.","link":"https://github.com/mzkyzak/app_alarm_prozak.git"},{"id":11,"title":"Web idul-adha ","subtitle":"animasi_idul-adha","img":"https://portfolio-mzkyzak.vercel.app/web_idul adha 1.png","images":["https://portfolio-mzkyzak.vercel.app/web_idul adha 2.jpg"],"description":"Website ini secara live record, untuk menyambut perayaan lebaran idul adha 1447 Tahun 2026 Serta dibikinin animasi sederhana, website ini dengan adanya domba,kambing dan sapi untuk berjalan, dan sertain animasi bintang dan sabit, untuk sehingga bulan Zulhijah 1447 ini penuh bermanfaat.","link":"https://github.com/mzkyzak/animasi_idul-adha.git"},{"id":12,"title":"APP_kalkulator","subtitle":"Aplikasi untuk menghitung angka","img":"https://portfolio-mzkyzak.vercel.app/kalku_1.png","images":["https://portfolio-mzkyzak.vercel.app/kalku_2.png"],"description":"Calculator MZKYZAK adalah aplikasi kalkulator modern berbasis Flutter yang mendukung perhitungan dasar (penjumlahan, pengurangan, perkalian, pembagian, persentase) serta perhitungan saintifik seperti Sin, Cos, Tan, Log, Ln, akar kuadrat, pangkat, π (Pi), dan e (Euler). Dilengkapi dengan fitur Smart Memory, Permanent History, JJ Mode, Liquid RGB Border, Glassmorphism UI, Live Cyber Background, Background Music, Smart Theme, dan tampilan 100% responsif, aplikasi ini dirancang untuk memberikan pengalaman menghitung yang akurat, cepat, nyaman, dan modern.","link":"https://github.com/mzkyzak/app_calkulator.git"},{"id":13,"title":"To-Do List mzkyzak","subtitle":"Aplikasi Daftar Tugas","img":"https://portfolio-mzkyzak.vercel.app/todo_0.jpg","images":["https://portfolio-mzkyzak.vercel.app/todo_1.jpg","https://portfolio-mzkyzak.vercel.app/todo_2.jpg","https://portfolio-mzkyzak.vercel.app/todo_3.jpg","https://portfolio-mzkyzak.vercel.app/todo_4.jpg"],"description":"Aplikasi To-Do List merupakan aplikasi MY mzkyzak dan manajemen tugas berbasis Flutter yang dirancang untuk membantu pengguna mengelola aktivitas harian maupun tugas sekolah dengan lebih terstruktur dan produktif. Aplikasi ini dilengkapi fitur Smart CRUD, Permanent Storage, Success Rate, Activity Table, Dual-Category Label, serta antarmuka premium seperti iOS Floating Dock, Glassmorphism UI, Liquid Gradient Border, Dark & Light Mode, Live Glowing Background, Mini Bar Chart, dan berbagai animasi modern seperti Typewriter Effect dan Staggered Scroll Animation, sehingga memberikan pengalaman penggunaan yang responsif, nyaman, dan menarik.","link":"https://github.com/mzkyzak/APP_to_do_list.git"},{"id":14,"title":"APP_ai","subtitle":"Aplikasi AI using sketchware","img":"https://portfolio-mzkyzak.vercel.app/app_ai.jpg","images":["https://portfolio-mzkyzak.vercel.app/app_ai.jpg"],"description":"MZKYZAK AI merupakan aplikasi chatbot berbasis AI yang dikembangkan menggunakan Sketchware Pro dengan dukungan Google Gemini 1.5 Flash API. Aplikasi ini mampu memberikan respons yang cepat, membantu menjawab berbagai pertanyaan, menyelesaikan permasalahan logika, membantu pemrograman, serta mendukung berbagai kebutuhan belajar dan produktivitas. Dengan teknologi Gemini API, MZKYZAK AI menghadirkan pengalaman penggunaan AI yang modern, ringan, dan mudah diakses langsung melalui perangkat Android.","link":"https://github.com/mzkyzak/Aplikasi_Ai.git"},{"id":15,"title":"Pengumunan_kelulusan","subtitle":"Tugas website sekolah MR SUKAS","img":"https://portfolio-mzkyzak.vercel.app/lulus_0.png","images":["https://portfolio-mzkyzak.vercel.app/lulus_1.png","https://portfolio-mzkyzak.vercel.app/lulus_2.png","https://portfolio-mzkyzak.vercel.app/lulus_3.png"],"description":"Sistem Validasi Kelulusan Siswa merupakan aplikasi web berbasis PHP Native dan SQLite yang dirancang untuk mempermudah pengumuman serta validasi kelulusan siswa di lingkungan sekolah. Aplikasi ini menyediakan portal siswa untuk melihat status kelulusan dan mencetak surat kelulusan dalam format PDF, serta dashboard admin yang dilengkapi fitur CRUD data siswa, import data melalui file CSV, statistik kelulusan secara real-time, reset database, dan database portabel berbasis SQLite. Dengan antarmuka Premium Dark Glassmorphism yang dibangun menggunakan Tailwind CSS, sistem ini menawarkan pengalaman penggunaan yang modern, aman, ringan, dan mudah diterapkan tanpa memerlukan konfigurasi database yang rumit.","link":"https://github.com/mzkyzak/pengumunan_lulusan.git"},{"id":16,"title":"Terdeteksi Kamera","subtitle":"Mediapipe Hand Terdeteksi Camera","img":"https://portfolio-mzkyzak.vercel.app/Project mediapipe_kamera.png","images":["https://portfolio-mzkyzak.vercel.app/Project mediapipe_kamera.png"],"description":"Sistem ini menggunakan deteksi wajah untuk mengenali Gestur Tangan secara real-time, serta MediaPipe Hand Pose untuk mendeteksi tangan dan posisi jari dengan presisi. Selain itu juga Mampu mengenali berbagai gestur tangan, termasuk gestur yang mewakili nama Saya atau simbol tangan tertentu.","link":"https://github.com/mzkyzak/mediapipe-hand-terdeteksi-kamera.git"},{"id":17,"title":"Website transaksi_Canva","subtitle":"CRUD Dengan Php dan sql","img":"https://portfolio-mzkyzak.vercel.app/CRUDlogin.png","images":["https://portfolio-mzkyzak.vercel.app/CRUDadmin.png","https://portfolio-mzkyzak.vercel.app/CRUDadmin2.png","https://portfolio-mzkyzak.vercel.app/CRUDuser.png"],"description":"Website ini merupakan sistem penjualan Kolase Canva berbasis PHP, MySQL, dan CSS dengan tampilan menarik. Sistem CRUD memungkinkan pengguna untuk membeli kolase Canva dengan mudah, sekaligus memudahkan admin dalam mengelola data melalui dashboard untuk pencatatan, pengeditan, dan penghapusan data secara efisien.","link":"https://github.com/mzkyzak/Tugas-crud-database-transaksi_canva.git"},{"id":18,"title":"Dinozak","subtitle":"Game engine 2D","img":"https://portfolio-mzkyzak.vercel.app/projectwelcome.jpg","images":["https://portfolio-mzkyzak.vercel.app/projectlevel.jpg","https://portfolio-mzkyzak.vercel.app/project1.png","https://portfolio-mzkyzak.vercel.app/project2.png","https://portfolio-mzkyzak.vercel.app/project3.jpg","https://portfolio-mzkyzak.vercel.app/project4.jpg","https://portfolio-mzkyzak.vercel.app/project5.jpg","https://portfolio-mzkyzak.vercel.app/project6.jpg"],"description":"Project ini mengembangkan game 2D menggunakan Unity dengan sistem level bertahap hingga level 6. Di setiap level, pemain harus mengalahkan Enemy terlebih dahulu agar memudahkan Dino dapat menuju telur dan memenangkan level tersebut. Jika levelnya meningkat Bisa mendapatkan kesulitan Dan memberikan tantangan progresif dan pengalaman bermain yang seru bagi pemain."},{"id":19,"title":"Home_zak","subtitle":"Sketchware","img":"https://portfolio-mzkyzak.vercel.app/Homezak.png","images":["https://portfolio-mzkyzak.vercel.app/Homezak.png"],"description":"HomeZak adalah aplikasi Android yang dikembangkan menggunakan Sketchware dengan fokus pada antarmuka yang menarik dan fungsional. Aplikasi ini menyediakan browser internet and home screen yang memungkinkan akses cepat ke berbagai platform sosial media, termasuk Instagram, LinkedIn, YouTube, Telegram, Facebook, TikTok, WhatsApp, dan GitHub. Dengan begitu, pengguna dapat menjelajahi Broswer Internet dalam satu tempat secara mudah dan efisien.","link":"https://github.com/mzkyzak/Homezak.git"},{"id":20,"title":"App_Lock","subtitle":"Android Studio","img":"https://portfolio-mzkyzak.vercel.app/App_lock.jpg","images":["https://portfolio-mzkyzak.vercel.app/App_lock.png","https://portfolio-mzkyzak.vercel.app/App_lock2.png","https://portfolio-mzkyzak.vercel.app/App_lock3.png"],"description":"AppLock adalah aplikasi terkunci Dikembangkan menggunakan android studio menggunakan java/XML With berfokus antara load stres cpu/gpu agar perangkat pengguna mendapatkan lag and crash dan tidak dapat keluar dari aplikasi ini, tanpa memasukkan password yang benar, Jika passwordnya benar aplikasi ini bakal Keluar secara otomatis. Dan jika aplikasi ini tidak mampu di wajibkan reboot agar kembali normal.","link":"https://github.com/mzkyzak/APP_LOCK_PRO.git"},{"id":21,"title":"Hack_mzkyzak","subtitle":"Kali Linux","img":"https://portfolio-mzkyzak.vercel.app/Hack_camera.jpg","images":["https://portfolio-mzkyzak.vercel.app/hack_mzkyzak 1.jpg","https://portfolio-mzkyzak.vercel.app/hack_mzkyzak 2.jpg","https://portfolio-mzkyzak.vercel.app/hack_mzkyzak 3.jpg","https://portfolio-mzkyzak.vercel.app/hack_mzkyzak 4.jpg","https://portfolio-mzkyzak.vercel.app/hack_mzkyzak 5.jpg","https://portfolio-mzkyzak.vercel.app/hack_mzkyzak 6.jpg","https://portfolio-mzkyzak.vercel.app/hack_mzkyzak 7.jpg"],"description":"Hack camera Adalah link phising menggunakan Shell. Sebuah link phising itu, kaya Sebuah Website zoom meeting. jika ada pengguna memberikan izin akses kamera di website itu tanpa verifikasi yang jelas. kamera bakal otomatis ke photo di dalam folder Hack camera atau Di dalam photo files. serta ada update pembaruan ke version hack mzkyzak dan ini menggabungkan termasuk DDoS engine dengan 57 attack methods, Zoom meeting hacking tools, di NIK Bansos auto-check bot (blm bisa), dan berbagai utilities lainnya..","link":"https://github.com/mzkyzak/HACK_MZKYZAK.git"}];
+    const certsList = [{"id":1,"title":"DSF 54.0 = Design Graphic & UI/UX","issuer":"Dibimbing Id","img":"https://portfolio-mzkyzak.vercel.app/DSF 54 design ui-ux.jpg","date":"18-09-2026"},{"id":2,"title":"DSF 54.0 = Web FWD,FE & BE","issuer":"Dibimbing Id","img":"https://portfolio-mzkyzak.vercel.app/DSF_54_fwd.jpg","date":"18-09-2026"},{"id":3,"title":"Test Listening & Reading Toeic","issuer":"Direktorat SMK","img":"https://portfolio-mzkyzak.vercel.app/toeic.jpg","date":"13-08-2026"},{"id":4,"title":" Introduction to Information Security Course","issuer":"Cyber academy","img":"https://portfolio-mzkyzak.vercel.app/Introduction to Information Security Course.jpg","date":"04-07-2026"},{"id":5,"title":"Introduction to Financial Literacy","issuer":"Dicoding","img":"https://portfolio-mzkyzak.vercel.app/Introduction to Financial Literacy.jpg","date":"28-06-2026"},{"id":6,"title":"Data Analyst & Business Intelligence","issuer":"Dibimbing Id","img":"https://portfolio-mzkyzak.vercel.app/data analyst&business.jpg","date":"19-06-2026"},{"id":7,"title":"Full stack Web developments","issuer":"Dibimbing Id","img":"https://portfolio-mzkyzak.vercel.app/certificate_vibe.jpg","date":"13-05-2026"},{"id":8,"title":"Membangun aplikasi Gen Ai Dengan microsoft azure","issuer":"Dicoding Indonesia","img":"https://portfolio-mzkyzak.vercel.app/sertifikat_ microsoft_azure.jpg","date":"01-03-2026"},{"id":9,"title":"Belajar Microsoft Fabric","issuer":"Dicoding Indonesia","img":"https://portfolio-mzkyzak.vercel.app/sertifikat_microsoft_belajar.jpg","date":"28-02-2026"},{"id":10,"title":"AI READY ASEAN","issuer":"ASEAN FOUNDATION","img":"https://portfolio-mzkyzak.vercel.app/certificate_asean.jpg","date":"20-02-2026"},{"id":11,"title":"DFS 48 Design: UI/UX","issuer":"Dibimbing Id","img":"https://portfolio-mzkyzak.vercel.app/certificate_Ui-Ux_11-feb.jpg","date":"11-02-2026"},{"id":12,"title":"AI for freelancer Workflow:freelancer berbasis ai","issuer":"Founder AI For Everyone","img":"https://portfolio-mzkyzak.vercel.app/ai for automation.jpg","date":"3-02-2026"},{"id":13,"title":"Seleksi TRY out skd rank 1","issuer":"Societt","img":"https://portfolio-mzkyzak.vercel.app/tryout_rank1.jpg","date":"1-02-2026"},{"id":14,"title":"AI for freelancer Workflow:freelancer berbasis ai","issuer":"Founder AI For Everyone","img":"https://portfolio-mzkyzak.vercel.app/AI for freelancer Workflow freelancer berbasis ai.jpg","date":"1-02-2026"},{"id":15,"title":"Back End","issuer":"Myskill","img":"https://portfolio-mzkyzak.vercel.app/certificate_backendmyskill-19-des.jpg","date":"19-01-2026"},{"id":16,"title":"Data Analyst","issuer":"MySkill","img":"https://portfolio-mzkyzak.vercel.app/certificate_datamyskill-13-jan.jpg","date":"13-01-2026"},{"id":17,"title":"CyberHygiene","issuer":"Founder Cysec Education","img":"https://portfolio-mzkyzak.vercel.app/cyberhygiene.jpg","date":"27-12-2025"},{"id":18,"title":"Manajemen Proyek","issuer":"Dicoding","img":"https://portfolio-mzkyzak.vercel.app/manajemen_proyek.jpg","date":"22-12-2025"},{"id":19,"title":"web Exploitation CTF","issuer":"CEO of Revolusiber","img":"https://portfolio-mzkyzak.vercel.app/webinar_ Exploitation CTF.jpg","date":"21-12-2025"},{"id":20,"title":"DSF 46 Faculty of IT: Back-end","issuer":"Dibimbing Id","img":"https://portfolio-mzkyzak.vercel.app/certificate_backend_19-des.jpg","date":"19-12-2025"},{"id":21,"title":"DSF 46 Faculty of Data and Data Enginner","issuer":"Dibimbing Id","img":"https://portfolio-mzkyzak.vercel.app/certificate_data_12-des.jpg","date":"12-12-2025"},{"id":22,"title":"DSF 46 Faculty of Product and Design: UI/UX","issuer":"Dibimbing Id","img":"https://portfolio-mzkyzak.vercel.app/certificate_12-des.jpg","date":"12-12-2025"},{"id":23,"title":"Memulai Pemrograman java","issuer":"Dicoding Indonesia","img":"https://portfolio-mzkyzak.vercel.app/sertifikat_java.jpg","date":"11-12-2025"},{"id":24,"title":"Belajar Ai","issuer":"Dicoding Indonesia","img":"https://portfolio-mzkyzak.vercel.app/sertifikat belajar_ai.jpg","date":"30-10-2025"},{"id":25,"title":" DSF 44 Cyber Security","issuer":"Dibimbing Id","img":"https://portfolio-mzkyzak.vercel.app/certificate_cyber_13-okt.jpg","date":"13-10-2025"},{"id":26,"title":"DSF 44 Ui-UX Design","issuer":"Dibimbing Id","img":"https://portfolio-mzkyzak.vercel.app/certificate_desain-6-okt.jpg","date":"6-10-2025"},{"id":27,"title":"Virtual Bootcamp UNSIA x UNAS","issuer":"Universitas Siber Asia","img":"https://portfolio-mzkyzak.vercel.app/Sertifikat-Cyber_Security.jpg","date":"16-08-2024"},{"id":28,"title":"Bimasakti Cup 1 Chapter PU-PK ","issuer":"founder Bimasakti Foundation.","img":"https://portfolio-mzkyzak.vercel.app/SMPN 23 JAKARTA - Taufiq ikhsan muzaky.jpg","date":"24-03-2024"},{"id":29,"title":"Jambore Ranting Pramuka","issuer":"Gerakan Pramuka tingkat kwarran Pademangan","img":"https://portfolio-mzkyzak.vercel.app/sertifikat_Jambore-ragunan.jpg","date":"19-11-2023"},{"id":30,"title":"Ujian PMR Tingkat madya","issuer":"PMI Kota Jakarta utara","img":"https://portfolio-mzkyzak.vercel.app/sertifikat_ujian-pmr.jpg","date":"02-10-2023"},{"id":31,"title":"baca jakarta (2)","issuer":"dispusip","img":"https://portfolio-mzkyzak.vercel.app/baca jakarta2.jpg","date":"15-06-2023"},{"id":32,"title":"Latihan Gabungan Tingkat madya","issuer":"SMP NURUL IMAN ARHANUD","img":"https://portfolio-mzkyzak.vercel.app/sertifikat_Latihan-pmr-2022.jpg","date":"10-10-2022"},{"id":33,"title":"ANBK","issuer":"Smpn 23 Jakarta","img":"https://portfolio-mzkyzak.vercel.app/sertifikat_ANBK-2022.jpg","date":"20-09-2022"},{"id":34,"title":"UKBI","issuer":"Smpn 23 Jakarta","img":"https://portfolio-mzkyzak.vercel.app/sertifikat_UKBI-2022.jpg","date":"05-09-2022"}];
+    const toolsList = [{"name":"HTML","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"},{"name":"CSS","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"},{"name":"Tailwind","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"},{"name":"JavaScript","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"},{"name":"PHP","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"},{"name":"Dart","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg"},{"name":"XML","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/xml/xml-original.svg"},{"name":"Python","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"},{"name":"Java","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"},{"name":"C#","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"},{"name":"Next.js","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg"},{"name":"Three.js","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threejs/threejs-original.svg"},{"name":"GSAP","logo":"https://cdn.worldvectorlogo.com/logos/gsap-greensock.svg"},{"name":"Fiber.js","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"},{"name":"Kotlin","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg"},{"name":"Bash (sh)","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg"},{"name":"MySQL","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"},{"name":"Laravel","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"},{"name":"React","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"},{"name":"Flutter","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg"},{"name":"Git","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"},{"name":"Google AI Studio","logo":"https://upload.wikimedia.org/wikipedia/commons/7/77/Google_AI_Studio_icon_%28May_2026%29.svg"},{"name":"VS Code","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"},{"name":"Cursor IDE","logo":"https://upload.wikimedia.org/wikipedia/commons/e/e1/Cursor_logo.png"},{"name":"Android Studio","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg"},{"name":"Sketchware","logo":"https://portfolio-mzkyzak.vercel.app/sketchware.jpg"},{"name":"Antigravity","logo":"https://portfolio-mzkyzak.vercel.app/antigravity.jpg"},{"name":"Kiro","logo":"https://portfolio-mzkyzak.vercel.app/kiro.svg"},{"name":"google Stitch","logo":"https://portfolio-mzkyzak.vercel.app/google-stitch.jpg"}];
+    const designList = [{"name":"Figma","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"},{"name":"Unity","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg"},{"name":"Canva","logo":"https://www.vectorlogo.zone/logos/canva/canva-icon.svg"},{"name":"Lightroom","logo":"https://upload.wikimedia.org/wikipedia/commons/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg"},{"name":"Capcut","logo":"https://upload.wikimedia.org/wikipedia/commons/1/1c/Capcut-icon.svg"}];
+    const osList = [{"name":"Windows","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg"},{"name":"Android","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg"},{"name":"Ubuntu","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg"},{"name":"Linux","logo":"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"}];
+
+    // Render Projects Grid
+    function renderProjects() {
+      const grid = document.getElementById('projectsGrid');
+      grid.innerHTML = projectsList.map((p, idx) => `
+        <div class="project-card" onclick="openProjectModal(${idx})">
+          <div class="p-img-box">
+            <img src="${p.img}" alt="${p.title}" loading="lazy" onerror="this.src='https://portfolio-mzkyzak.vercel.app/antigravity.jpg'">
+          </div>
+          <div class="p-body">
+            <div class="p-sub">${p.subtitle || 'PROYEK'}</div>
+            <h4 class="p-title">${p.title}</h4>
+            <p class="p-desc">${p.description || ''}</p>
+            <div class="p-foot">
+              <span class="p-btn-view">Lihat Detail ❯</span>
+              ${p.link ? '<span style="color:#ef4444;font-size:0.8rem;font-weight:800;">GitHub ↗</span>' : ''}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Render Certificates Grid
+    function renderCerts() {
+      const grid = document.getElementById('certsGrid');
+      grid.innerHTML = certsList.map(c => `
+        <div class="cert-card" onclick="openCertModal('${c.img}', '${c.title}')">
+          <div class="cert-img-box">
+            <img src="${c.img}" alt="${c.title}" loading="lazy">
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">${c.issuer || 'Sertifikat'}</div>
+            <h5 class="cert-title">${c.title}</h5>
+            <div class="cert-date">${c.date || ''}</div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Render Tools
+    function renderTools(list, elementId) {
+      const grid = document.getElementById(elementId);
+      grid.innerHTML = list.map(item => `
+        <div class="tool-box">
+          <img src="${item.logo}" alt="${item.name}" loading="lazy" onerror="this.style.display='none'">
+          <span class="tool-label">${item.name}</span>
+        </div>
+      `).join('');
+    }
+
+    // Tab Switching
+    function switchTab(tabKey, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      document.querySelectorAll('.tab-pane').forEach(p => p.style.display = 'none');
+      document.getElementById('tab-' + tabKey).style.display = 'block';
+    }
+
+    // Modal & Slider State
+    let slideImages = [];
+    let curSlide = 0;
+
+    function openProjectModal(idx) {
+      const p = projectsList[idx];
+      slideImages = [p.img, ...(p.images || [])].filter(Boolean);
+      curSlide = 0;
+      updateSlider();
+
+      document.getElementById('modalTag').textContent = p.subtitle || 'PROYEK';
+      document.getElementById('modalHead').textContent = p.title;
+      document.getElementById('modalText').textContent = p.description || 'Tidak ada deskripsi.';
+
+      const btnWrap = document.getElementById('modalBtnWrap');
+      if (p.link) {
+        btnWrap.innerHTML = `<a href="${p.link}" target="_blank" rel="noopener noreferrer" class="btn-modal-github">Lihat di GitHub ↗</a>`;
+      } else {
+        btnWrap.innerHTML = '';
+      }
+
+      document.getElementById('commonModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openCertModal(imgUrl, title) {
+      slideImages = [imgUrl];
+      curSlide = 0;
+      updateSlider();
+
+      document.getElementById('modalTag').textContent = 'SERTIFIKAT RESMI';
+      document.getElementById('modalHead').textContent = title;
+      document.getElementById('modalText').textContent = 'Sertifikat kompetensi & pelatihan resmi.';
+      document.getElementById('modalBtnWrap').innerHTML = `<a href="${imgUrl}" target="_blank" class="btn-modal-github">Buka Gambar Resolusi Penuh ↗</a>`;
+
+      document.getElementById('commonModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openJourneyPhoto(imgUrl, title) {
+      slideImages = [imgUrl];
+      curSlide = 0;
+      updateSlider();
+
+      document.getElementById('modalTag').textContent = 'DOKUMENTASI FOTO';
+      document.getElementById('modalHead').textContent = title;
+      document.getElementById('modalText').textContent = 'Momen kenangan perjalanan sekolah & kegiatan.';
+      document.getElementById('modalBtnWrap').innerHTML = `<a href="${imgUrl}" target="_blank" class="btn-modal-github">Buka Gambar Penuh ↗</a>`;
+
+      document.getElementById('commonModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function updateSlider() {
+      const img = document.getElementById('modalImg');
+      const counter = document.getElementById('slideCounter');
+      const leftArr = document.querySelector('.arrow-left');
+      const rightArr = document.querySelector('.arrow-right');
+
+      if (slideImages.length > 0) {
+        img.src = slideImages[curSlide];
+        counter.textContent = (curSlide + 1) + ' / ' + slideImages.length;
+      }
+      leftArr.style.display = slideImages.length > 1 ? 'flex' : 'none';
+      rightArr.style.display = slideImages.length > 1 ? 'flex' : 'none';
+      counter.style.display = slideImages.length > 1 ? 'block' : 'none';
+    }
+
+    function nextSlide(e) {
+      if (e) e.stopPropagation();
+      if (slideImages.length <= 1) return;
+      curSlide = (curSlide + 1) % slideImages.length;
+      updateSlider();
+    }
+
+    function prevSlide(e) {
+      if (e) e.stopPropagation();
+      if (slideImages.length <= 1) return;
+      curSlide = (curSlide - 1 + slideImages.length) % slideImages.length;
+      updateSlider();
+    }
+
+    function closeModal() {
+      document.getElementById('commonModal').classList.remove('active');
+      document.body.style.overflow = 'auto';
+    }
+
+    function closeModalOnOverlay(e) {
+      if (e.target.id === 'commonModal') {
+        closeModal();
+      }
+    }
+
+    // Initialize all sections
+    renderProjects();
+    renderCerts();
+    renderTools(toolsList, 'techGrid');
+    renderTools(designList, 'designGrid');
+    renderTools(osList, 'osGrid');
+  </script>
+</body>
+</html>

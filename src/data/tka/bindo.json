@@ -1,0 +1,2691 @@
+[
+  {
+    "id": "BINDO-001",
+    "question": "Bacalah teks berikut!\n\n\"Taufiq Supriadi, Ketua RT 08/RW 04 Kelurahan Malaka Jaya, Kecamatan Duren Sawit, Jakarta Timur, menginisiasi gerakan penataan lingkungan mandiri di kawasan padat penduduk. Berawal dari keresahan melihat lingkungan yang gersang dan tumpukan sampah liar, ia mengajak warga mengoptimalkan saluran drainase beton (u-ditch) menjadi kolam budi daya ikan lele dan komposter komunal. Berkat inovasi, Taufiq menerima berbagai penghargaan, bahkan diundang mempresentasikan gagasannya ke luar negeri. Meski berprofesi sebagai dosen hukum lingkungan, ia memilih membuktikan teorinya secara langsung demi menyeimbangkan pilar sosial, ekologi, dan ekonomi masyarakat.\"\n\nBerdasarkan kutipan teks di atas, manakah kalimat yang menunjukkan hubungan sebab-akibat (kausalitas)?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ia membangun budaya peduli lingkungan sekaligus mengembangkan kegiatan ekonomi, seperti budi daya lele di atas saluran air."
+      },
+      {
+        "id": "B",
+        "text": "Berkat inovasi, Taufiq menerima berbagai penghargaan."
+      },
+      {
+        "id": "C",
+        "text": "Meski menjadi dosen hukum lingkungan, ia memilih menerapkan ilmunya langsung kepada masyarakat."
+      },
+      {
+        "id": "D",
+        "text": "Inovasi berawal dari keprihatinannya terhadap lingkungan yang gersang dan minim pengelolaan sampah."
+      },
+      {
+        "id": "E",
+        "text": "Taufiq Supriadi mengubah saluran drainase beton menjadi kolam budi daya lele."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Kata 'Berkat' di awal kalimat opsi B berfungsi sebagai konjungsi/preposisi penanda hubungan sebab-akibat (kausalitas), di mana tindakan inovasi menjadi penyebab (kausa) diperolehnya berbagai penghargaan sebagai akibat (efek).",
+    "topic": "Hubungan Sebab-Akibat (Kausalitas)",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Dari RT Inovatif Jadi Inspiratif"
+  },
+  {
+    "id": "BINDO-002",
+    "question": "Bacalah teks wacana berikut!\n\n\"Dalam menggerakkan program lingkungan, Taufiq menerapkan filosofi Triple Bottom Line. Baginya, penataan ruang pemukiman tidak boleh hanya memikirkan keindahan visual semata, melainkan harus menyatukan tiga pilar utama: keberlanjutan ekosistem (Planet), kesejahteraan dan keterlibatan aktif warga (People), serta nilai tambah ekonomi yang terukur dan mandiri (Profit). Hasil panen lele dan sayuran hidroponik misalnya, tidak hanya dikonsumsi warga, tetapi sebagian dijual untuk kas pemeliharaan lingkungan.\"\n\nManakah simpulan yang paling tepat tentang konsep Triple Bottom Line yang diterapkan Taufiq dalam teks?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Program yang mengutamakan keuntungan materi murni dari hasil budi daya lele untuk dibagikan kepada seluruh perangkat desa."
+      },
+      {
+        "id": "B",
+        "text": "Program yang menyeimbangkan kepentingan masyarakat, kelestarian lingkungan, dan manfaat ekonomis berkelanjutan."
+      },
+      {
+        "id": "C",
+        "text": "Program yang berfokus pada pembersihan fasilitas umum tanpa memikirkan aspek finansial atau profit sama sekali."
+      },
+      {
+        "id": "D",
+        "text": "Kebijakan melarang warga membuang sampah sembarangan dengan pemberlakuan sanksi denda yang sangat tinggi."
+      },
+      {
+        "id": "E",
+        "text": "Inisiatif warga dalam mengganti seluruh saluran air beton menjadi area komersial pertokoan modern."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Konsep Triple Bottom Line secara tepat disimpulkan sebagai keseimbangan terpadu antara tiga pilar utama: People (masyarakat), Planet (kelestarian lingkungan), dan Profit (manfaat ekonomis berkelanjutan).",
+    "topic": "Simpulan Paragraf",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Dari RT Inovatif Jadi Inspiratif"
+  },
+  {
+    "id": "BINDO-003",
+    "question": "Bacalah paragraf berikut!\n\n\"Tidak berhenti pada penanganan sampah padat dan kolam ikan, Taufiq merencanakan pembangunan Instalasi Pengolahan Air Limbah (IPAL) komunal sederhana. Proyek ini bertujuan menyaring air buangan rumah tangga sebelum meresap ke tanah atau mengalir ke sungai besar. Langkah bertahap ini membuktikan bahwa penataan lingkungan merupakan proses berkesinambungan yang memerlukan visi jangka panjang, bukan sekadar program musiman demi memenangkan perlombaan kelurahan.\"\n\nBerdasarkan paragraf di atas, manakah pernyataan yang benar mengenai orientasi rencana pembangunan IPAL tersebut? (Pilihan Ganda Kompleks - Jawaban benar lebih dari satu)",
+    "type": "complex",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pembangunan IPAL bertujuan mencari keuntungan finansial mutlak bagi warga lewat penjualan air bersih komersial."
+      },
+      {
+        "id": "B",
+        "text": "Pembangunan IPAL menunjukkan inkonsistensi program karena mengabaikan fokus penataan sampah padat yang sudah berjalan."
+      },
+      {
+        "id": "C",
+        "text": "Pembangunan IPAL merupakan kelanjutan pengelolaan lingkungan agar tidak hanya berfokus pada sampah, tetapi juga pada pengolahan limbah cair rumah tangga."
+      },
+      {
+        "id": "D",
+        "text": "Rencana pembangunan IPAL menunjukkan orientasi keberlanjutan dengan mengembangkan inovasi ekologi secara bertahap dan berjangka panjang."
+      },
+      {
+        "id": "E",
+        "text": "Pembangunan IPAL dilakukan semata-mata sebagai strategi instan untuk memenangkan perlombaan antar-kelurahan."
+      }
+    ],
+    "correctAnswer": "CD",
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "explanation": "Pernyataan C benar karena teks menyebut IPAL memperluas penanganan ke limbah cair rumah tangga. Pernyataan D benar karena teks menegaskan program dilakukan secara bertahap dengan visi berkelanjutan jangka panjang, bukan proyek musiman.",
+    "topic": "Evaluasi Informasi Teks (PGK)",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Dari RT Inovatif Jadi Inspiratif"
+  },
+  {
+    "id": "BINDO-004",
+    "question": "Bacalah kutipan cerpen berikut!\n\n\"Di ruang bercat putih yang berbau karbol menyengat, Cemping meringkuk di balik jeruji besi keranjang jinjing. Bulu abu-abunya yang kusam meremang setiap kali derit pintu besi berbunyi. Meski tubuh kurusnya bergetar menahan dingin dan ketakutan, matanya yang bulat kuning tetap awas memindai setiap gerak bayangan di luar kandang. Ketika tangan berbalut sarung karet hijau terulur hendak meraih tengkuknya, ia tidak mencakar membabi buta. Ia hanya mendesis pelan, lalu beringsut taktis mencari celah ruang yang lebih aman untuk memposisikan badannya tetap kokoh.\"\n\nDalam kutipan cerpen tersebut, bagaimanakah penggambaran karakteristik watak tokoh Cemping?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tangguh, waspada, dan memiliki daya adaptasi taktis dalam menghadapi situasi tertekan"
+      },
+      {
+        "id": "B",
+        "text": "Penakut, pasrah, dan tidak berdaya melawan ancaman di sekelilingnya"
+      },
+      {
+        "id": "C",
+        "text": "Pendendam, buas, dan menyerang manusia tanpa perhitungan"
+      },
+      {
+        "id": "D",
+        "text": "Manja, malas bergerak, dan selalu menuntut perhatian perawat"
+      },
+      {
+        "id": "E",
+        "text": "Acuh tak acuh dan sama sekali tidak menyadari bahaya yang mengancam dirinya"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Watak Cemping diperlihatkan melalui responsnya yang tetap waspada (mata awas memindai), taktis (tidak mencakar membabi buta, melainkan beringsut mencari posisi aman), serta tubuh kurusnya yang kokoh menghadapi tekanan.",
+    "topic": "Analisis Karakter Tokoh Sastra",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Di Ruang Bercat Putih"
+  },
+  {
+    "id": "BINDO-005",
+    "question": "Bacalah kutipan cerpen berikut!\n\n\"Dinding putih tanpa jendela itu seolah mengimpit napasnya. Bau disinfektan bercampur desis uap pembersih menambah pekat suasana klaustrofobik di klinik hewan tersebut. Suara langkah sepatu bot karet Dok mendekat, disusul denting gunting bedah yang diletakkan di atas baki logam. Cemping meremas alas keranjang dengan cakarnya, menahan diri agar tidak panik meski seluruh insting liarnya mendesak untuk segera melompat kabur.\"\n\nBerdasarkan kutipan di atas, apakah reaksi kecemasan tokoh Cemping terhadap atmosfer klaustrofobik (ruang tertutup sempit) tervalidasi secara tekstual?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ya, tervalidasi melalui reaksi fisik Cemping yang meremas alas keranjang, napas terimpit, dan menahan insting liar untuk melompat kabur"
+      },
+      {
+        "id": "B",
+        "text": "Tidak tervalidasi, karena Cemping langsung menyambut langkah Dok dengan suara dengkuran yang tenang"
+      },
+      {
+        "id": "C",
+        "text": "Tidak tervalidasi, karena suasana ruang putih berbau karbol digambarkan memberi rasa damai bagi hewan yang dirawat"
+      },
+      {
+        "id": "D",
+        "text": "Ya, tetapi kecemasan Cemping semata-mata dipicu oleh rasa lapar yang belum terpenuhi sejak pagi hari"
+      },
+      {
+        "id": "E",
+        "text": "Tidak tervalidasi, karena Cemping tertidur pulas sesaat setelah diletakkan di atas baki logam"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Reaksi kecemasan Cemping tervalidasi eksplisit pada teks: napasnya terimpit oleh ruang tanpa jendela, mencengkeram alas keranjang dengan cakar, dan menahan gejolak insting untuk kabur akibat denting logam dan bau karbol.",
+    "topic": "Validasi Reaksi dan Atmosfer Teks",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Di Ruang Bercat Putih"
+  },
+  {
+    "id": "BINDO-006",
+    "question": "Bacalah teks berikut!\n\n\"Penerapan kecerdasan buatan (Artificial Intelligence/AI) dalam sektor pertanian presisi telah membawa pergeseran paradigma pada budi daya tanaman pangan di Indonesia. Melalui integrasi sensor Internet of Things (IoT) pada lahan, petani dapat memantau tingkat kelembapan tanah, suhu udara, serta kandungan hara secara waktu nyata (real-time). Citra drone yang diolah menggunakan algoritma pembelajaran mesin mampu mendeteksi serangan hama wereng beberapa hari sebelum gejala kerusakan tampak secara kasatmata. Dengan data presisi tersebut, penggunaan pestisida dan pupuk kimia dapat ditekan hingga 35%, sekaligus meminimalkan pencemaran air tanah akibat residu berlebih.\"\n\nGagasan utama (ide pokok) paragraf tersebut adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pengurangan penggunaan pestisida dan pupuk kimia pada lahan sawah di Indonesia"
+      },
+      {
+        "id": "B",
+        "text": "Keunggulan citra drone dalam memantau kerusakan tanaman akibat hama wereng"
+      },
+      {
+        "id": "C",
+        "text": "Pergeseran paradigma budi daya pertanian melalui penerapan kecerdasan buatan dalam pertanian presisi"
+      },
+      {
+        "id": "D",
+        "text": "Cara kerja sensor Internet of Things (IoT) dalam memantau kelembapan tanah dan suhu udara"
+      },
+      {
+        "id": "E",
+        "text": "Dampak buruk pencemaran air tanah yang diakibatkan oleh residu pupuk kimia berlebih"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Kalimat utama berada di awal paragraf (deduktif): 'Penerapan kecerdasan buatan (AI) dalam sektor pertanian presisi telah membawa pergeseran paradigma pada budi daya tanaman pangan di Indonesia'. Kalimat-kalimat berikutnya berfungsi sebagai penjelas spesifik teknologinya.",
+    "topic": "Gagasan Utama Paragraf",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Pertanian Presisi AI"
+  },
+  {
+    "id": "BINDO-007",
+    "question": "Bacalah paragraf berikut!\n\n\"(1) Adopsi teknologi pertanian cerdas di Indonesia menghadapi tantangan struktural yang cukup kompleks. (2) Sebagian besar petani gurem di pedesaan masih berusia di atas 50 tahun dengan tingkat literasi digital yang terbatas. (3) Harga gawai pintar dan peralatan sensor mutakhir masih relatif mahal bagi skala kepemilikan lahan di bawah 0,5 hektare. (4) Di samping itu, tanaman hortikultura seperti cabai dan tomat memiliki nilai jual yang fluktuatif di pasar induk. (5) Keterbatasan infrastruktur jaringan internet di pelosok sentra produksi pertanian turut memperlambat transmisi data telemetri ke server komputasi awan.\"\n\nKalimat yang TIDAK padu (sumbang) dalam paragraf di atas adalah kalimat nomor ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "(1)"
+      },
+      {
+        "id": "B",
+        "text": "(2)"
+      },
+      {
+        "id": "C",
+        "text": "(3)"
+      },
+      {
+        "id": "D",
+        "text": "(4)"
+      },
+      {
+        "id": "E",
+        "text": "(5)"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Paragraf membahas tantangan adopsi teknologi pertanian cerdas (usia/literasi digital, biaya perangkat sensor, dan infrastruktur internet). Kalimat (4) yang membicarakan fluktuasi harga cabai dan tomat di pasar induk tidak bertaut secara logis dengan topik utama (sumbang/inkoheren).",
+    "topic": "Kepaduan Paragraf (Koherensi Kalimat)",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Pertanian Presisi AI"
+  },
+  {
+    "id": "BINDO-008",
+    "question": "Berdasarkan konteks teks 'Penerapan AI dalam Pertanian Presisi', istilah 'waktu nyata (real-time)' memiliki makna yang paling tepat yaitu ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pencatatan data yang dilakukan secara manual setiap akhir pekan oleh petugas penyuluh"
+      },
+      {
+        "id": "B",
+        "text": "Penyajian dan pemrosesan data tepat pada saat kejadian fisik tersebut sedang berlangsung tanpa jeda waktu yang berarti"
+      },
+      {
+        "id": "C",
+        "text": "Perhitungan statistik berkala berdasarkan estimasi rata-rata cuaca pada musim sebelumnya"
+      },
+      {
+        "id": "D",
+        "text": "Pengiriman laporan perkiraan hasil panen setelah proses pemanenan selesai dikerjakan"
+      },
+      {
+        "id": "E",
+        "text": "Penyimpanan arsip digital dalam server cloud untuk dianalisis beberapa bulan kemudian"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Dalam ilmu komputer dan telemetri IoT, istilah 'real-time' (waktu nyata) merujuk pada pemrosesan dan transmisi data yang berlangsung seketika pada saat fenomena terjadi, memungkinkan respons instan.",
+    "topic": "Makna Istilah Teknis / Konseptual",
+    "difficulty": "easy",
+    "source": "TKA B. Indo - Pertanian Presisi AI"
+  },
+  {
+    "id": "BINDO-009",
+    "question": "Bacalah kutipan berikut!\n\n\"Meskipun investasi awal teknologi digital pertanian terbilang tinggi, efisiensi yang dihasilkan mampu menurunkan biaya operasional jangka panjang. Pupuk hanya disemprotkan pada koordinat tanaman yang kekurangan nutrisi. Oleh karena itu, rasio panen per hektare meningkat secara signifikan sekaligus menjaga daya dukung tanah untuk musim tanam berikutnya.\"\n\nHubungan logis antarkalimat yang ditandai dengan konjungsi 'Oleh karena itu' pada kutipan tersebut adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hubungan pertentangan terhadap kondisi investasi awal yang mahal"
+      },
+      {
+        "id": "B",
+        "text": "Hubungan penyimpulan akibat dari tindakan pemberian pupuk yang presisi sesuai kebutuhan tanaman"
+      },
+      {
+        "id": "C",
+        "text": "Hubungan penambahan informasi mengenai jenis pupuk yang digunakan petani"
+      },
+      {
+        "id": "D",
+        "text": "Hubungan pemilihan antara peningkatan panen atau penjagaan daya dukung tanah"
+      },
+      {
+        "id": "E",
+        "text": "Hubungan pengandaian terhadap target hasil panen di masa mendatang"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Konjungsi antarkalimat 'Oleh karena itu' berfungsi menarik simpulan akibat logis dari premis kalimat sebelumnya, yaitu efisiensi pemberian nutrisi presisi mengakibatkan peningkatan panen dan terjaganya daya dukung tanah.",
+    "topic": "Konjungsi Antarkalimat & Hubungan Logis",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Pertanian Presisi AI"
+  },
+  {
+    "id": "BINDO-010",
+    "question": "Manakah simpulan implisit (tersirat) yang paling tepat berdasarkan seluruh pembahasan artikel tentang AI dan Pertanian Presisi?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pertanian tradisional tanpa teknologi digital akan punah dalam waktu kurang dari satu tahun"
+      },
+      {
+        "id": "B",
+        "text": "Keberhasilan transformasi pertanian modern membutuhkan sinergi antara penyediaan teknologi terjangkau, edukasi literasi digital, dan perbaikan infrastruktur pedesaan"
+      },
+      {
+        "id": "C",
+        "text": "Petani berusia di atas 50 tahun sebaiknya dilarang mengelola lahan pertanian pangan"
+      },
+      {
+        "id": "D",
+        "text": "Seluruh jenis pupuk kimia harus segera dihentikan pemakaiannya mulai musim tanam tahun depan"
+      },
+      {
+        "id": "E",
+        "text": "Teknologi drone dapat sepenuhnya menggantikan peran tenaga kerja manusia dalam seluruh proses bercocok tanam"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Simpulan implisit yang komprehensif mengintegrasikan solusi atas tantangan yang dipaparkan dalam teks: perlunya sinergi teknologi yang ramah biaya, literasi digital petani, serta pemerataan infrastruktur internet pedesaan.",
+    "topic": "Inferensi / Simpulan Tersirat",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Pertanian Presisi AI"
+  },
+  {
+    "id": "BINDO-011",
+    "question": "Bacalah teks berikut!\n\n\"Standardisasi Quick Response Code Indonesian Standard (QRIS) oleh Bank Indonesia telah mengakselerasi inklusi keuangan bagi jutaan pelaku Usaha Mikro, Kecil, dan Menengah (UMKM). Transaksi non-tunai yang tercatat secara digital memudahkan pelaku usaha membangun riwayat kredit (credit scoring) formal. Hal ini membuka akses pembiayaan perbankan yang selama ini sulit diraih akibat ketiadaan pembukuan akuntansi standar. Kendati demikian, literasi keamanan siber di kalangan pedagang pasar tradisional masih rentan, terutama terkait modus penggantian stiker kode QR oleh oknum tidak bertanggung jawab.\"\n\nTujuan utama penulis dalam paragraf di atas adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengkritik Bank Indonesia karena memaksakan sistem pembayaran digital kepada pedagang pasar tradisional"
+      },
+      {
+        "id": "B",
+        "text": "Menjelaskan manfaat ganda QRIS bagi inklusi keuangan UMKM sekaligus menyoroti kerentanan keamanan siber yang perlu diwaspadai"
+      },
+      {
+        "id": "C",
+        "text": "Mengajak seluruh masyarakat untuk berhenti menggunakan uang tunai dalam kehidupan sehari-hari"
+      },
+      {
+        "id": "D",
+        "text": "Memaparkan tata cara teknis mencetak stiker kode QR agar tahan terhadap pemalsuan fisik"
+      },
+      {
+        "id": "E",
+        "text": "Menuntut pihak perbankan menghapus syarat riwayat kredit dalam penyaluran modal usaha"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Penulis menyajikan pandangan berimbang: menguraikan dampak positif QRIS dalam membuka akses kredit perbankan bagi UMKM, sekaligus mengingatkan risiko kejahatan siber (pemalsuan stiker QR) yang dialami pedagang.",
+    "topic": "Tujuan Penulis (Author's Purpose)",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Transformasi QRIS"
+  },
+  {
+    "id": "BINDO-012",
+    "question": "Perhatikan kalimat berikut dari teks QRIS!\n\n\"Transaksi non-tunai yang tercatat secara digital memudahkan pelaku usaha membangun riwayat kredit formal, [...] membuka akses pembiayaan perbankan yang selama ini sulit diraih.\"\n\nKonjungsi koordinatif atau penghubung antarklausa yang paling tepat untuk melengkapi bagian rumpang tersebut adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "sehingga"
+      },
+      {
+        "id": "B",
+        "text": "tetapi"
+      },
+      {
+        "id": "C",
+        "text": "melainkan"
+      },
+      {
+        "id": "D",
+        "text": "padahal"
+      },
+      {
+        "id": "E",
+        "text": "walaupun"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Klausa kedua ('membuka akses pembiayaan perbankan...') merupakan akibat wajar dan logis dari klausa pertama ('memudahkan membangun riwayat kredit formal'). Konjungsi subordinatif akibat yang tepat adalah 'sehingga'.",
+    "topic": "Konjungsi Koordinatif / Subordinatif",
+    "difficulty": "easy",
+    "source": "TKA B. Indo - Transformasi QRIS"
+  },
+  {
+    "id": "BINDO-013",
+    "question": "Berdasarkan wacana tentang QRIS, mengapa ketiadaan pembukuan akuntansi standar sebelumnya menjadi hambatan UMKM dalam memperoleh pinjaman modal bank?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bank menolak melayani nasabah yang tidak memiliki gelar sarjana ekonomi"
+      },
+      {
+        "id": "B",
+        "text": "Bank kesulitan menilai kelayakan dan kemampuan bayar (credit scoring) usaha tanpa data catatan arus kas yang tepercaya"
+      },
+      {
+        "id": "C",
+        "text": "Pedagang pasar tradisional tidak diizinkan memiliki rekening giro bank umum"
+      },
+      {
+        "id": "D",
+        "text": "Uang tunai hasil penjualan UMKM selalu dianggap memiliki nilai tukar yang lebih rendah"
+      },
+      {
+        "id": "E",
+        "text": "Peraturan perbankan mewajibkan seluruh transaksi dagang dicatat menggunakan komputer meja"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Lembaga keuangan formal membutuhkan bukti riwayat transaksi (credit scoring) untuk menakar risiko gagal bayar. Tanpa pembukuan yang terverifikasi, perbankan tidak memiliki dasar kuantitatif untuk mencairkan kredit.",
+    "topic": "Pemahaman Isi Tersurat Teks",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Transformasi QRIS"
+  },
+  {
+    "id": "BINDO-014",
+    "question": "Sikap (tone) penulis dalam menyikapi fenomena digitalisasi transaksi UMKM pada teks di atas dapat dikategorikan sebagai ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sinis dan pesimistis terhadap kemampuan pedagang pasar"
+      },
+      {
+        "id": "B",
+        "text": "Objektif dan konstruktif dalam menguraikan peluang serta mitigasi risiko"
+      },
+      {
+        "id": "C",
+        "text": "Apatis dan tidak memedulikan nasib keamanan konsumen"
+      },
+      {
+        "id": "D",
+        "text": "Eufemistik dan menutupi kelemahan sistem perbankan nasional"
+      },
+      {
+        "id": "E",
+        "text": "Agresif dan memprovokasi pembaca untuk menentang regulasi Bank Indonesia"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Penulis bersikap objektif dan konstruktif: ia mengapresiasi manfaat inklusi finansial secara rasional, namun secara kritis tetap menyoroti perlunya mitigasi risiko atas modus pemalsuan stiker QR.",
+    "topic": "Sikap Penulis (Author's Tone)",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Transformasi QRIS"
+  },
+  {
+    "id": "BINDO-015",
+    "question": "Berdasarkan masalah kerentanan penipuan stiker QR yang diuraikan dalam teks, solusi preventif yang paling tepat diterapkan oleh pedagang adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menghentikan seluruh transaksi digital dan kembali hanya menerima uang kertas tunai"
+      },
+      {
+        "id": "B",
+        "text": "Memeriksa notifikasi suara/aplikasi merchant secara berkala dan menempatkan kode QR di area yang terpantau kasir"
+      },
+      {
+        "id": "C",
+        "text": "Meminta pembeli menitipkan kartu identitas saat melakukan pemindaian barcode"
+      },
+      {
+        "id": "D",
+        "text": "Menolak pembeli yang membayar dengan nominal di bawah sepuluh ribu rupiah"
+      },
+      {
+        "id": "E",
+        "text": "Menempelkan puluhan stiker QR cadangan di berbagai sudut toko"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Solusi operasional yang efektif terhadap modus penggantian stiker adalah pengawasan fisik (stiker QR diposisikan dekat kasir) serta konfirmasi real-time melalui notifikasi suara atau aplikasi kasir pedagang.",
+    "topic": "Solusi dan Pemecahan Masalah Teks",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Transformasi QRIS"
+  },
+  {
+    "id": "BINDO-016",
+    "question": "Bacalah kutipan cerpen berikut!\n\n\"Klak-kluk, klak-kluk. Ritme kayu torop dan sisir tenun itu telah berdentang selama lebih dari empat dasawarsa dari tangan keriput Pak Wardoyo. Di sudut bengkel kerja yang temaram, ia memasukkan helai demi helai pakan kapas ke sela jalinan lungsi berpewarna alami akar mengkudu. Bagi Wardoyo, selembar kain lurik bukan sekadar komoditas penutup raga, melainkan rajutan doa dan kesabaran. Ketika pabrik garmen modern mampu mencetak ribuan meter kain sintetis dalam hitungan jam, Wardoyo tetap setia pada tempo lambatnya: sebulan hanya menghasilkan dua helai kain bermotif telupat yang sarat makna filosofis perlindungan jiwa.\"\n\nNilai moral dan budaya yang paling menonjol dalam kutipan cerpen di atas adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kesetiaan menjaga warisan tradisi luhur dengan integritas, kesabaran, dan penghayatan makna hidup"
+      },
+      {
+        "id": "B",
+        "text": "Keserakahan menimbun bahan baku alami untuk menaikkan harga jual di pasar seni"
+      },
+      {
+        "id": "C",
+        "text": "Ketakutan yang berlebihan terhadap kemajuan mesin pabrik modern"
+      },
+      {
+        "id": "D",
+        "text": "Kekecewaan mendalam seorang perajin yang ditinggalkan oleh seluruh pelanggannya"
+      },
+      {
+        "id": "E",
+        "text": "Kepatuhan membabi buta tanpa mau mempelajari teknik manajemen bisnis modern"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Nilai moral dan budaya terefleksi dari dedikasi Pak Wardoyo yang selama 40 tahun setia merawat tenun tradisi dengan bahan alami dan motif filosofis, mengedepankan kualitas batin dibanding kecepatan produksi massal.",
+    "topic": "Nilai Kehidupan dalam Karya Sastra",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Deru Tenun Tradisional"
+  },
+  {
+    "id": "BINDO-017",
+    "question": "Perhatikan kalimat kutipan berikut!\n\n\"Bagi Wardoyo, selembar kain lurik bukan sekadar komoditas penutup raga, melainkan rajutan doa dan kesabaran.\"\n\nMajas (gaya bahasa) yang digunakan dalam frasa 'rajutan doa dan kesabaran' adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metafora, membandingkan lembaran kain tenun secara langsung dengan wujud doa dan kesabaran abstrak"
+      },
+      {
+        "id": "B",
+        "text": "Litotes, merendahkan diri dengan menganggap kain tenun tidak memiliki harga"
+      },
+      {
+        "id": "C",
+        "text": "Hiperbola, membesar-besarkan kekuatan fisik sehelai benang kapas"
+      },
+      {
+        "id": "D",
+        "text": "Sinekdoke pars pro toto, menyebutkan sebagian untuk menggambarkan keseluruhan"
+      },
+      {
+        "id": "E",
+        "text": "Ironi, menyindir orang-orang yang tidak mau membeli kain tradisional"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Frasa tersebut merupakan majas metafora (perbandingan implisit langsung), di mana kain fisik disamakan nilainya dengan kualitas abstrak spiritual ('rajutan doa dan kesabaran') tanpa kata pembanding seperti 'bak' atau 'laksana'.",
+    "topic": "Gaya Bahasa / Majas",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Deru Tenun Tradisional"
+  },
+  {
+    "id": "BINDO-018",
+    "question": "Konflik batin tersirat yang dihadapi oleh tokoh Pak Wardoyo dalam konteks cerpen tersebut berkaitan dengan ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pertentangan antara mempertahankan proses manual bernilai filosofis dan kepungan efisiensi industri garmen modern yang serbacepat"
+      },
+      {
+        "id": "B",
+        "text": "Kemarahan kepada pemerintah daerah yang melarang penggunaan pewarna alami dari akar mengkudu"
+      },
+      {
+        "id": "C",
+        "text": "Perselisihan warisan bengkel tenun dengan sanak saudaranya di desa"
+      },
+      {
+        "id": "D",
+        "text": "Keinginan membeli mesin tenun listrik tetapi ditipu oleh calo mesin bekas"
+      },
+      {
+        "id": "E",
+        "text": "Kebingungan menentukan motif kain pesanan pembeli mancanegara"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Konflik batin tersirat timbul dari ketegangan antara idealisme perajin tradisional yang memegang teguh 'tempo lambat' sarat makna spiritual melawan arus modernitas pabrik garmen yang mengagungkan kuantitas cepat.",
+    "topic": "Analisis Konflik Cerita",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Deru Tenun Tradisional"
+  },
+  {
+    "id": "BINDO-019",
+    "question": "Kata 'temaram' dalam frasa 'Di sudut bengkel kerja yang temaram' mengisyaratkan latar suasana berupa ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ruangan yang bising dengan sorot lampu panggung yang menyilaukan"
+      },
+      {
+        "id": "B",
+        "text": "Ruang kerja dengan pencahayaan redup, hening, dan kental dengan nuansa kontemplatif perenungan"
+      },
+      {
+        "id": "C",
+        "text": "Halaman terbuka di bawah terik matahari siang yang membakar"
+      },
+      {
+        "id": "D",
+        "text": "Ruang pameran kaca yang megah dan gemerlap di pusat perbelanjaan"
+      },
+      {
+        "id": "E",
+        "text": "Gudang gelap gulita tanpa setitik pun cahaya yang masuk"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Kata 'temaram' berarti agak gelap / remang-remang. Dalam konteks cerpen, suasana temaram membangun kesan kesederhanaan, keheningan, dan kedalaman perenungan tokoh dalam menekuni profesinya.",
+    "topic": "Analisis Latar Suasana Sastra",
+    "difficulty": "easy",
+    "source": "TKA B. Indo - Deru Tenun Tradisional"
+  },
+  {
+    "id": "BINDO-020",
+    "question": "Sudut pandang (point of view) yang digunakan pengarang dalam kutipan cerpen 'Deru Tenun Tradisional' adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sudut pandang orang pertama pelaku utama (tokoh 'aku')"
+      },
+      {
+        "id": "B",
+        "text": "Sudut pandang orang pertama pelaku sampingan"
+      },
+      {
+        "id": "C",
+        "text": "Sudut pandang orang ketiga serbatahu (diaan), di mana narator mengamati tindakan fisik dan menyelami pikiran tokoh Wardoyo"
+      },
+      {
+        "id": "D",
+        "text": "Sudut pandang orang kedua (tokoh 'kamu')"
+      },
+      {
+        "id": "E",
+        "text": "Sudut pandang campuran yang berganti-ganti di setiap baris kalimat"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Narator menggunakan kata ganti orang ketiga ('Pak Wardoyo', 'ia') serta mengetahui isi hati dan filosofi batin tokoh ('Bagi Wardoyo, selembar kain lurik bukan sekadar...'). Ini merupakan ciri khas sudut pandang orang ketiga serbatahu (omniscient third person).",
+    "topic": "Sudut Pandang Penceritaan",
+    "difficulty": "easy",
+    "source": "TKA B. Indo - Deru Tenun Tradisional"
+  },
+  {
+    "id": "BINDO-021",
+    "question": "Bacalah teks ilmiah populer berikut!\n\n\"Organisasi Kesehatan Dunia (WHO) menetapkan resistensi antimikroba (Antimicrobial Resistance/AMR) sebagai salah satu dari sepuluh ancaman kesehatan global paling mendesak. AMR terjadi ketika bakteri, virus, jamur, dan parasit bermutasi secara genetik sehingga kebal terhadap obat-obatan antibiotik yang dirancang untuk membunuhnya. Fenomena 'pandemi senyap' ini sebagian besar dipicu oleh peresepan antibiotik yang tidak tepat sasaran, penghentian konsumsi obat sebelum tuntas, serta penggunaan antibiotik sebagai pemacu pertumbuhan pada peternakan hewani. Tanpa intervensi terpadu lintas sektor (pendekatan One Health), infeksi ringan seperti luka gores atau operasi medis rutin dapat kembali menjadi vonis yang mematikan pada masa depan.\"\n\nPernyataan berikut yang merupakan FAKTA sesuai teks di atas adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "WHO telah menetapkan resistensi antimikroba sebagai salah satu dari sepuluh ancaman kesehatan global utama"
+      },
+      {
+        "id": "B",
+        "text": "Seluruh jenis bakteri di dunia saat ini sudah tidak mempan diobati dengan antibiotik apa pun"
+      },
+      {
+        "id": "C",
+        "text": "Operasi medis dipastikan tidak akan bisa dilaksanakan lagi oleh dokter mulai tahun depan"
+      },
+      {
+        "id": "D",
+        "text": "Peternak hewani di seluruh dunia sengaja meracuni hewan ternak dengan obat keras"
+      },
+      {
+        "id": "E",
+        "text": "Konsumsi antibiotik seharusnya dihentikan sesegera mungkin begitu demam turun pada hari pertama"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Opsi A adalah fakta eksplisit pada kalimat pertama teks: 'WHO menetapkan resistensi antimikroba sebagai salah satu dari sepuluh ancaman kesehatan global paling mendesak'. Opsi lainnya berupa kekeliruan informasi atau distorsi isi teks.",
+    "topic": "Fakta vs Opini dalam Teks Ilmiah",
+    "difficulty": "easy",
+    "source": "TKA B. Indo - Krisis AMR"
+  },
+  {
+    "id": "BINDO-022",
+    "question": "Mengapa fenomena resistensi antimikroba (AMR) pada teks di atas dijuluki sebagai 'pandemi senyap' (silent pandemic)?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Karena bakteri penyebab infeksi tidak mengeluarkan suara apa pun saat menyerang tubuh manusia"
+      },
+      {
+        "id": "B",
+        "text": "Karena dampaknya berlangsung secara perlahan, tidak menimbulkan kepanikan dramatis layaknya virus flu mendadak, namun secara akumulatif mengikis efektivitas sistem medis modern"
+      },
+      {
+        "id": "C",
+        "text": "Karena seluruh korban infeksi bakteri kehilangan kemampuan untuk berbicara dan mendengar"
+      },
+      {
+        "id": "D",
+        "text": "Karena para ilmuwan di laboratorium dilarang memberitahukan temuan mutasi bakteri kepada publik"
+      },
+      {
+        "id": "E",
+        "text": "Karena penyakit ini hanya menjangkiti orang-orang yang tinggal di kawasan hutan belantara yang sunyi"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Julukan 'pandemi senyap' dipakai karena ancaman kekebalan bakteri berkembang diam-diam tanpa kepanikan heboh harian, namun secara sistematis melumpuhkan fondasi pengobatan medis modern.",
+    "topic": "Interpretasi Frasa Kontekstual",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Krisis AMR"
+  },
+  {
+    "id": "BINDO-023",
+    "question": "Berdasarkan teks, manakah tindakan berikut yang secara langsung memicu timbulnya bakteri superbug yang kebal obat?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mencuci tangan menggunakan sabun dan air mengalir sebelum makan"
+      },
+      {
+        "id": "B",
+        "text": "Menghentikan konsumsi antibiotik sebelum durasi yang diresepkan dokter habis hanya karena merasa badan sudah membaik"
+      },
+      {
+        "id": "C",
+        "text": "Menjalani vaksinasi lengkap sesuai jadwal imunisasi nasional"
+      },
+      {
+        "id": "D",
+        "text": "Mengonsumsi makanan dengan gizi seimbang dan memperbanyak serat buah"
+      },
+      {
+        "id": "E",
+        "text": "Berkonsultasi dengan dokter spesialis saat mengalami gejala demam berkelanjutan"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Penghentian dini konsumsi antibiotik menyisakan bakteri terkuat yang belum mati tuntas. Bakteri yang bertahan ini kemudian mengalami mutasi genetik dan mewariskan kekebalan (resistensi) kepada generasi bakteri berikutnya.",
+    "topic": "Hubungan Sebab-Akibat Tekstual",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Krisis AMR"
+  },
+  {
+    "id": "BINDO-024",
+    "question": "Konsep pendekatan 'One Health' yang disinggung pada akhir paragraf menyiratkan bahwa pengendalian resistensi antibiotik harus melibatkan keterpaduan antara sektor ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kesehatan manusia, kesehatan hewan ternak, dan kelestarian ekosistem lingkungan hidup"
+      },
+      {
+        "id": "B",
+        "text": "Perbankan komersial, bursa saham, dan perpajakan nasional"
+      },
+      {
+        "id": "C",
+        "text": "Pendidikan anak usia dini, pariwisata bahari, dan industri penerbangan"
+      },
+      {
+        "id": "D",
+        "text": "Kepolisian, kejaksaan, dan militer pertahanan udara"
+      },
+      {
+        "id": "E",
+        "text": "Teknologi perfilman, periklanan digital, dan media penyiaran televisi"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "One Health adalah pendekatan integratif global yang mengakui bahwa kesehatan manusia saling terhubung erat dengan kesehatan hewan (peternakan yang memakai antibiotik) serta kebersihan lingkungan (limbah farmasi di air).",
+    "topic": "Wawasan Konsep Global (Literasi Sains)",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Krisis AMR"
+  },
+  {
+    "id": "BINDO-025",
+    "question": "Apa konsekuensi logis paling berbahaya jika krisis resistensi antimikroba gagal dikendalikan oleh masyarakat dunia?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Harga termometer digital di apotek akan mengalami lonjakan inflasi"
+      },
+      {
+        "id": "B",
+        "text": "Prosedur bedah modern, transplantasi organ, dan penanganan luka sederhana menjadi berisiko tinggi memicu kematian akibat tiadanya obat penangkal infeksi"
+      },
+      {
+        "id": "C",
+        "text": "Masyarakat akan dilarang memelihara hewan ternak seperti sapi dan ayam selamanya"
+      },
+      {
+        "id": "D",
+        "text": "Pabrik kimia di seluruh dunia akan ditutup secara serentak oleh PBB"
+      },
+      {
+        "id": "E",
+        "text": "Semua rumah sakit harus mengganti seluruh peralatan medis menjadi berbahan kayu"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Jika antibiotik kehilangan kemampuannya membunuh bakteri, prosedur medis yang bergantung pada proteksi infeksi (operasi sesar, kemoterapi, transplantasi, penjahitan luka) akan berujung fatal akibat infeksi sekunder yang tak terobati.",
+    "topic": "Prediksi dan Implikasi Logis Teks",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Krisis AMR"
+  },
+  {
+    "id": "BINDO-026",
+    "question": "Bacalah kalimat berikut!\n\n\"Meskipun para peserta daripada seminar itu telah hadir sejak pagi, namun acara baru dapat dimulai setelah direktur utama memberikan kata sambutannya.\"\n\nPerbaikan kalimat di atas agar menjadi kalimat yang efektif dan baku sesuai kaidah tata bahasa Indonesia adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meskipun para peserta seminar telah hadir sejak pagi, acara baru dapat dimulai setelah direktur utama memberikan sambutan."
+      },
+      {
+        "id": "B",
+        "text": "Meskipun peserta daripada seminar itu hadir sejak pagi, namun acara baru dimulai setelah direktur utama bersambut."
+      },
+      {
+        "id": "C",
+        "text": "Walaupun para peserta-peserta seminar hadir dari pagi, tetapi acara baru mulai sesudah direktur utama berpidato."
+      },
+      {
+        "id": "D",
+        "text": "Karena peserta seminar telah hadir sejak pagi, acara baru dapat dimulai meskipun direktur utama belum hadir."
+      },
+      {
+        "id": "E",
+        "text": "Para peserta daripada seminar hadir pagi-pagi sekali, sehingga acara pun dimulai dengan sambutan direktur utama."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Kalimat asal mengalami beberapa kesalahan: (1) kata 'daripada' tidak tepat dipakai untuk menyatakan kepemilikan/asal peserta, (2) pasangan konjungsi ganda 'Meskipun ... namun' merusak struktur anak-induk kalimat, (3) 'kata sambutannya' mengandung pleonasme possessif. Bentuk baku efektif adalah opsi A.",
+    "topic": "Perbaikan Kalimat Tidak Efektif",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Kaidah Sintaksis & Efektivitas"
+  },
+  {
+    "id": "BINDO-027",
+    "question": "Penulisan tanda baca yang tepat sesuai dengan Pedoman Umum Ejaan Bahasa Indonesia (EYD Edisi V) terdapat pada kalimat ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ibu membeli: apel, jeruk, dan mangga, di pasar tradisional."
+      },
+      {
+        "id": "B",
+        "text": "Prof. Dr. Ir. H. Bambang Sudarsono, M.Sc. resmi dikukuhkan sebagai guru besar bidang rekayasa material."
+      },
+      {
+        "id": "C",
+        "text": "Surat kabar itu terbit di Jakarta; bukan di Surabaya?."
+      },
+      {
+        "id": "D",
+        "text": "Karena lelah sekali; Amin langsung tertidur di kursi."
+      },
+      {
+        "id": "E",
+        "text": "Wah indah sekali pemandangan di Danau Toba itu?."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Penulisan gelar akademik, singkatan nama, dan koma pembatas gelar pada opsi B sesuai kaidah EYD V: titik setelah singkatan gelar (Prof., Dr., Ir., H., M.Sc.) dan koma di antara nama diri serta gelar berikutnya. Opsi lain salah penggunaan tanda titik dua, titik koma, dan kombinasi tanda baca.",
+    "topic": "Tanda Baca Sesuai EYD Edisi V",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Ejaan & Tanda Baca"
+  },
+  {
+    "id": "BINDO-028",
+    "question": "Penulisan kata serapan dan huruf kapital yang seluruhnya benar dan baku sesuai KBBI dan EYD V terdapat pada kalimat ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pemerintah sedang menguji efektifitas sistim hidrolik buatan jepang."
+      },
+      {
+        "id": "B",
+        "text": "Kementrian Kesehatan mengimbau masyarakat mematuhi protokol kesehatan demi keselamatan bersama."
+      },
+      {
+        "id": "C",
+        "text": "Uji efektivitas sistem pembayaran elektronik dilakukan langsung oleh para pakar di pulau Jawa."
+      },
+      {
+        "id": "D",
+        "text": "Penelitian inovatif ini menguji efektivitas sistem filtrasi air di Pulau Jawa dengan metode ilmiah yang baku."
+      },
+      {
+        "id": "E",
+        "text": "Kwalitas produk ekspor itu ditentukan oleh standarisasi manajemen mutu internasional."
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Pada opsi D: 'efektivitas' (baku, bukan efektifitas), 'sistem' (baku, bukan sistim), 'metode' (baku, bukan metoda), dan 'Pulau Jawa' (huruf kapital karena diikuti nama geografis diri). Opsi lain mengandung kata nonbaku seperti 'efektifitas', 'sistim', 'Kementrian', 'kwalitas', 'standarisasi'.",
+    "topic": "Penulisan Kata Serapan & Huruf Kapital",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Kata Serapan & Ortografi"
+  },
+  {
+    "id": "BINDO-029",
+    "question": "Bacalah teks rumpang berikut!\n\n\"Perubahan iklim global memicu anomali cuaca ekstrem di berbagai belahan dunia. Produksi serealia di kawasan subtropis mengalami penurunan tajam akibat kekeringan berkepanjangan. [...], ketahanan pangan di negara-negara berkembang kini berada pada titik paling rentan sepanjang dua dekade terakhir.\"\n\nKonjungsi antarkalimat yang paling tepat untuk mengisi bagian rumpang adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Akibatnya"
+      },
+      {
+        "id": "B",
+        "text": "Sebaliknya"
+      },
+      {
+        "id": "C",
+        "text": "Akan tetapi"
+      },
+      {
+        "id": "D",
+        "text": "Meskipun demikian"
+      },
+      {
+        "id": "E",
+        "text": "Dengan kata lain"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Kalimat sebelumnya memaparkan penyebab: anomali cuaca ekstrem dan penurunan panen serealia akibat kekeringan. Kalimat rumpang menyajikan konsekuensi langsung (akibat) bagi kerentanan pangan dunia. Konjungsi kausalitas antarkalimat yang tepat adalah 'Akibatnya'.",
+    "topic": "Konjungsi Antarkalimat",
+    "difficulty": "easy",
+    "source": "TKA B. Indo - Kohesi & Konjungsi"
+  },
+  {
+    "id": "BINDO-030",
+    "question": "Perhatikan kalimat luas berikut!\n\n\"Kementerian Lingkungan Hidup dan Kehutanan telah menyosialisasikan program bank sampah mandiri kepada seluruh warga pemukiman padat sejak bulan lalu.\"\n\nPola fungsi sintaksis inti dari kalimat di atas adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Subjek - Predikat - Objek (S - P - O)"
+      },
+      {
+        "id": "B",
+        "text": "Subjek - Predikat - Pelengkap (S - P - Pel)"
+      },
+      {
+        "id": "C",
+        "text": "Subjek - Predikat - Keterangan (S - P - K)"
+      },
+      {
+        "id": "D",
+        "text": "Predikat - Subjek - Objek (P - S - O)"
+      },
+      {
+        "id": "E",
+        "text": "Subjek - Predikat - Objek - Keterangan 1 - Keterangan 2 (S - P - O - K - K)"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "Analisis jabatan kata:\n- 'Kementerian Lingkungan Hidup dan Kehutanan' = Subjek (S)\n- 'telah menyosialisasikan' = Predikat verba transitif (P)\n- 'program bank sampah mandiri' = Objek (O)\n- 'kepada seluruh warga pemukiman padat' = Keterangan sasaran (K1)\n- 'sejak bulan lalu' = Keterangan waktu (K2).\nMaka susunan lengkap fungsi sintaksisnya adalah S - P - O - K - K (Opsi E).",
+    "topic": "Analisis Fungsi Sintaksis Kalimat (SPOK)",
+    "difficulty": "medium",
+    "source": "TKA B. Indo - Tata Bahasa & Sintaksis"
+  },
+  {
+    "id": "BINDO-031",
+    "question": "Bacalah teks berikut!\n\n\"(1) Mengapa banyak petani yang menggunakan benih asalan, namun tidak merasa sudah dirugikan? (2) Ada anggapan yang keliru oleh para petani. (3) Jika kebun menggunakan benih palsu, dipastikan tidak akan menghasilkan buah.\n(4) Kenyataannya tidak demikian. (5) Tanaman asal benih palsu juga masih menghasilkan buah. (6) Masalahnya, kebanyakan petani merasa sukses ketika tanaman sudah menghasilkan, tanpa pernah menghitung berapa hasil aktual yang sesungguhnya diperoleh. (7) Kerugian akibat benih palsu akan terlihat jika petani melakukan perhitungan terhadap hasil panen. (8) Umumnya, produksi kebun yang menggunakan bahan tanam asalan, mengacu pada penelitian PPKS. (9) Hanya 50 persen hasil yang bisa dicapai jika menggunakan benih bermutu.\n(10) Petani kelapa sawit di salah satu Kabupaten di Sumatera Utara, melalui sebuah penelitian LSM kelapa sawit, hanya memperoleh hasil sepuluh ton TBS/hektare/tahun meskipun umur tanamannya sudah mencapai 14 tahun. (11) Padahal, jika menggunakan benih bermutu, petani bisa meraih produksi hingga 20 ton/hektare/tahun sekalipun dengan pemeliharaan yang kurang baik. (12) Produksi pun bisa mencapai 30 ton TBS/hektare/tahun jika melakukan pemeliharaan yang intensif. (13) Dengan harga TBS Rp1.500,00/kg, dengan menggunakan benih palsu, maka petani kehilangan pendapatan hingga Rp15 juta/hektare setiap tahun dengan asumsi hasil sepuluh ton per hektare. (14) Oleh sebab itu, kerugian akibat menggunakan benih palsu tidak selalu berupa tanaman tidak menghasilkan. (15) Bisa saja tanaman menghasilkan, tetapi produktivitasnya jauh di bawah tanaman yang berasal dari benih bermutu.\n(Diadaptasi dari disbun.kaltimprov.go.id)\"\n\nTentukan SESUAI atau TIDAK SESUAI untuk setiap pernyataan berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Semua petani merasa sukses ketika tanaman sudah menghasilkan.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Tidak Sesuai"
+      },
+      {
+        "id": "1",
+        "text": "Kerugian akibat benih palsu terlihat jika petani melakukan perhitungan terhadap hasil panen.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "2",
+        "text": "Kerugian akibat benih palsu tidak selalu berupa tanaman tidak menghasilkan.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      }
+    ],
+    "explanation": "Pembahasan:\n- Pernyataan 1 (TIDAK SESUAI): Kalimat (6) menyatakan 'kebanyakan petani', bukan semua petani (waspada terhadap kata mutlak seperti 'semua').\n- Pernyataan 2 (SESUAI): Sesuai dengan kalimat (7) 'Kerugian akibat benih palsu akan terlihat jika petani melakukan perhitungan terhadap hasil panen.'\n- Pernyataan 3 (SESUAI): Sesuai dengan kalimat (14) 'kerugian akibat menggunakan benih palsu tidak selalu berupa tanaman tidak menghasilkan.'",
+    "topic": "Kesesuaian Informasi Teks",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-032",
+    "question": "Berdasarkan Bacaan 1 di atas, hubungan koherensi antara paragraf ke-2 dan ke-3 adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "alasan penggunaan benih palsu di Sumatera Utara."
+      },
+      {
+        "id": "B",
+        "text": "tujuan dari penggunaan benih palsu yang ternyata tidak sebanding dengan benih bermutu."
+      },
+      {
+        "id": "C",
+        "text": "perbandingan hasil dari benih asalan dan benih bermutu."
+      },
+      {
+        "id": "D",
+        "text": "akibat yang didapatkan dari benih palsu dan benih bermutu yang diambil dari penelitian."
+      },
+      {
+        "id": "E",
+        "text": "asumsi benih palsu dapat menghasilkan buah."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Paragraf ke-2 menyatakan secara umum bahwa produksi kebun yang memakai benih asalan hanya menghasilkan sekitar 50 persen dibandingkan jika menggunakan benih bermutu. Paragraf ke-3 memperkuat dan merinci pernyataan tersebut dengan data komparasi angka hasil panen (10 ton/ha/tahun untuk benih palsu vs 20–30 ton/ha/tahun untuk benih bermutu). Oleh karena itu, hubungan koherensi kedua paragraf berpusat pada perbandingan hasil antara benih asalan dan benih bermutu (Opsi C).",
+    "topic": "Koherensi Antarparagraf",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-033",
+    "question": "Perhatikan kutipan berikut!\n\n\"Padahal, jika menggunakan benih bermutu, petani bisa meraih produksi hingga 20 ton/hektare/tahun sekalipun dengan pemeliharaan yang kurang baik. Produksi pun bisa mencapai 30 ton TBS/hektare/tahun jika melakukan pemeliharaan yang intensif.\"\n\nMaksud yang TIDAK TEPAT berdasarkan kutipan dan bacaan di atas adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Petani dapat hasil yang baik jika menggunakan benih bermutu, bahkan dengan pemeliharaan yang kurang baik."
+      },
+      {
+        "id": "B",
+        "text": "Produksi bisa mencapai 30 ton TBS/hektare/tahun sekalipun menggunakan benih asalan."
+      },
+      {
+        "id": "C",
+        "text": "Produksi bisa mencapai 30 ton TBS/hektare/tahun jika melakukan pemeliharaan yang intensif."
+      },
+      {
+        "id": "D",
+        "text": "Dengan pemeliharaan yang intensif dan benih bermutu, petani bisa mencapai produksi 30 ton TBS/hektare/tahun."
+      },
+      {
+        "id": "E",
+        "text": "Jika melakukan pemeliharaan yang intensif, petani dapat meraih hasil panen yang lebih maksimal."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Pada teks dinyatakan bahwa angka produksi 20–30 ton TBS/hektare/tahun hanya dapat dicapai apabila menggunakan benih bermutu. Tanaman dari benih asalan/palsu di lapangan hanya menghasilkan rata-rata 10 ton TBS/hektare/tahun. Maka opsi B yang menyatakan hasil 30 ton dapat dicapai sekalipun memakai benih asalan merupakan pernyataan yang TIDAK TEPAT.",
+    "topic": "Pemahaman Isi Bacaan",
+    "difficulty": "easy",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-034",
+    "question": "Berdasarkan Bacaan 1, makna tersirat dalam bacaan tersebut relevan dengan ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Banyak petani yang selalu memeriksa benih sebelum bercocok tanam."
+      },
+      {
+        "id": "B",
+        "text": "Banyak petani yang tidak memperhitungkan hasil panen dengan perbandingan antara menggunakan benih palsu dan benih berkualitas."
+      },
+      {
+        "id": "C",
+        "text": "Jika menggunakan benih bermutu, petani dipastikan mendapat hasil produksi yang tinggi."
+      },
+      {
+        "id": "D",
+        "text": "Petani baru menyadari akibat benih palsu telah terjadi setelah melakukan perhitungan detail."
+      },
+      {
+        "id": "E",
+        "text": "Benih palsu dan benih bermutu tidak berdampak pada hasil signifikan."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Kalimat (6) menyatakan: 'kebanyakan petani merasa sukses ketika tanaman sudah menghasilkan, tanpa pernah menghitung berapa hasil aktual yang sesungguhnya diperoleh'. Kalimat ini menyiratkan bahwa banyak petani merasa puas hanya karena tanamannya berbuah, tanpa menghitung dan membandingkan kehilangan potensi hasil dibanding benih berkualitas (Opsi B).",
+    "topic": "Makna Tersirat Wacana",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-035",
+    "question": "Bacalah puisi berikut!\n\n\"Huesca\njiwa di dunia yang hilang\njiwa jiwa sayang, kenangan padamu adalah derita di sisiku\nbayangan yang bikin tinjauan beku\n\nangin bangkit ketika senja\nngingatkan musim gugur akan tiba\naku cemas bisa kehilangan kau\naku cemas pada kecemasanku sendiri\n\ndi batu penghabisan ke Huesca\nbatas terakhir dari kebangsaan kita\nkenanglah sayang, dengan mesra\nkau kubayangkan di sisiku ada\n\ndan jika untung malang menghamparkan\naku dalam kuburan dangkal\ningatlah sebisamu segala yang indah\ndan cintaku yang kekal\n\n(Puisi 'Huesca' karya John Cornford diterjemahkan oleh Chairil Anwar)\"\n\nPerhatikan larik: 'di batu penghabisan ke Huesca / batas terakhir dari kebangsaan kita'. Makna kiasan batu penghabisan dan batas terakhir memperjelas kondisi yang dialami aku lirik (penyair) tentang ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "perpisahan antara penyair dengan orang yang dikasihi."
+      },
+      {
+        "id": "B",
+        "text": "situasi kejiwaan yang penuh dinamika kehidupan."
+      },
+      {
+        "id": "C",
+        "text": "setiap perjumpaan akan dibatasi dengan perpisahan."
+      },
+      {
+        "id": "D",
+        "text": "semua ikhtiar harus dilakukan sampai batas kemampuan."
+      },
+      {
+        "id": "E",
+        "text": "apa pun hasil akhirnya harus disikapi dengan kebanggaan."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Aku lirik (penyair) berada di garis terdepan perbatasan menuju medan pertempuran Huesca dan terus membayangkan kekasihnya ('kau') yang berada jauh di belakang. Ungkapan 'batu penghabisan' dan 'batas terakhir' memperjelas situasi perpisahan antara penyair dan orang yang dicintainya sebelum ia gugur atau bertaruh nyawa di medan perang (Opsi A).",
+    "topic": "Makna Kiasan & Simbol Puisi",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-036",
+    "question": "Berdasarkan puisi \"Huesca\" di atas, perhatikan larik: 'angin bangkit ketika senja / ngingatkan musim gugur akan tiba'. Makna citraan ketika senja dan musim gugur mengonkretkan gagasan penyair tentang ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "pergantian hari dan musim."
+      },
+      {
+        "id": "B",
+        "text": "batas akhir aktivitas manusia."
+      },
+      {
+        "id": "C",
+        "text": "suasana kedukaan di ujung waktu."
+      },
+      {
+        "id": "D",
+        "text": "siap menghadapi perubahan waktu."
+      },
+      {
+        "id": "E",
+        "text": "kondisi menjelang akhir kehidupan."
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "'Senja' (penghujung hari) dan 'musim gugur' (musim saat daun berguguran menjelang musim dingin) adalah perlambang atau citraan tentang berakhirnya sesuatu. Dalam konteks puisi ini, citraan tersebut berkaitan langsung dengan kecemasan akan kematian dan bayangan 'kuburan dangkal', sehingga mengonkretkan kondisi menjelang akhir kehidupan/ajal (Opsi E).",
+    "topic": "Citraan & Simbolisme Puisi",
+    "difficulty": "hard",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-037",
+    "question": "Suasana hati yang paling kuat muncul setelah membaca puisi \"Huesca\" tersebut adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "keriangan hati saat musim gugur sudah tiba."
+      },
+      {
+        "id": "B",
+        "text": "kemuraman saat senja hari di musim gugur."
+      },
+      {
+        "id": "C",
+        "text": "keadaan gersang karena daun berguguran."
+      },
+      {
+        "id": "D",
+        "text": "kecemasan karena takut kehilangan orang terkasih."
+      },
+      {
+        "id": "E",
+        "text": "kebimbangan hati menunggu pergantian musim."
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Kunci suasana hati tercermin tegas pada bait kedua larik: 'aku cemas bisa kehilangan kau / aku cemas pada kecemasanku sendiri'. Latar senja dan musim gugur hanya sarana pembangun suasana, sedangkan suasana batin utamanya adalah kecemasan mendalam karena takut berpisah dan kehilangan orang yang dicintai (Opsi D).",
+    "topic": "Suasana Batin Puisi",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-038",
+    "question": "Bacalah kedua teks berikut!\n\nTeks 1A\n(1) Masalah air bersih merupakan hal yang paling fatal bagi kehidupan kita. (2) Setiap hari kita membutuhkan air bersih untuk minum, sekaligus digunakan untuk memasak, mandi, mencuci dan sebagainya. (3) Dengan air yang bersih tentunya membuat kita terhindar dari penyakit. (4) Seperti kita tahu, saat ini masalah air bersih merupakan barang yang langka di negeri tercinta kita ini, apalagi di kota-kota besar seperti Jakarta, air bersih merupakan barang yang mahal dan sering diperjualbelikan. (5) Tidak seperti halnya beberapa puluh tahun yang lalu, air bersih mudah diperoleh dan selalu berlimpah mengalir di setiap sudut tanah negeri kita ini. (6) Ini disebabkan karena pada waktu itu belum banyak terjadi polusi air dan udara. (7) Dari rasa dan warnanya pun saat ini berbeda, tidak sealami dulu karena polusi tersebut.\n\nTeks 1B\n(1) Berikut adalah beberapa faedah air bagi tubuh. (2) Apabila asupan air mencukupi, hal ini dapat membantu agar distribusi nutrisi ke seluruh tubuh menjadi lancar sehingga semua sel dalam tubuh dapat memperbaiki diri dengan nutrisi tersebut. (3) Dengan meminum air sesuai anjuran, juga akan meringankan kerja ginjal dan hati sehingga dapat membantu kita terhindar dari penyakit ginjal dan dari hati. (4) Meminum air dapat membantu pembuangan racun hasil metabolisme lebih lancar. (5) Ini akan membantu kita terhindar dari penyakit pencernaan, seperti sakit maag dan sembelit. (6) Kekurangan air akan membuat kulit kita terlihat kering dan berkerut. (7) Air akan membantu menjaga kulit agar tetap kenyal sehingga terlihat awet muda dan cantik alami. (8) Air dapat menurunkan berat badan karena tidak berkalori, bebas lemak, bebas kolesterol, dan rendah natrium. (9) Selain itu, air membantu tubuh mengeluarkan lemak yang tersimpan.\n\nBerdasarkan dua bacaan di atas, manakah hal yang menjadi pembahasan pada Teks 1A dan Teks 1B? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Manfaat air bersih"
+      },
+      {
+        "id": "B",
+        "text": "Masalah keberadaan air bersih"
+      },
+      {
+        "id": "C",
+        "text": "Kelangkaan air bersih"
+      },
+      {
+        "id": "D",
+        "text": "Kegunaan air bersih"
+      },
+      {
+        "id": "E",
+        "text": "Cara memperoleh air bersih"
+      }
+    ],
+    "correctAnswer": "AD",
+    "correctAnswers": [
+      "A",
+      "D"
+    ],
+    "explanation": "Pembahasan yang ada pada kedua teks:\n- Teks 1A memuat kegunaan dan manfaat air bersih bagi keperluan harian dan pencegah penyakit (kalimat 2–3).\n- Teks 1B memuat faedah dan manfaat air bagi organ dan fungsi tubuh.\nAdapun 'Masalah keberadaan air' dan 'Kelangkaan air' hanya dibahas di Teks 1A, sedangkan 'Cara memperoleh air bersih' tidak dibahas di kedua teks. Maka jawaban yang tepat adalah A dan D.",
+    "topic": "Perbandingan Isi Dua Teks (Sintesis)",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-039",
+    "question": "Berdasarkan Teks 1A dan Teks 1B di atas, manakah kalimat yang merupakan kalimat majemuk setara? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tidak seperti halnya beberapa puluh tahun yang lalu, air bersih mudah diperoleh dan selalu berlimpah mengalir di setiap sudut tanah negeri kita ini."
+      },
+      {
+        "id": "B",
+        "text": "Air akan membantu menjaga kulit agar tetap kenyal sehingga terlihat awet muda dan cantik alami."
+      },
+      {
+        "id": "C",
+        "text": "Air dapat menurunkan berat badan karena tidak berkalori, bebas lemak, bebas kolesterol, dan rendah natrium."
+      },
+      {
+        "id": "D",
+        "text": "Ini disebabkan karena pada waktu itu belum banyak terjadi polusi air dan udara."
+      },
+      {
+        "id": "E",
+        "text": "Setiap hari kita membutuhkan air bersih untuk minum, sekaligus digunakan untuk memasak, mandi, mencuci dan sebagainya."
+      }
+    ],
+    "correctAnswer": "AE",
+    "correctAnswers": [
+      "A",
+      "E"
+    ],
+    "explanation": "Kalimat majemuk setara dibentuk oleh klausa-klausa yang kedudukannya sederajat dan dihubungkan oleh konjungsi koordinatif seperti 'dan', 'sekaligus', 'tetapi', 'atau':\n- Kalimat A: Menghubungkan 'air bersih mudah diperoleh' dan '(air bersih) selalu berlimpah mengalir' dengan konjungsi koordinatif 'dan'.\n- Kalimat E: Menghubungkan klausa 'kita membutuhkan air bersih untuk minum' dengan klausa '(air bersih) digunakan untuk memasak...' menggunakan konjungsi koordinatif 'sekaligus'.\nKalimat B menggunakan konjungsi subordinatif 'agar' dan 'sehingga', kalimat C dan D menggunakan konjungsi subordinatif 'karena' (keduanya merupakan kalimat majemuk bertingkat).",
+    "topic": "Sintaksis - Kalimat Majemuk Setara",
+    "difficulty": "hard",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-040",
+    "question": "Berdasarkan Teks 1A dan Teks 1B di atas, tentukan SESUAI atau TIDAK SESUAI untuk setiap pernyataan berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Teks 1A membahas air bersih.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "1",
+        "text": "Teks 1B membahas kelangkaan air bersih.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Tidak Sesuai"
+      },
+      {
+        "id": "2",
+        "text": "Teks 1A membahas kegunaan air bersih bagi kehidupan.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "3",
+        "text": "Teks 1B membahas faedah air bersih untuk tubuh.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "4",
+        "text": "Teks 1A membahas kelangkaan air bersih di kota-kota besar.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "5",
+        "text": "Teks 1B membahas fungsi air bersih untuk menurunkan berat badan.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      }
+    ],
+    "explanation": "Pembahasan verifikasi pernyataan:\n- Teks 1A membahas air bersih: SESUAI (kalimat 1).\n- Teks 1B membahas kelangkaan air bersih: TIDAK SESUAI (Teks 1B sepenuhnya membahas faedah fisiologis air bagi tubuh, tanpa membahas kelangkaan).\n- Teks 1A membahas kegunaan air bersih bagi kehidupan: SESUAI (kalimat 2-3).\n- Teks 1B membahas faedah air bersih untuk tubuh: SESUAI (kalimat 1-9).\n- Teks 1A membahas kelangkaan air bersih di kota-kota besar: SESUAI (kalimat 4 menyebutkan kota-kota besar seperti Jakarta).\n- Teks 1B membahas fungsi air bersih untuk menurunkan berat badan: SESUAI (kalimat 8 dan 9).",
+    "topic": "Evaluasi & Verifikasi Fakta Antarteks",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-041",
+    "question": "Perhatikan kutipan berikut!\n\n\"Tidak seperti halnya beberapa puluh tahun yang lalu, air bersih mudah diperoleh dan selalu berlimpah mengalir di setiap sudut negeri kita ini karena pada waktu itu belum banyak terjadi polusi air dan udara. Dari rasa dan warnanya pun berbeda, tidak sealami dulu karena polusi tersebut.\"\n\nManakah pandangan yang paling tepat berdasarkan kutipan di atas?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perlu adanya kesadaran bahwa air bersih sekarang sudah mulai terpolusi dan tidak sealami dulu."
+      },
+      {
+        "id": "B",
+        "text": "Kebutuhan akan air bersih perlu dijadikan bahasan penting dalam perkuliahan dan materi sekolah."
+      },
+      {
+        "id": "C",
+        "text": "Agar tercipta kesadaran air bersih, diperlukan gerakan bersama antara pemerintah dan pemerhati lingkungan."
+      },
+      {
+        "id": "D",
+        "text": "Banyak yang memengaruhi kualitas air bersih saat ini sehingga harus ada kebijakan pemerintah yang mengatur penggunaan air bersih bagi industri."
+      },
+      {
+        "id": "E",
+        "text": "Elemen masyarakat dan pemerintah sudah sewajarnya memberikan perhatian dan tindakan nyata akan kualitas air bersih."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Kutipan hanya menyatakan perbandingan kondisi nyata: dulu air bersih mudah didapat dan alami, sekarang sudah tercemar polusi sehingga rasa dan warnanya berbeda. Pandangan yang berpijak murni pada kutipan tanpa menambahkan asumsi yang tidak ada pada teks (seperti kurikulum sekolah, kebijakan industri, dll.) adalah opsi A.",
+    "topic": "Pandangan Penulis Terhadap Wacana",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-042",
+    "question": "Setelah memperhatikan dua bacaan (Teks 1A dan Teks 1B) di atas, opini yang PALING MUNGKIN merangkai simpulan kedua bacaan adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perlu kesadaran kita untuk menjaga lingkungan agar tetap bersih dan menggunakan air sesuai dengan fungsinya, tidak menghambur-hamburkan dengan sesuka hati."
+      },
+      {
+        "id": "B",
+        "text": "Perlu kesadaran masyarakat untuk menjaga lingkungan agar tetap bersih dan menggunakan air sesuai dengan fungsinya, tidak menghambur-hamburkan dengan sesuka hati."
+      },
+      {
+        "id": "C",
+        "text": "Perlu kesadaran pemerintah untuk menjaga lingkungan agar tetap bersih dan menggunakan air sesuai dengan fungsinya, tidak menghambur-hamburkan dengan sesuka hati."
+      },
+      {
+        "id": "D",
+        "text": "Perlu kesadaran orang pengusaha untuk menjaga lingkungan agar tetap bersih dan menggunakan air sesuai dengan fungsinya, tidak menghambur-hamburkan dengan sesuka hati."
+      },
+      {
+        "id": "E",
+        "text": "Perlu kesadaran Anda untuk menjaga lingkungan agar tetap bersih dan menggunakan air sesuai dengan fungsinya, tidak menghambur-hamburkan dengan sesuka hati."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Kedua teks konsisten menggunakan sudut pandang persona orang pertama jamak inklusif 'kita' ('kehidupan kita', 'negeri kita', 'membantu kita terhindar'). Oleh karena itu, opini yang paling selaras merangkum simpulan kedua teks secara luas dan inklusif adalah yang memakai frasa 'kesadaran kita' (Opsi A). Opsi lain menyempitkan subjek ke pihak tertentu saja yang tidak dibatasi di dalam teks.",
+    "topic": "Simpulan & Opini Sintesis Teks",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-043",
+    "question": "Bacalah teks berikut!\n\n\"(1) Kesehatan mental merupakan istilah yang menjadi topik pembicaraan hangat akhir-akhir ini. (2) Beragam kasus bunuh diri di kalangan artis dan remaja, kasus perundungan dan dampaknya, serta penyintas depresi dan bipolar yang berani bersuara berhasil meningkatkan kesadaran masyarakat tentang kesehatan mental, khususnya di kalangan generasi Y dan Z sebagai generasi yang memasuki usia produktif saat ini. (3) Hal ini tak terlepas dari teknologi digital yang memiliki andil cukup besar terhadap peningkatan kesadaran tersebut. (4) Generasi ini memilih media digital untuk mencari informasi mengenai kesehatan mental.\n\n(1) Berdasarkan data dari Google Trends, kata pencarian terkait kesehatan mental yang menduduki posisi tiga teratas selama 12 bulan terakhir adalah 'kesehatan', 'gangguan jiwa' dan 'kesehatan mental'. (2) Pencarian yang meningkat tajam berkaitan dengan pertanyaan pencarian 'pidato tentang kesehatan mental', 'skor kesehatan mental', dan 'kesehatan mental remaja pada era globalisasi' (2020, Januari). (3) Peningkatan literasi kesehatan mental juga dilihat dari hasil penelitian komunitas Halo Jiwa Indonesia (2019) terhadap 501 mahasiswa dari berbagai provinsi di Indonesia. (4) Sebanyak 54% dari responden memiliki tingkat literasi kesehatan mental yang tinggi. (5) Tidak ada perbedaan antara literasi kesehatan mental laki-laki dan perempuan yang ditemukan. (6) Sebagai mahasiswa yang umumnya tergolong generasi Y dan Z, perkembangan internet mendukung peningkatan literasi kesehatan mental mereka.\n\n(1) Namun, setiap solusi akan memiliki sisi, bukan? (2) Sisi negatif dari perkembangan internet adalah informasi berlebihan, yang beberapa di antaranya bisa saja salah kaprah atau keliru. (3) Kebanyakan masyarakat awam mungkin menganggap bahwa kesehatan mental adalah keadaan tidak adanya 'penyakit' mental. (4) Apabila seseorang tidak didiagnosa mengidap gangguan-gangguan mental seperti tercantum pada DSM (Diagnostic and Statistical Manual of Mental Disorders) dari American Psychological Association (APA), ICD (The International Statistical Classification of Diseases) dari WHO, ataupun PPDGJ (Pedoman Penggolongan dan Diagnosis Gangguan Jiwa) keluaran Departemen Kesehatan, orang tersebut masih sehat mentalnya. (5) Dari kacamata orang awam, asalkan Anda tidak termasuk 'orang gila', berarti Anda sehat mental. (6) Definisi ini sangatlah membatasi makna kesehatan mental itu sendiri dan boleh dikatakan fitrah sebagai seorang manusia.\n(Diadaptasi dari kompasiana.com)\"\n\nManakah pertanyaan yang jawabannya TIDAK terdapat pada bacaan tersebut?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mengapa definisi awam kesehatan mental membatasi fitrah sebagai manusia?"
+      },
+      {
+        "id": "B",
+        "text": "Bagaimana syarat seseorang dinyatakan masih sehat mentalnya?"
+      },
+      {
+        "id": "C",
+        "text": "Siapa yang berani bersuara tentang kesehatan mental?"
+      },
+      {
+        "id": "D",
+        "text": "Apakah ada perbedaan antara literasi kesehatan mental laki-laki dan perempuan?"
+      },
+      {
+        "id": "E",
+        "text": "Apa hasil penelitian komunitas Halo Jiwa Indonesia?"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Uraian keberadaan jawaban dalam teks:\n- Opsi B dijawab pada paragraf 3 kalimat (4).\n- Opsi C dijawab pada paragraf 1 kalimat (2) (penyintas depresi dan bipolar).\n- Opsi D dijawab pada paragraf 2 kalimat (5) ('Tidak ada perbedaan...').\n- Opsi E dijawab pada paragraf 2 kalimat (3)–(4).\nKalimat (6) paragraf 3 hanya menyatakan 'Definisi ini sangatlah membatasi...', tanpa memberikan penjelasan sebab/alasan 'mengapa' definisi awam tersebut membatasi fitrah manusia. Maka pertanyaan yang jawabannya tidak ada adalah opsi A.",
+    "topic": "Penemuan Informasi & Pertanyaan Tersurat",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-044",
+    "question": "Berdasarkan teks bacaan kesehatan mental di atas, frasa 'kacamata orang awam' pada kalimat (5) paragraf ketiga dapat diganti dengan makna yang paling tepat yaitu ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "pandangan orang paham"
+      },
+      {
+        "id": "B",
+        "text": "pemahaman orang gila"
+      },
+      {
+        "id": "C",
+        "text": "yang dilihat oleh orang luar biasa"
+      },
+      {
+        "id": "D",
+        "text": "sudut pandang orang kebanyakan"
+      },
+      {
+        "id": "E",
+        "text": "pengamatan orang banyak"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Kata 'kacamata' di sini digunakan sebagai metafora yang bermakna sudut pandang/pandangan. Kata 'awam' bermakna orang kebanyakan atau masyarakat umum yang belum ahli dalam bidang tertentu (ilmu kesehatan jiwa). Maka padanan frasa yang paling sepadan adalah 'sudut pandang orang kebanyakan' (Opsi D).",
+    "topic": "Makna Frasa Kontekstual & Idiomatis",
+    "difficulty": "easy",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-045",
+    "question": "Perhatikan kutipan berikut!\n\n\"Beragam kasus bunuh diri di kalangan artis dan remaja, kasus perundungan dan dampaknya, serta penyintas depresi dan bipolar yang berani bersuara berhasil meningkatkan kesadaran masyarakat tentang kesehatan mental, khususnya di kalangan generasi Y dan Z sebagai generasi yang memasuki usia produktif saat ini.\"\n\nKutipan di atas dapat diungkapkan kembali secara efektif dan utuh melalui kalimat ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kalangan generasi Y dan Z memasuki usia produktif sehingga bisa bersuara dalam meningkatkan kesadaran masyarakat tentang kesehatan mental."
+      },
+      {
+        "id": "B",
+        "text": "Beragam kasus bunuh diri sudah menimpa kalangan generasi Y dan Z sehingga mereka berani bersuara untuk meningkatkan kesadaran masyarakat tentang kesehatan mental."
+      },
+      {
+        "id": "C",
+        "text": "Kesehatan mental merupakan kasus yang disuarakan kalangan generasi Y dan Z dalam memasuki usia produktif saat ini."
+      },
+      {
+        "id": "D",
+        "text": "Beragam kasus tentang kesehatan mental membuat kalangan generasi Y dan Z berani bersuara dalam meningkatkan kesadaran masyarakat."
+      },
+      {
+        "id": "E",
+        "text": "Para penyintas depresi dan bipolar berani bersuara sehingga berhasil meningkatkan kesadaran tentang kesehatan mental di kalangan generasi Y dan Z."
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "Dalam kalimat asli, pihak yang bersuara adalah 'penyintas depresi dan bipolar', dan akibat dari tindakan tersebut adalah peningkatan kesadaran masyarakat, khususnya kalangan generasi Y dan Z. Opsi A, B, C, dan D salah karena menempatkan generasi Y dan Z sebagai pihak yang bersuara. Maka parafrasa inti yang paling tepat dan logis adalah Opsi E.",
+    "topic": "Parafrasa & Kalimat Efektif",
+    "difficulty": "hard",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-046",
+    "question": "Perhatikan penulisan kata-kata yang terdapat dalam teks bacaan kesehatan mental di atas! Tentukan apakah penulisan kata tersebut TEPAT atau TIDAK TEPAT menurut kaidah EYD/PUEBI!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Kata 'provinsi' pada kalimat (3) paragraf kedua.",
+        "choices": [
+          "Tepat",
+          "Tidak Tepat"
+        ],
+        "correct": "Tepat"
+      },
+      {
+        "id": "1",
+        "text": "Kata 'didiagnosa' pada kalimat (4) paragraf ketiga.",
+        "choices": [
+          "Tepat",
+          "Tidak Tepat"
+        ],
+        "correct": "Tidak Tepat"
+      },
+      {
+        "id": "2",
+        "text": "Kata 'kacamata' pada kalimat (5) paragraf ketiga.",
+        "choices": [
+          "Tepat",
+          "Tidak Tepat"
+        ],
+        "correct": "Tepat"
+      }
+    ],
+    "explanation": "Pembahasan ortografi & kata baku menurut KBBI/EYD:\n- Kata 'provinsi' TEPAT (bentuk baku dalam KBBI, bentuk nonbaku: 'propinsi').\n- Kata 'didiagnosa' TIDAK TEPAT (kata dasar adalah 'diagnosis' yang diserap dari bahasa asing, sehingga pembentukan kata kerja pasif yang baku adalah 'didiagnosis').\n- Kata 'kacamata' TEPAT (ditulis serangkai menurut kaidah penulisan gabungan kata yang sudah padu).",
+    "topic": "Ortografi & Kata Baku EYD/KBBI",
+    "difficulty": "medium",
+    "source": "Latihan TKA Bahasa Indonesia Tingkat Lanjut (TO-1 INTEN)"
+  },
+  {
+    "id": "BINDO-047",
+    "question": "Bacalah teks berikut!\n\n\"(1) Kecerdasan Buatan (Artificial Intelligence atau AI) kini telah merambah berbagai sektor kehidupan, termasuk dunia pendidikan. (2) Kehadiran AI memberikan kemudahan bagi peserta didik dalam mencari referensi, memvisualisasikan konsep belajar yang rumit, serta mempersonalisasi materi sesuai dengan kecepatan belajar masing-masing.\n\n(3) Kendati demikian, pemanfaatan AI yang tidak terkontrol memicu kekhawatiran baru di kalangan pendidik. (4) Ketergantungan yang berlebihan pada teknologi ini berisiko menurunkan daya kritis peserta didik dalam menyaring informasi. (5) Ketika semua jawaban dapat diselesaikan dalam hitungan detik oleh mesin, proses penalaran dan ketekunan analitis siswa perlahan-lahan mulai terkikis. (6) Oleh karena itu, institusi pendidikan tidak boleh tinggal diam; diperlukan regulasi yang tegas serta edukasi literasi digital agar teknologi ini berfungsi sebagai alat bantu, bukan pengganti nalar manusia.\"\n\nBerdasarkan teks di atas, tentukan apakah pernyataan berikut BENAR atau SALAH!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Teks tersebut menyajikan gagasan tentang dua sisi (dampak positif dan negatif) dari penggunaan AI di dunia pendidikan.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Kalimat (5) berfungsi untuk memperkuat argumen pada kalimat (4) mengenai risiko penurunan daya kritis siswa.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "2",
+        "text": "Kata 'regulasi' pada kalimat (6) memiliki makna acuan yang merujuk pada kebebasan mutlak tanpa aturan bagi siswa.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "3",
+        "text": "Penulis menyarankan agar penggunaan AI dilarang sepenuhnya di lingkungan sekolah.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "explanation": "Pembahasan:\n- Pernyataan 1 (BENAR): Paragraf pertama (kalimat 1-2) membahas sisi positif AI, sedangkan paragraf kedua (kalimat 3-6) membahas sisi negatif serta ancamannya.\n- Pernyataan 2 (BENAR): Kalimat (4) menyatakan risiko penurunan daya kritis, lalu diperjelas/diperkuat oleh kalimat (5) yang menjelaskan mekanismenya (proses penalaran terkikis karena jawaban instan dari mesin).\n- Pernyataan 3 (SALAH): Kata 'regulasi' berarti aturan atau pedoman yang mengikat, bertolak belakang dengan 'kebebasan mutlak tanpa aturan'.\n- Pernyataan 4 (SALAH): Penulis TIDAK menyarankan pelarangan total, melainkan meminta regulasi dan edukasi literasi digital agar AI 'berfungsi sebagai alat bantu, bukan pengganti nalar manusia' (kalimat 6).",
+    "topic": "Evaluasi Pernyataan Teks Argumentasi",
+    "difficulty": "medium",
+    "source": "Simulasi UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-048",
+    "question": "Berdasarkan teks tentang Kecerdasan Buatan di atas, manakah pernyataan yang SESUAI dengan isi teks? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sistem konvensional di sekolah saat ini sudah sangat efektif dalam mendeteksi plagiarisme digital."
+      },
+      {
+        "id": "B",
+        "text": "Teknologi AI memberikan dampak positif berupa kemudahan dalam mempersonalisasi materi belajar siswa."
+      },
+      {
+        "id": "C",
+        "text": "Penulis menyarankan agar penggunaan AI dilarang sepenuhnya di lingkungan sekolah."
+      },
+      {
+        "id": "D",
+        "text": "Penggunaan AI yang tidak terkontrol berisiko mengurangi daya kritis peserta didik."
+      },
+      {
+        "id": "E",
+        "text": "Proses penalaran siswa akan semakin meningkat pesat jika seluruh jawaban dicari menggunakan mesin."
+      }
+    ],
+    "correctAnswer": "BD",
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "explanation": "Pembahasan:\n- Opsi B (BENAR): Sesuai dengan kalimat (2) yang menyatakan kehadiran AI memberikan kemudahan untuk mempersonalisasi materi.\n- Opsi D (BENAR): Sesuai secara tersurat dengan kalimat (4) tentang ketergantungan berlebihan berisiko menurunkan daya kritis.\n- Opsi A (SALAH): Tidak disinggung di dalam teks.\n- Opsi C (SALAH): Penulis tidak menyarankan pelarangan total, melainkan regulasi.\n- Opsi E (SALAH): Kalimat (5) menyatakan sebaliknya — penalaran justru terkikis.",
+    "topic": "Identifikasi Informasi Tersurat Teks",
+    "difficulty": "medium",
+    "source": "Simulasi UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-049",
+    "question": "Berdasarkan teks tentang Kecerdasan Buatan di atas, hubungan antara kalimat (3) dan kalimat (4) adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kalimat (3) merupakan akibat dari peristiwa pada kalimat (4)."
+      },
+      {
+        "id": "B",
+        "text": "Kalimat (3) merupakan pernyataan umum yang dirinci oleh kalimat (4)."
+      },
+      {
+        "id": "C",
+        "text": "Kalimat (3) dan (4) merupakan dua pernyataan yang saling bertentangan."
+      },
+      {
+        "id": "D",
+        "text": "Kalimat (4) merupakan pengulangan gagasan yang sama dengan kalimat (3)."
+      },
+      {
+        "id": "E",
+        "text": "Kalimat (4) memberikan solusi atas masalah yang disampaikan kalimat (3)."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Kalimat (3) menyatakan secara umum bahwa pemanfaatan AI yang tidak terkontrol memicu kekhawatiran baru. Kalimat (4) kemudian merinci kekhawatiran tersebut yaitu risiko menurunkan daya kritis peserta didik. Hubungan ini bersifat deduktif: umum → khusus (Opsi B).",
+    "topic": "Hubungan Antarkalimat",
+    "difficulty": "easy",
+    "source": "Simulasi UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-050",
+    "question": "Berdasarkan teks tentang Kecerdasan Buatan di atas, kata 'terkikis' pada kalimat (5) memiliki makna kontekstual yang paling tepat, yaitu ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "terhapus secara total dan tidak dapat dipulihkan"
+      },
+      {
+        "id": "B",
+        "text": "berkurang secara bertahap akibat pengaruh tertentu"
+      },
+      {
+        "id": "C",
+        "text": "berubah bentuk menjadi sesuatu yang lebih kuat"
+      },
+      {
+        "id": "D",
+        "text": "tergeser posisinya oleh hal yang lebih dominan"
+      },
+      {
+        "id": "E",
+        "text": "terbelah menjadi bagian-bagian yang lebih kecil"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Kata 'terkikis' dalam konteks kalimat (5) merujuk pada proses yang terjadi secara perlahan-lahan ('perlahan-lahan mulai terkikis'), yang bermakna berkurang secara bertahap, bukan hilang total sekaligus. Konteks menunjukkan pengaruh penggunaan mesin yang lambat laun mengurangi kemampuan penalaran siswa (Opsi B).",
+    "topic": "Makna Kontekstual Kata",
+    "difficulty": "easy",
+    "source": "Simulasi UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-051",
+    "question": "Bacalah teks berikut!\n\n\"(1) Fenomena pemanasan global telah memicu mencairnya es di kutub secara masif dalam beberapa dekade terakhir. (2) Berdasarkan laporan lembaga riset iklim global, laju pencairan es ini meningkat hingga dua kali lipat dibandingkan tahun 1990-an. (3) Dampak langsung dari peristiwa ini adalah peningkatan volume air laut global yang mengancam eksistensi wilayah pesisir dan pulau-pulau kecil.\n\n(4) Pemerintah di berbagai negara kepulauan mulai menggalakkan pembangunan tembok laut (sea wall) serta melakukan restorasi hutan mangrove sebagai langkah mitigasi jangka panjang. (5) Kendati demikian, sejumlah pengamat lingkungan berpendapat bahwa solusi struktural tersebut hanya bersifat sementara jika emisi gas rumah kaca global tidak ditekan secara signifikan dari sumbernya.\"\n\nBerdasarkan teks di atas, tentukan SESUAI atau TIDAK SESUAI untuk setiap pernyataan berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Laju pencairan es di kutub saat ini meningkat dua kali lipat dibandingkan kondisi pada tahun 1990-an.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "1",
+        "text": "Pembangunan tembok laut dan restorasi mangrove dinilai sudah sangat cukup tanpa harus mengurangi emisi gas rumah kaca.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Tidak Sesuai"
+      },
+      {
+        "id": "2",
+        "text": "Peningkatan volume air laut global yang disebabkan oleh mencairnya es di kutub memberikan ancaman bagi wilayah pesisir dan pulau-pulau kecil.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      }
+    ],
+    "explanation": "Pembahasan:\n- Pernyataan 1 (SESUAI): Kalimat (2) secara eksplisit menyatakan laju pencairan meningkat dua kali lipat dibandingkan tahun 1990-an.\n- Pernyataan 2 (TIDAK SESUAI): Kalimat (5) menegaskan bahwa solusi struktural tersebut 'hanya bersifat sementara jika emisi gas rumah kaca global tidak ditekan secara signifikan dari sumbernya'. Artinya, langkah tersebut belum cukup tanpa pengurangan emisi.\n- Pernyataan 3 (SESUAI): Sesuai dengan kalimat (3) yang menyebutkan ancaman bagi wilayah pesisir dan pulau-pulau kecil.",
+    "topic": "Kesesuaian Informasi Teks Eksposisi",
+    "difficulty": "medium",
+    "source": "Simulasi UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-052",
+    "question": "Berdasarkan teks tentang pemanasan global di atas, gagasan utama paragraf pertama terletak pada ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "kalimat (1), karena menyatakan fenomena utama yang dibahas."
+      },
+      {
+        "id": "B",
+        "text": "kalimat (2), karena menyajikan data statistik yang paling penting."
+      },
+      {
+        "id": "C",
+        "text": "kalimat (3), karena menyimpulkan dampak dari fenomena yang dibahas."
+      },
+      {
+        "id": "D",
+        "text": "kalimat (1) dan (2) secara bersamaan membentuk gagasan utama."
+      },
+      {
+        "id": "E",
+        "text": "kalimat (1) sampai (3) semuanya merupakan gagasan utama."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Paragraf pertama bersifat deduktif: kalimat (1) menyatakan gagasan pokok tentang fenomena pemanasan global yang memicu pencairan es kutub. Kalimat (2) memberikan data pendukung (laju pencairan meningkat dua kali lipat), dan kalimat (3) menjelaskan dampaknya. Maka gagasan utama terletak pada kalimat (1) (Opsi A).",
+    "topic": "Gagasan Utama Paragraf",
+    "difficulty": "easy",
+    "source": "Simulasi UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-053",
+    "question": "Berdasarkan teks tentang pemanasan global di atas, apa saja informasi yang mendukung argumen bahwa kondisi iklim bumi sedang dalam status bahaya? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rata-rata laju pencairan es meningkat hingga dua kali lipat dibandingkan tahun 1990-an."
+      },
+      {
+        "id": "B",
+        "text": "Pemerintah telah berhasil menghentikan total pemanasan global melalui pembangunan tembok laut."
+      },
+      {
+        "id": "C",
+        "text": "Peningkatan volume air laut global mengancam eksistensi wilayah pesisir dan pulau-pulau kecil."
+      },
+      {
+        "id": "D",
+        "text": "Seluruh lembaga riset iklim di dunia sepakat bahwa perubahan iklim bukan disebabkan oleh manusia."
+      },
+      {
+        "id": "E",
+        "text": "Solusi struktural seperti tembok laut hanya bersifat sementara jika emisi gas rumah kaca tidak ditekan."
+      }
+    ],
+    "correctAnswer": "ACE",
+    "correctAnswers": [
+      "A",
+      "C",
+      "E"
+    ],
+    "explanation": "Pembahasan:\n- Opsi A (BENAR): Merujuk langsung pada kalimat (2) tentang kenaikan laju pencairan dua kali lipat.\n- Opsi C (BENAR): Merujuk pada kalimat (3) tentang ancaman bagi wilayah pesisir.\n- Opsi E (BENAR): Merujuk pada kalimat (5) bahwa solusi struktural bersifat sementara.\n- Opsi B (SALAH): Tidak ada informasi bahwa pemerintah berhasil menghentikan total pemanasan global.\n- Opsi D (SALAH): Tidak disebutkan dan bertentangan dengan logika teks.",
+    "topic": "Identifikasi Argumen Pendukung",
+    "difficulty": "hard",
+    "source": "Simulasi UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-054",
+    "question": "Bacalah teks berikut!\n\n\"(1) Kebiasaan membaca masyarakat Indonesia dilaporkan masih tertinggal jika dibandingkan dengan negara-negara lain di dunia. (2) Berbagai faktor mendasari rendahnya minat baca ini, salah satunya adalah masifnya distraksi digital melalui gawai. (3) Anak-anak hingga orang dewasa kini lebih menghabiskan waktu berjam-jam menggulir layar gawai untuk menonton video pendek daripada menamatkan sebuah buku.\n\n(4) Padahal, buku adalah jendela dunia yang mampu memperkaya kosakata, mengasah daya kritis, serta melatih kemampuan kognitif seseorang secara menyeluruh. (5) Oleh karena itu, gerakan literasi nasional harus digalakkan kembali mulai dari lingkungan keluarga terkecil.\"\n\nBerdasarkan teks di atas, tentukan BENAR atau SALAH untuk setiap pernyataan berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Kalimat (2) menyatakan hubungan sebab-akibat terkait rendahnya minat baca masyarakat.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Kata 'distraksi' pada kalimat (2) memiliki makna pengalihan perhatian.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "2",
+        "text": "Gagasan utama paragraf tersebut terletak di akhir teks, yakni pada kalimat (5).",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "3",
+        "text": "Kalimat (4) berfungsi sebagai penjelas yang mendukung argumen mengenai pentingnya membaca buku.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "Pembahasan:\n- Pernyataan 1 (BENAR): Kalimat (2) secara jelas menyatakan faktor penyebab (distraksi digital) dari rendahnya minat baca (akibat).\n- Pernyataan 2 (BENAR): Berdasarkan KBBI, distraksi berarti pengalihan perhatian atau pemusatan pikiran.\n- Pernyataan 3 (SALAH): Gagasan utama teks berada di awal paragraf (kalimat 1) yang bersifat deduktif; kalimat selanjutnya berfungsi sebagai penjelas.\n- Pernyataan 4 (BENAR): Kalimat (4) diawali 'Padahal' yang memberikan argumen/bukti pendukung mengapa membaca buku lebih bermanfaat daripada menonton video pendek di gawai.",
+    "topic": "Analisis Struktur & Kebahasaan Teks",
+    "difficulty": "medium",
+    "source": "Try Out INTEN Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-055",
+    "question": "Berdasarkan teks tentang minat baca di atas, tentukan SESUAI atau TIDAK SESUAI untuk setiap pernyataan berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Menonton video pendek di gawai dianggap sebagai salah satu pengisi waktu yang mengalihkan minat baca buku.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "1",
+        "text": "Gerakan literasi nasional yang disarankan pada kalimat (5) difokuskan eksklusif hanya di lingkungan sekolah.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Tidak Sesuai"
+      },
+      {
+        "id": "2",
+        "text": "Membaca buku terbukti mampu melatih kemampuan kognitif dan memperkaya kosakata seseorang.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      }
+    ],
+    "explanation": "Pembahasan:\n- Pernyataan 1 (SESUAI): Sesuai dengan kalimat (3) yang menyebutkan anak-anak hingga orang dewasa lebih memilih menonton video pendek daripada membaca buku.\n- Pernyataan 2 (TIDAK SESUAI): Kalimat (5) menyebutkan gerakan literasi dimulai dari 'lingkungan keluarga terkecil', bukan eksklusif di lingkungan sekolah.\n- Pernyataan 3 (SESUAI): Sesuai dengan kalimat (4) yang menyebutkan buku mampu memperkaya kosakata, mengasah daya kritis, dan melatih kemampuan kognitif.",
+    "topic": "Kesesuaian Informasi Teks Eksposisi",
+    "difficulty": "easy",
+    "source": "Try Out INTEN Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-056",
+    "question": "Berdasarkan teks tentang minat baca di atas, ungkapan 'buku adalah jendela dunia' pada kalimat (4) termasuk jenis majas ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "metafora"
+      },
+      {
+        "id": "B",
+        "text": "personifikasi"
+      },
+      {
+        "id": "C",
+        "text": "hiperbola"
+      },
+      {
+        "id": "D",
+        "text": "simile"
+      },
+      {
+        "id": "E",
+        "text": "metonimia"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ungkapan 'buku adalah jendela dunia' menyamakan buku dengan jendela secara langsung tanpa kata pembanding 'seperti', 'bagai', atau 'bak'. Penyamaan langsung ini merupakan ciri khas majas metafora (Opsi A). Simile menggunakan kata pembanding, personifikasi memberikan sifat manusia pada benda, hiperbola melebih-lebihkan, dan metonimia mengganti nama dengan atribut.",
+    "topic": "Majas & Gaya Bahasa",
+    "difficulty": "easy",
+    "source": "Try Out INTEN Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-057",
+    "question": "Berdasarkan teks tentang minat baca di atas, konjungsi 'Oleh karena itu' pada kalimat (5) menandakan hubungan ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "pertentangan antara kalimat sebelumnya dan sesudahnya."
+      },
+      {
+        "id": "B",
+        "text": "penambahan informasi baru yang tidak terkait."
+      },
+      {
+        "id": "C",
+        "text": "sebab-akibat yang menunjukkan simpulan atau konsekuensi logis."
+      },
+      {
+        "id": "D",
+        "text": "perbandingan antara dua kondisi yang setara."
+      },
+      {
+        "id": "E",
+        "text": "pengurutan peristiwa secara kronologis."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Konjungsi 'Oleh karena itu' merupakan konjungsi kausalitas (sebab-akibat) yang menandakan bahwa kalimat setelahnya merupakan simpulan atau konsekuensi logis dari pernyataan sebelumnya. Karena minat baca rendah dan buku sangat bermanfaat → maka gerakan literasi harus digalakkan (Opsi C).",
+    "topic": "Konjungsi & Hubungan Antarkalimat",
+    "difficulty": "easy",
+    "source": "Try Out INTEN Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-058",
+    "question": "Bacalah teks berikut!\n\n\"(1) 'Kemanusiaan berada di kursi panas,' kalimat itu meluncur dari Sekretaris Jenderal PBB, Antonio Guterres. (2) Informasi dari jumpa pers di markas PBB tersebut segera teramplifikasi ke seluruh dunia bahwa bulan Juli 2023 adalah bulan terpanas yang pernah tercatat. (3) Data suhu global tiga pekan pertama Juli menunjukkan rata-rata suhu bumi berada 1,5 derajat Celsius di atas rata-rata suhu global sejak era pra-industri akhir tahun 1700 atau awal 1800. (4) Suhu 'mendidih' bulan Juli itu juga terkait gelombang panas di kawasan Amerika Utara, Asia, dan Eropa yang datang bersamaan dengan kebakaran lahan di Kanada dan Yunani.\n\n(5) Pernyataan Guterres itu diperkuat oleh para peneliti ataupun lembaga meteorologi dunia bahwa situasi saat ini bukanlah puncak suhu global, melainkan sinyal bahwa masa depan manusia dalam bahaya karena faktor antropogenik (aktivitas manusia). (6) Bagi pihak yang mengikuti perkembangan iklim global, kondisi saat ini sebenarnya bukanlah hal yang tidak terprediksi. (7) Bahkan, sejak awal tahun 1900-an, dunia telah memulai inisiatif KTT Bumi yang menelurkan slogan 'Pembangunan Berkelanjutan', yakni kebijakan pembangunan negara haruslah mempertimbangkan daya dukung lingkungan.\"\n\nBerdasarkan teks di atas, tentukan BENAR atau SALAH untuk setiap pernyataan!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Bulan Juli 2023 tercatat sebagai bulan terpanas sepanjang sejarah pencatatan suhu global.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Peningkatan suhu ekstrem pada Juli 2023 hanya melanda wilayah Indonesia dan Australia.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "Faktor utama penyebab krisis iklim saat ini turut dipicu oleh aktivitas manusia (antropogenik).",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "3",
+        "text": "Konsep 'Pembangunan Berkelanjutan' pertama kali dicanangkan pada tahun 2023 setelah pidato Antonio Guterres.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "explanation": "Pembahasan:\n- Pernyataan 1 (BENAR): Sesuai kalimat (2) yang menyatakan bulan Juli 2023 adalah bulan terpanas yang pernah tercatat.\n- Pernyataan 2 (SALAH): Kalimat (4) menyebutkan gelombang panas terjadi di Amerika Utara, Asia, dan Eropa, serta kebakaran di Kanada dan Yunani — bukan Indonesia dan Australia.\n- Pernyataan 3 (BENAR): Sesuai kalimat (5) yang menyatakan bahaya karena faktor antropogenik (aktivitas manusia).\n- Pernyataan 4 (SALAH): Kalimat (7) menjelaskan inisiatif 'Pembangunan Berkelanjutan' sudah dimulai sejak awal tahun 1900-an melalui KTT Bumi, jauh sebelum tahun 2023.",
+    "topic": "Evaluasi Pernyataan Teks Berita",
+    "difficulty": "medium",
+    "source": "Simulasi UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-059",
+    "question": "Berdasarkan teks tentang suhu global di atas, apa saja informasi yang mendukung argumen bahwa kondisi iklim bumi sedang dalam status darurat? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rata-rata suhu bumi pada tiga pekan pertama Juli 2023 berada 1,5 derajat Celsius di atas era pra-industri."
+      },
+      {
+        "id": "B",
+        "text": "Sekretaris Jenderal PBB menyatakan bahwa bumi sudah mencapai batas puncak suhu global yang tidak akan meningkat lagi."
+      },
+      {
+        "id": "C",
+        "text": "Terjadinya gelombang panas di berbagai kawasan serta kebakaran lahan di beberapa negara secara bersamaan."
+      },
+      {
+        "id": "D",
+        "text": "Pemerintah di berbagai negara menghentikan total segala bentuk kebijakan pembangunan demi mengatasi iklim."
+      },
+      {
+        "id": "E",
+        "text": "PBB memutuskan untuk membubarkan seluruh lembaga meteorologi dunia menyusul gagalnya prediksi iklim."
+      }
+    ],
+    "correctAnswer": "AC",
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "explanation": "Pembahasan:\n- Opsi A (BENAR): Merujuk langsung pada kalimat (3) tentang kenaikan suhu 1,5 derajat Celsius.\n- Opsi C (BENAR): Didukung kalimat (4) tentang gelombang panas di Amerika Utara, Asia, Eropa, serta kebakaran lahan di Kanada dan Yunani.\n- Opsi B (SALAH): Kalimat (5) menegaskan situasi saat ini 'bukanlah puncak suhu global' (bertentangan).\n- Opsi D (SALAH): Tidak ada informasi penghentian total kebijakan pembangunan.\n- Opsi E (SALAH): Tidak disebutkan dalam teks.",
+    "topic": "Identifikasi Argumen Pendukung Teks Berita",
+    "difficulty": "hard",
+    "source": "Simulasi UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-060",
+    "question": "Berdasarkan teks tentang suhu global di atas, ungkapan 'kemanusiaan berada di kursi panas' pada kalimat (1) mengandung makna kiasan ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "umat manusia sedang mengalami tekanan karena suhu bumi yang semakin memanas secara harfiah."
+      },
+      {
+        "id": "B",
+        "text": "umat manusia sedang berada dalam situasi kritis dan penuh tekanan akibat krisis iklim."
+      },
+      {
+        "id": "C",
+        "text": "kursi yang digunakan Sekretaris Jenderal PBB saat konferensi pers terasa panas."
+      },
+      {
+        "id": "D",
+        "text": "manusia harus segera pindah tempat tinggal ke wilayah beriklim dingin."
+      },
+      {
+        "id": "E",
+        "text": "panas bumi menyebabkan seluruh perabot rumah tangga turut memanas."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Ungkapan 'kemanusiaan berada di kursi panas' merupakan majas metafora yang berarti umat manusia sedang dalam kondisi tertekan, kritis, dan terdesak — bukan bermakna harfiah bahwa kursi secara fisik panas. Konteks teks menunjukkan ungkapan ini dipakai untuk menggambarkan urgensi krisis iklim global yang memerlukan tindakan segera (Opsi B). Opsi A keliru karena menafsirkan makna secara literal/harfiah.",
+    "topic": "Makna Kiasan & Majas Metafora",
+    "difficulty": "easy",
+    "source": "Simulasi UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-061",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgMzIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmdHcmFkIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwZjE5MjMiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTYyNjM4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJiYXJCZXJhcyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZjM5YzEyIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2QzNTQwMCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmFyTGFpbiIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMzQ5OGRiIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzFkNmZhNSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNiZ0dyYWQpIiByeD0iMTQiIHN0cm9rZT0iIzJiM2Q1MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMzUwIiB5PSIzNCIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPklORk9HUkFGSUs6IFBBTkdTQSBTVU1CRVIgS0FSQk9ISURSQVQgUE9LT0sgTkFTSU9OQUw8L3RleHQ+CiAgPHRleHQgeD0iMzUwIiB5PSI1NCIgZmlsbD0iIzhkYTNiZSIgZm9udC1zaXplPSIxMiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U3VydmVpIEtvbnN1bXNpIFBhbmdhbiBQZXIgS2FwaXRhIFRhaHVuYW4gKEtlbWVudGFuICZhbXA7IEJQUyk8L3RleHQ+CiAgCiAgPCEtLSBTdW1idSBHcmFmaXMgLS0+CiAgPGxpbmUgeDE9IjgwIiB5MT0iNzUiIHgyPSI4MCIgeTI9IjI1MCIgc3Ryb2tlPSIjMzM0NjVhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxsaW5lIHgxPSI4MCIgeTE9IjI1MCIgeDI9IjY1MCIgeTI9IjI1MCIgc3Ryb2tlPSIjMzM0NjVhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgoKICA8IS0tIEdyaWQgSG9yaXpvbnRhbCAtLT4KICA8bGluZSB4MT0iODAiIHkxPSIyMDUiIHgyPSI2NTAiIHkyPSIyMDUiIHN0cm9rZT0iIzFkMmMzYyIgc3Ryb2tlLWRhc2hhcnJheT0iNCIvPgogIDx0ZXh0IHg9IjcwIiB5PSIyMTAiIGZpbGw9IiM2YzgyOWIiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjI1JTwvdGV4dD4KCiAgPGxpbmUgeDE9IjgwIiB5MT0iMTYwIiB4Mj0iNjUwIiB5Mj0iMTYwIiBzdHJva2U9IiMxZDJjM2MiIHN0cm9rZS1kYXNoYXJyYXk9IjQiLz4KICA8dGV4dCB4PSI3MCIgeT0iMTY1IiBmaWxsPSIjNmM4MjliIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj41MCU8L3RleHQ+CgogIDxsaW5lIHgxPSI4MCIgeTE9IjExNSIgeDI9IjY1MCIgeTI9IjExNSIgc3Ryb2tlPSIjMWQyYzNjIiBzdHJva2UtZGFzaGFycmF5PSI0Ii8+CiAgPHRleHQgeD0iNzAiIHk9IjEyMCIgZmlsbD0iIzZjODI5YiIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+NzUlPC90ZXh0PgoKICA8IS0tIEJhdGFuZyAxOiBCZXJhcyAoNzclKSAtLT4KICA8cmVjdCB4PSIxMzAiIHk9IjExMSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjEzOSIgZmlsbD0idXJsKCNiYXJCZXJhcykiIHJ4PSI0Ii8+CiAgPHRleHQgeD0iMTYwIiB5PSIxMDMiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj43Ny4yJTwvdGV4dD4KICA8dGV4dCB4PSIxNjAiIHk9IjI3MCIgZmlsbD0iI2VhZjJmZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+QmVyYXMvUGFkaTwvdGV4dD4KCiAgPCEtLSBCYXRhbmcgMjogVGVyaWd1ICYgT2xhaGFuICgxOCUpIC0tPgogIDxyZWN0IHg9IjI1MCIgeT0iMjE3IiB3aWR0aD0iNjAiIGhlaWdodD0iMzMiIGZpbGw9InVybCgjYmFyTGFpbikiIHJ4PSI0Ii8+CiAgPHRleHQgeD0iMjgwIiB5PSIyMDkiIGZpbGw9IiM3NGI5ZmYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj4xOC40JTwvdGV4dD4KICA8dGV4dCB4PSIyODAiIHk9IjI3MCIgZmlsbD0iI2VhZjJmZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+VGVyaWd1L01pPC90ZXh0PgoKICA8IS0tIEJhdGFuZyAzOiBKYWd1bmcgKDIuMyUpIC0tPgogIDxyZWN0IHg9IjM3MCIgeT0iMjQ2IiB3aWR0aD0iNjAiIGhlaWdodD0iNCIgZmlsbD0iIzJlY2M3MSIgcng9IjIiLz4KICA8dGV4dCB4PSI0MDAiIHk9IjIzOCIgZmlsbD0iIzU1ZWZjNCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjIuMyU8L3RleHQ+CiAgPHRleHQgeD0iNDAwIiB5PSIyNzAiIGZpbGw9IiNlYWYyZmYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPkphZ3VuZzwvdGV4dD4KCiAgPCEtLSBCYXRhbmcgNDogU2luZ2tvbmcvVWJpICgxLjUlKSAtLT4KICA8cmVjdCB4PSI0OTAiIHk9IjI0NyIgd2lkdGg9IjYwIiBoZWlnaHQ9IjMiIGZpbGw9IiNhMjliZmUiIHJ4PSIyIi8+CiAgPHRleHQgeD0iNTIwIiB5PSIyMzgiIGZpbGw9IiNkMjliZmUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj4xLjUlPC90ZXh0PgogIDx0ZXh0IHg9IjUyMCIgeT0iMjcwIiBmaWxsPSIjZWFmMmZmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5VYmkvU2luZ2tvbmc8L3RleHQ+CgogIDwhLS0gQmF0YW5nIDU6IFNhZ3UgJiBMYWlubnlhICgwLjYlKSAtLT4KICA8cmVjdCB4PSI2MDAiIHk9IjI0OSIgd2lkdGg9IjM1IiBoZWlnaHQ9IjEiIGZpbGw9IiNmZDc5YTgiIHJ4PSIxIi8+CiAgPHRleHQgeD0iNjE3IiB5PSIyMzgiIGZpbGw9IiNmZDc5YTgiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj4wLjYlPC90ZXh0PgogIDx0ZXh0IHg9IjYxNyIgeT0iMjcwIiBmaWxsPSIjZWFmMmZmIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5TYWd1L0xhaW48L3RleHQ+CgogIDwhLS0gQ2F0YXRhbiBLYWtpIC0tPgogIDx0ZXh0IHg9IjM1MCIgeT0iMzAyIiBmaWxsPSIjN2Q5M2E4IiBmb250LXNpemU9IjEwIiBmb250LXN0eWxlPSJpdGFsaWMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPktldGVyYW5nYW46IEtvbnN1bXNpIG1hc3lhcmFrYXQgSW5kb25lc2lhIGRpZG9taW5hc2kgdHVuZ2dhbCBvbGVoIGJlcmFzLCByZW50YW4gbWVtaWN1IHZvbGF0aWxpdGFzIGhhcmdhIHBhbmdhbi48L3RleHQ+Cjwvc3ZnPg==",
+    "question": "Cermati infografik di atas serta baca kutipan teks berikut!\n\n\"Ketergantungan bangsa Indonesia terhadap beras sebagai komoditas pangan pokok kian mengkhawatirkan. Menurut data Kementerian Pertanian, pangsa konsumsi beras masih melampaui 77% dari total sumber karbohidrat, sementara pangan lokal seperti ubi kayu, jagung, dan sagu terpinggirkan. Ketergantungan ekstrem pada satu komoditas ini memperlemah ketahanan pangan nasional ketika terjadi anomali iklim El Nino atau krisis geopolitik global yang mengganggu pasokan impor beras.\"\n\nBerdasarkan infografik dan teks di atas, tentukan apakah setiap pernyataan berikut BENAR atau SALAH!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Beras mendominasi lebih dari tiga perempat total pangsa konsumsi karbohidrat masyarakat Indonesia.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Konsumsi gandum/terigu menempati urutan kedua terbesar setelah beras dengan persentase di atas 18%.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "2",
+        "text": "Pangsa konsumsi sagu dan umbi-umbian lokal secara akumulatif telah melampaui pangsa konsumsi beras.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "3",
+        "text": "Diversifikasi pangan tidak diperlukan karena pasokan beras selalu kebal terhadap perubahan iklim ekstrem.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "explanation": "Pembahasan:\n- Pernyataan 1 (BENAR): Data grafik menunjukkan beras sebesar 77.2% (> 75% atau tiga perempat).\n- Pernyataan 2 (BENAR): Terigu/olahan mi berada di posisi kedua dengan pangsa 18.4% (> 18%).\n- Pernyataan 3 (SALAH): Total sagu (0.6%) + ubi/singkong (1.5%) + jagung (2.3%) hanya 4.4%, jauh di bawah beras yang mencapai 77.2%.\n- Pernyataan 4 (SALAH): Teks secara eksplisit menyatakan anomali El Nino memperlemah ketahanan beras, sehingga diversifikasi pangan sangat dibutuhkan.",
+    "topic": "Sintesis Data Infografik & Teks",
+    "difficulty": "medium",
+    "source": "Simulasi UTBK SNBT Literasi Visual B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-062",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgMzIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmdHcmFkIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwZjE5MjMiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTYyNjM4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJiYXJCZXJhcyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZjM5YzEyIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2QzNTQwMCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmFyTGFpbiIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMzQ5OGRiIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzFkNmZhNSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNiZ0dyYWQpIiByeD0iMTQiIHN0cm9rZT0iIzJiM2Q1MCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iMzUwIiB5PSIzNCIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPklORk9HUkFGSUs6IFBBTkdTQSBTVU1CRVIgS0FSQk9ISURSQVQgUE9LT0sgTkFTSU9OQUw8L3RleHQ+CiAgPHRleHQgeD0iMzUwIiB5PSI1NCIgZmlsbD0iIzhkYTNiZSIgZm9udC1zaXplPSIxMiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U3VydmVpIEtvbnN1bXNpIFBhbmdhbiBQZXIgS2FwaXRhIFRhaHVuYW4gKEtlbWVudGFuICZhbXA7IEJQUyk8L3RleHQ+CiAgCiAgPCEtLSBTdW1idSBHcmFmaXMgLS0+CiAgPGxpbmUgeDE9IjgwIiB5MT0iNzUiIHgyPSI4MCIgeTI9IjI1MCIgc3Ryb2tlPSIjMzM0NjVhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxsaW5lIHgxPSI4MCIgeTE9IjI1MCIgeDI9IjY1MCIgeTI9IjI1MCIgc3Ryb2tlPSIjMzM0NjVhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgoKICA8IS0tIEdyaWQgSG9yaXpvbnRhbCAtLT4KICA8bGluZSB4MT0iODAiIHkxPSIyMDUiIHgyPSI2NTAiIHkyPSIyMDUiIHN0cm9rZT0iIzFkMmMzYyIgc3Ryb2tlLWRhc2hhcnJheT0iNCIvPgogIDx0ZXh0IHg9IjcwIiB5PSIyMTAiIGZpbGw9IiM2YzgyOWIiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjI1JTwvdGV4dD4KCiAgPGxpbmUgeDE9IjgwIiB5MT0iMTYwIiB4Mj0iNjUwIiB5Mj0iMTYwIiBzdHJva2U9IiMxZDJjM2MiIHN0cm9rZS1kYXNoYXJyYXk9IjQiLz4KICA8dGV4dCB4PSI3MCIgeT0iMTY1IiBmaWxsPSIjNmM4MjliIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj41MCU8L3RleHQ+CgogIDxsaW5lIHgxPSI4MCIgeTE9IjExNSIgeDI9IjY1MCIgeTI9IjExNSIgc3Ryb2tlPSIjMWQyYzNjIiBzdHJva2UtZGFzaGFycmF5PSI0Ii8+CiAgPHRleHQgeD0iNzAiIHk9IjEyMCIgZmlsbD0iIzZjODI5YiIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+NzUlPC90ZXh0PgoKICA8IS0tIEJhdGFuZyAxOiBCZXJhcyAoNzclKSAtLT4KICA8cmVjdCB4PSIxMzAiIHk9IjExMSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjEzOSIgZmlsbD0idXJsKCNiYXJCZXJhcykiIHJ4PSI0Ii8+CiAgPHRleHQgeD0iMTYwIiB5PSIxMDMiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj43Ny4yJTwvdGV4dD4KICA8dGV4dCB4PSIxNjAiIHk9IjI3MCIgZmlsbD0iI2VhZjJmZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+QmVyYXMvUGFkaTwvdGV4dD4KCiAgPCEtLSBCYXRhbmcgMjogVGVyaWd1ICYgT2xhaGFuICgxOCUpIC0tPgogIDxyZWN0IHg9IjI1MCIgeT0iMjE3IiB3aWR0aD0iNjAiIGhlaWdodD0iMzMiIGZpbGw9InVybCgjYmFyTGFpbikiIHJ4PSI0Ii8+CiAgPHRleHQgeD0iMjgwIiB5PSIyMDkiIGZpbGw9IiM3NGI5ZmYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj4xOC40JTwvdGV4dD4KICA8dGV4dCB4PSIyODAiIHk9IjI3MCIgZmlsbD0iI2VhZjJmZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9IjYwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+VGVyaWd1L01pPC90ZXh0PgoKICA8IS0tIEJhdGFuZyAzOiBKYWd1bmcgKDIuMyUpIC0tPgogIDxyZWN0IHg9IjM3MCIgeT0iMjQ2IiB3aWR0aD0iNjAiIGhlaWdodD0iNCIgZmlsbD0iIzJlY2M3MSIgcng9IjIiLz4KICA8dGV4dCB4PSI0MDAiIHk9IjIzOCIgZmlsbD0iIzU1ZWZjNCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjIuMyU8L3RleHQ+CiAgPHRleHQgeD0iNDAwIiB5PSIyNzAiIGZpbGw9IiNlYWYyZmYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPkphZ3VuZzwvdGV4dD4KCiAgPCEtLSBCYXRhbmcgNDogU2luZ2tvbmcvVWJpICgxLjUlKSAtLT4KICA8cmVjdCB4PSI0OTAiIHk9IjI0NyIgd2lkdGg9IjYwIiBoZWlnaHQ9IjMiIGZpbGw9IiNhMjliZmUiIHJ4PSIyIi8+CiAgPHRleHQgeD0iNTIwIiB5PSIyMzgiIGZpbGw9IiNkMjliZmUiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj4xLjUlPC90ZXh0PgogIDx0ZXh0IHg9IjUyMCIgeT0iMjcwIiBmaWxsPSIjZWFmMmZmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5VYmkvU2luZ2tvbmc8L3RleHQ+CgogIDwhLS0gQmF0YW5nIDU6IFNhZ3UgJiBMYWlubnlhICgwLjYlKSAtLT4KICA8cmVjdCB4PSI2MDAiIHk9IjI0OSIgd2lkdGg9IjM1IiBoZWlnaHQ9IjEiIGZpbGw9IiNmZDc5YTgiIHJ4PSIxIi8+CiAgPHRleHQgeD0iNjE3IiB5PSIyMzgiIGZpbGw9IiNmZDc5YTgiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj4wLjYlPC90ZXh0PgogIDx0ZXh0IHg9IjYxNyIgeT0iMjcwIiBmaWxsPSIjZWFmMmZmIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5TYWd1L0xhaW48L3RleHQ+CgogIDwhLS0gQ2F0YXRhbiBLYWtpIC0tPgogIDx0ZXh0IHg9IjM1MCIgeT0iMzAyIiBmaWxsPSIjN2Q5M2E4IiBmb250LXNpemU9IjEwIiBmb250LXN0eWxlPSJpdGFsaWMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPktldGVyYW5nYW46IEtvbnN1bXNpIG1hc3lhcmFrYXQgSW5kb25lc2lhIGRpZG9taW5hc2kgdHVuZ2dhbCBvbGVoIGJlcmFzLCByZW50YW4gbWVtaWN1IHZvbGF0aWxpdGFzIGhhcmdhIHBhbmdhbi48L3RleHQ+Cjwvc3ZnPg==",
+    "question": "Berdasarkan infografik pangsa sumber karbohidrat dan teks ketahanan pangan di atas, manakah kesimpulan atau rekomendasi kebijakan yang LOGIS dan DIDUKUNG DATA? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pemerintah perlu menggencarkan program diversifikasi konsumsi pangan lokal berbasis kearifan lokal seperti sagu dan singkong."
+      },
+      {
+        "id": "B",
+        "text": "Ketergantungan pangan yang terpusat pada satu jenis komoditas rentan menimbulkan inflasi dan krisis ketahanan pangan."
+      },
+      {
+        "id": "C",
+        "text": "Masyarakat harus dilarang secara hukum mengonsumsi beras agar persentase konsumsi beras turun menjadi nol persen."
+      },
+      {
+        "id": "D",
+        "text": "Tingginya konsumsi terigu (18.4%) mengindikasikan ketergantungan impor gandum yang cukup signifikan bagi industri pangan."
+      },
+      {
+        "id": "E",
+        "text": "Seluruh lahan pertanian jagung dan ubi kayu sebaiknya dialihfungsikan menjadi sawah padi demi swasembada."
+      }
+    ],
+    "correctAnswer": "ABD",
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Pembahasan:\n- Opsi A (BENAR): Diversifikasi pangan lokal adalah solusi konkret untuk mengurangi dominasi 77.2% beras.\n- Opsi B (BENAR): Sesuai fakta bahwa monokonsumsi rentan terhadap gejolak pasokan dan inflasi pangan saat panen gagal.\n- Opsi D (BENAR): Gandum bukan tanaman tropis dan diimpor; tingginya konsumsi olahan terigu (18.4%) membuktikan ketergantungan bahan baku impor.\n- Opsi C (SALAH): Kebijakan ekstrem pelarangan hukum tidak realistis dan tidak didukung teks.\n- Opsi E (SALAH): Bertentangan dengan prinsip diversifikasi pangan.",
+    "topic": "Evaluasi Rekomendasi Kebijakan Berbasis Data",
+    "difficulty": "hard",
+    "source": "Simulasi UTBK SNBT Literasi Visual B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-063",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgMzIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmdHcmFkMiIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxOTIzIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzE5MjgzOSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNiZ0dyYWQyKSIgcng9IjE0IiBzdHJva2U9IiMyYjNkNTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjM1MCIgeT0iMzQiIGZpbGw9IiM0YWQwN2EiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5JTkZPR1JBRklLOiBESVNUUklCVVNJIEVNSVNJIEdBUyBSVU1BSCBLQUNBIE5BU0lPTkFMPC90ZXh0PgogIDx0ZXh0IHg9IjM1MCIgeT0iNTQiIGZpbGw9IiM4ZGEzYmUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPktlbWVudGVyaWFuIExpbmdrdW5nYW4gSGlkdXAgZGFuIEtlaHV0YW5hbiAoS0xISykgLSBJbnZlbnRhcmlzYXNpIEdSSzwvdGV4dD4KCiAgPCEtLSBCYXIgVmlzdWFsIFNla3RvciAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MCwgODApIj4KICAgIDwhLS0gU2VrdG9yIDE6IEVuZXJnaSAmIFBlbWJhbmdraXQgTGlzdHJpayAoNDQlKSAtLT4KICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI0NDAiIGhlaWdodD0iMjYiIGZpbGw9IiNlNzRjM2MiIHJ4PSI1Ii8+CiAgICA8dGV4dCB4PSI0NTAiIHk9IjE4IiBmaWxsPSIjZmY3Njc1IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+NDQlIChFbmVyZ2kgJmFtcDsgUGVtYmFuZ2tpdCBGb3NpbCk8L3RleHQ+CgogICAgPCEtLSBTZWt0b3IgMjogS2VodXRhbmFuICYgUGVydWJhaGFuIExhaGFuIC8gRk9MVSAoMzIlKSAtLT4KICAgIDxyZWN0IHg9IjAiIHk9IjM4IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjI2IiBmaWxsPSIjZjM5YzEyIiByeD0iNSIvPgogICAgPHRleHQgeD0iMzMwIiB5PSI1NiIgZmlsbD0iI2ZmZWFhNyIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjMyJSAoS2VodXRhbmFuICZhbXA7IExhaGFuIC8gRk9MVSk8L3RleHQ+CgogICAgPCEtLSBTZWt0b3IgMzogVHJhbnNwb3J0YXNpICgxMyUpIC0tPgogICAgPHJlY3QgeD0iMCIgeT0iNzYiIHdpZHRoPSIxMzAiIGhlaWdodD0iMjYiIGZpbGw9IiMzNDk4ZGIiIHJ4PSI1Ii8+CiAgICA8dGV4dCB4PSIxNDAiIHk9Ijk0IiBmaWxsPSIjNzRiOWZmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+MTMlIChUcmFuc3BvcnRhc2kgS29udmVuc2lvbmFsKTwvdGV4dD4KCiAgICA8IS0tIFNla3RvciA0OiBQZW5nb2xhaGFuIExpbWJhaCAmIFNhbXBhaCAoNyUpIC0tPgogICAgPHJlY3QgeD0iMCIgeT0iMTE0IiB3aWR0aD0iNzAiIGhlaWdodD0iMjYiIGZpbGw9IiM5YjU5YjYiIHJ4PSI1Ii8+CiAgICA8dGV4dCB4PSI4MCIgeT0iMTMyIiBmaWxsPSIjZDI5YmZlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+NyUgKExpbWJhaCBEb21lc3RpayAmYW1wOyBJbmR1c3RyaSk8L3RleHQ+CgogICAgPCEtLSBTZWt0b3IgNTogUHJvc2VzIEluZHVzdHJpICYgUGVuZ2d1bmFhbiBQcm9kdWsgKDQlKSAtLT4KICAgIDxyZWN0IHg9IjAiIHk9IjE1MiIgd2lkdGg9IjQwIiBoZWlnaHQ9IjI2IiBmaWxsPSIjMWFiYzljIiByeD0iNSIvPgogICAgPHRleHQgeD0iNTAiIHk9IjE3MCIgZmlsbD0iIzU1ZWZjNCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjQlIChQcm9zZXMgSW5kdXN0cmkgLyBJUFBVKTwvdGV4dD4KICA8L2c+CgogIDwhLS0gS290YWsgVGFyZ2V0IFBlbnVydW5hbiBFbWlzaSAtLT4KICA8cmVjdCB4PSI2MCIgeT0iMjcwIiB3aWR0aD0iNTgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjMTAxODIyIiBzdHJva2U9IiMyYzNlNTAiIHJ4PSI4Ii8+CiAgPHRleHQgeD0iMzUwIiB5PSIyOTMiIGZpbGw9IiNlYWYyZmYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI1MDAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfjq8gVGFyZ2V0IE5EQyBJbmRvbmVzaWEgMjAzMDogUGVudXJ1bmFuIGVtaXNpIDMxLjg5JSBtYW5kaXJpICZhbXA7IDQzLjIlIGRlbmdhbiBiYW50dWFuIGludGVybmFzaW9uYWwuPC90ZXh0Pgo8L3N2Zz4=",
+    "question": "Perhatikan infografik distribusi emisi gas rumah kaca di atas dan baca teks ringkas berikut!\n\n\"Komitmen Indonesia dalam Nationally Determined Contribution (NDC) menegaskan target pemangkasan emisi gas rumah kaca sebesar 31.89% dengan upaya sendiri pada 2030. Sektor energi dan pembangkitan listrik menyumbang proporsi terbesar (44%), disusul sektor kehutanan dan tata guna lahan (32%). Oleh sebab itu, program dekarbonisasi melalui pensiun dini PLTU batu bara dan reboisasi hutan menjadi dua pilar utama dalam mencapai target iklim tersebut.\"\n\nTentukan SESUAI atau TIDAK SESUAI untuk setiap pernyataan berikut berdasarkan data yang disajikan!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Sektor energi dan pembangkit listrik menghasilkan emisi gas rumah kaca tertinggi di Indonesia.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "1",
+        "text": "Emisi dari sektor transportasi tercatat lebih besar dibandingkan emisi dari sektor kehutanan (FOLU).",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Tidak Sesuai"
+      },
+      {
+        "id": "2",
+        "text": "Sektor proses industri (IPPU) merupakan kontributor emisi terkecil dalam infografik tersebut.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "3",
+        "text": "Target penurunan emisi dengan bantuan internasional ditetapkan lebih rendah daripada target penurunan secara mandiri.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Tidak Sesuai"
+      }
+    ],
+    "explanation": "Pembahasan:\n- Pernyataan 1 (SESUAI): Sektor energi menempati urutan pertama sebesar 44%.\n- Pernyataan 2 (TIDAK SESUAI): Transportasi (13%) jauh lebih kecil daripada kehutanan/FOLU (32%).\n- Pernyataan 3 (SESUAI): Sektor proses industri (IPPU) adalah 4%, paling rendah di antara 5 sektor.\n- Pernyataan 4 (TIDAK SESUAI): Bantuan internasional menargetkan penurunan hingga 43.2%, angka ini lebih tinggi daripada 31.89% mandiri.",
+    "topic": "Verifikasi Fakta Visual Data Grafik",
+    "difficulty": "medium",
+    "source": "Simulasi UTBK SNBT Literasi Lingkungan 2024"
+  },
+  {
+    "id": "BINDO-064",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgMzIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmdHcmFkMiIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxOTIzIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzE5MjgzOSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNiZ0dyYWQyKSIgcng9IjE0IiBzdHJva2U9IiMyYjNkNTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjM1MCIgeT0iMzQiIGZpbGw9IiM0YWQwN2EiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5JTkZPR1JBRklLOiBESVNUUklCVVNJIEVNSVNJIEdBUyBSVU1BSCBLQUNBIE5BU0lPTkFMPC90ZXh0PgogIDx0ZXh0IHg9IjM1MCIgeT0iNTQiIGZpbGw9IiM4ZGEzYmUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPktlbWVudGVyaWFuIExpbmdrdW5nYW4gSGlkdXAgZGFuIEtlaHV0YW5hbiAoS0xISykgLSBJbnZlbnRhcmlzYXNpIEdSSzwvdGV4dD4KCiAgPCEtLSBCYXIgVmlzdWFsIFNla3RvciAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2MCwgODApIj4KICAgIDwhLS0gU2VrdG9yIDE6IEVuZXJnaSAmIFBlbWJhbmdraXQgTGlzdHJpayAoNDQlKSAtLT4KICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI0NDAiIGhlaWdodD0iMjYiIGZpbGw9IiNlNzRjM2MiIHJ4PSI1Ii8+CiAgICA8dGV4dCB4PSI0NTAiIHk9IjE4IiBmaWxsPSIjZmY3Njc1IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+NDQlIChFbmVyZ2kgJmFtcDsgUGVtYmFuZ2tpdCBGb3NpbCk8L3RleHQ+CgogICAgPCEtLSBTZWt0b3IgMjogS2VodXRhbmFuICYgUGVydWJhaGFuIExhaGFuIC8gRk9MVSAoMzIlKSAtLT4KICAgIDxyZWN0IHg9IjAiIHk9IjM4IiB3aWR0aD0iMzIwIiBoZWlnaHQ9IjI2IiBmaWxsPSIjZjM5YzEyIiByeD0iNSIvPgogICAgPHRleHQgeD0iMzMwIiB5PSI1NiIgZmlsbD0iI2ZmZWFhNyIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjMyJSAoS2VodXRhbmFuICZhbXA7IExhaGFuIC8gRk9MVSk8L3RleHQ+CgogICAgPCEtLSBTZWt0b3IgMzogVHJhbnNwb3J0YXNpICgxMyUpIC0tPgogICAgPHJlY3QgeD0iMCIgeT0iNzYiIHdpZHRoPSIxMzAiIGhlaWdodD0iMjYiIGZpbGw9IiMzNDk4ZGIiIHJ4PSI1Ii8+CiAgICA8dGV4dCB4PSIxNDAiIHk9Ijk0IiBmaWxsPSIjNzRiOWZmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+MTMlIChUcmFuc3BvcnRhc2kgS29udmVuc2lvbmFsKTwvdGV4dD4KCiAgICA8IS0tIFNla3RvciA0OiBQZW5nb2xhaGFuIExpbWJhaCAmIFNhbXBhaCAoNyUpIC0tPgogICAgPHJlY3QgeD0iMCIgeT0iMTE0IiB3aWR0aD0iNzAiIGhlaWdodD0iMjYiIGZpbGw9IiM5YjU5YjYiIHJ4PSI1Ii8+CiAgICA8dGV4dCB4PSI4MCIgeT0iMTMyIiBmaWxsPSIjZDI5YmZlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+NyUgKExpbWJhaCBEb21lc3RpayAmYW1wOyBJbmR1c3RyaSk8L3RleHQ+CgogICAgPCEtLSBTZWt0b3IgNTogUHJvc2VzIEluZHVzdHJpICYgUGVuZ2d1bmFhbiBQcm9kdWsgKDQlKSAtLT4KICAgIDxyZWN0IHg9IjAiIHk9IjE1MiIgd2lkdGg9IjQwIiBoZWlnaHQ9IjI2IiBmaWxsPSIjMWFiYzljIiByeD0iNSIvPgogICAgPHRleHQgeD0iNTAiIHk9IjE3MCIgZmlsbD0iIzU1ZWZjNCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjQlIChQcm9zZXMgSW5kdXN0cmkgLyBJUFBVKTwvdGV4dD4KICA8L2c+CgogIDwhLS0gS290YWsgVGFyZ2V0IFBlbnVydW5hbiBFbWlzaSAtLT4KICA8cmVjdCB4PSI2MCIgeT0iMjcwIiB3aWR0aD0iNTgwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjMTAxODIyIiBzdHJva2U9IiMyYzNlNTAiIHJ4PSI4Ii8+CiAgPHRleHQgeD0iMzUwIiB5PSIyOTMiIGZpbGw9IiNlYWYyZmYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI1MDAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPvCfjq8gVGFyZ2V0IE5EQyBJbmRvbmVzaWEgMjAzMDogUGVudXJ1bmFuIGVtaXNpIDMxLjg5JSBtYW5kaXJpICZhbXA7IDQzLjIlIGRlbmdhbiBiYW50dWFuIGludGVybmFzaW9uYWwuPC90ZXh0Pgo8L3N2Zz4=",
+    "question": "Berdasarkan data infografik emisi gas rumah kaca di atas, manakah langkah mitigasi yang paling EFEKTIF dan TEPAT SASARAN dalam menekan emisi nasional? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Melakukan transisi energi dari pembangkit listrik tenaga uap (batu bara) menuju energi baru terbarukan (surya, air, angin)."
+      },
+      {
+        "id": "B",
+        "text": "Menghentikan deforestasi dan memperkuat program restorasi lahan gambut serta rehabilitasi hutan mangrove."
+      },
+      {
+        "id": "C",
+        "text": "Menutup seluruh pabrik industri manufaktur secara permanen demi menurunkan 4% emisi sektor IPPU."
+      },
+      {
+        "id": "D",
+        "text": "Mengembangkan moda transportasi massal berbasis rel dan elektrifikasi armada transportasi publik perkotaan."
+      },
+      {
+        "id": "E",
+        "text": "Mewajibkan pemusnahan seluruh kendaraan bermotor tanpa menyediakan alternatif transportasi umum."
+      }
+    ],
+    "correctAnswer": "ABD",
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Pembahasan:\n- Opsi A (BENAR): Tepat sasaran pada sektor penyumbang emisi terbesar (energi 44%).\n- Opsi B (BENAR): Tepat sasaran pada sektor terbesar kedua (kehutanan/FOLU 32%).\n- Opsi D (BENAR): Tepat sasaran pada sektor transportasi (13%) untuk mengurangi ketergantungan BBM fosil.\n- Opsi C (SALAH): Kebijakan destruktif yang melumpuhkan ekonomi negara demi porsi emisi terkecil (4%).\n- Opsi E (SALAH): Tidak rasional dan memicu kelumpuhan mobilitas publik.",
+    "topic": "Penalaran Kritis & Pemecahan Masalah Teks Lingkungan",
+    "difficulty": "medium",
+    "source": "Simulasi UTBK SNBT Literasi Lingkungan 2024"
+  },
+  {
+    "id": "BINDO-065",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgMzIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmdHcmFkMyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGUxNzI2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzE3MjQzOSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNiZ0dyYWQzKSIgcng9IjE0IiBzdHJva2U9IiMyYjNkNTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjM1MCIgeT0iMzQiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5JTkZPR1JBRklLOiBLRVNFTkpBTkdBTiAoR0FQKSBMSVRFUkFTSSBWUyBJTktMVVNJIEtFVUFOR0FOPC90ZXh0PgogIDx0ZXh0IHg9IjM1MCIgeT0iNTQiIGZpbGw9IiM4ZGEzYmUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlN1cnZlaSBOYXNpb25hbCBMaXRlcmFzaSBkYW4gSW5rbHVzaSBLZXVhbmdhbiAoU05MSUspIE90b3JpdGFzIEphc2EgS2V1YW5nYW4gKE9KSyk8L3RleHQ+CgogIDwhLS0gRGlhZ3JhbSBQZXJiYW5kaW5nYW4gMjAxOSB2cyAyMDIyIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCwgODApIj4KICAgIDwhLS0gMjAxOSAtLT4KICAgIDx0ZXh0IHg9IjEyMCIgeT0iMjAiIGZpbGw9IiNlYWYyZmYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5UYWh1biAyMDE5PC90ZXh0PgogICAgPHJlY3QgeD0iNDAiIHk9IjQwIiB3aWR0aD0iNzAiIGhlaWdodD0iMTIwIiBmaWxsPSIjMzQ5OGRiIiByeD0iNCIvPgogICAgPHRleHQgeD0iNzUiIHk9IjM1IiBmaWxsPSIjNzRiOWZmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+MzguMCU8L3RleHQ+CiAgICA8dGV4dCB4PSI3NSIgeT0iMTc1IiBmaWxsPSIjOGRhM2JlIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5MaXRlcmFzaTwvdGV4dD4KCiAgICA8cmVjdCB4PSIxMzAiIHk9IjQwIiB3aWR0aD0iNzAiIGhlaWdodD0iMTUwIiBmaWxsPSIjMmVjYzcxIiByeD0iNCIvPgogICAgPHRleHQgeD0iMTY1IiB5PSIzNSIgZmlsbD0iIzU1ZWZjNCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjc2LjIlPC90ZXh0PgogICAgPHRleHQgeD0iMTY1IiB5PSIyMDUiIGZpbGw9IiM4ZGEzYmUiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPklua2x1c2k8L3RleHQ+CiAgICA8dGV4dCB4PSIxMjAiIHk9IjIyOCIgZmlsbD0iI2U3NGMzYyIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPkdhcDogMzguMiU8L3RleHQ+CiAgPC9nPgoKICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzOTAsIDgwKSI+CiAgICA8IS0tIDIwMjIgLS0+CiAgICA8dGV4dCB4PSIxMjAiIHk9IjIwIiBmaWxsPSIjZWFmMmZmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+VGFodW4gMjAyMjwvdGV4dD4KICAgIDxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjEzNSIgZmlsbD0iIzM0OThkYiIgcng9IjQiLz4KICAgIDx0ZXh0IHg9Ijc1IiB5PSIzNSIgZmlsbD0iIzc0YjlmZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjQ5LjclPC90ZXh0PgogICAgPHRleHQgeD0iNzUiIHk9IjE5MCIgZmlsbD0iIzhkYTNiZSIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+TGl0ZXJhc2k8L3RleHQ+CgogICAgPHJlY3QgeD0iMTMwIiB5PSI0MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjE2NSIgZmlsbD0iIzJlY2M3MSIgcng9IjQiLz4KICAgIDx0ZXh0IHg9IjE2NSIgeT0iMzUiIGZpbGw9IiM1NWVmYzQiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj44NS4xJTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE2NSIgeT0iMjIwIiBmaWxsPSIjOGRhM2JlIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5JbmtsdXNpPC90ZXh0PgogICAgPHRleHQgeD0iMTIwIiB5PSIyNDAiIGZpbGw9IiNlNzRjM2MiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5HYXA6IDM1LjQlPC90ZXh0PgogIDwvZz4KCiAgPHJlY3QgeD0iNjAiIHk9IjI4MCIgd2lkdGg9IjU4MCIgaGVpZ2h0PSIyOCIgZmlsbD0iIzEwMTgyMiIgc3Ryb2tlPSIjMmMzZTUwIiByeD0iNiIvPgogIDx0ZXh0IHg9IjM1MCIgeT0iMjk4IiBmaWxsPSIjZmZkMTY2IiBmb250LXNpemU9IjEwLjUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuKaoO+4jyBNYWtuYSBHYXA6IE1hc3lhcmFrYXQgc3VkYWggYmFueWFrIG1lbmdndW5ha2FuIHByb2R1ayBrZXVhbmdhbiBkaWdpdGFsIChha3NlcyksIG5hbXVuIGJlbHVtIG1lbWFoYW1pIHJpc2lrb255YS48L3RleHQ+Cjwvc3ZnPg==",
+    "question": "Perhatikan infografik Survei OJK di atas dan cermati teks berikut!\n\n\"(1) Kemudahan akses pinjaman daring (pinjol) dan dompet digital telah mendongkrak indeks inklusi keuangan Indonesia secara pesat hingga menembus angka 85.1% pada tahun 2022. (2) Namun, lonjakan inklusi ini tidak diimbangi oleh laju pemahaman finansial masyarakat yang baru mencapai 49.7%. (3) Kesenjangan (gap) sebesar 35.4% ini bak pedang bermata dua; masyarakat dengan mudah memanfaatkan produk keuangan digital tanpa memahami konsekuensi suku bunga, denda harian, maupun bahaya penyalahgunaan data pribadi.\"\n\nTentukan BENAR atau SALAH untuk setiap pernyataan berikut berdasarkan teks dan infografik!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Indeks literasi keuangan dan inklusi keuangan sama-sama mengalami peningkatan dari tahun 2019 ke tahun 2022.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Kesenjangan (gap) antara inklusi dan literasi keuangan pada tahun 2022 mengalami pelebaran dibandingkan tahun 2019.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "Frasa 'bak pedang bermata dua' pada kalimat (3) bermakna suatu kondisi yang memiliki potensi manfaat sekaligus risiko bahaya.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "3",
+        "text": "Tingginya inklusi keuangan menjamin bahwa seluruh pengguna layanan fintech sudah terhindar dari jeratan bunga berbunga.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "explanation": "Pembahasan:\n- Pernyataan 1 (BENAR): Literasi naik dari 38.0% ke 49.7%; Inklusi naik dari 76.2% ke 85.1%.\n- Pernyataan 2 (SALAH): Gap 2019 adalah 38.2%, sedangkan gap 2022 adalah 35.4% (artinya gap menyempit 2.8%, bukan melebar).\n- Pernyataan 3 (BENAR): Ungkapan idiomatis 'pedang bermata dua' menggambarkan dua sisi berlawanan (keuntungan akses vs risiko kerugian/bencana).\n- Pernyataan 4 (SALAH): Justru karena literasi rendah, banyak masyarakat yang terjerat pinjol akibat ketidaktahuan mekanisme denda dan bunga.",
+    "topic": "Analisis Statistik Grafis & Makna Idiom",
+    "difficulty": "hard",
+    "source": "Simulasi UTBK SNBT Literasi Finansial 2024"
+  },
+  {
+    "id": "BINDO-066",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgMzIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmdHcmFkMyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGUxNzI2Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzE3MjQzOSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNiZ0dyYWQzKSIgcng9IjE0IiBzdHJva2U9IiMyYjNkNTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjM1MCIgeT0iMzQiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5JTkZPR1JBRklLOiBLRVNFTkpBTkdBTiAoR0FQKSBMSVRFUkFTSSBWUyBJTktMVVNJIEtFVUFOR0FOPC90ZXh0PgogIDx0ZXh0IHg9IjM1MCIgeT0iNTQiIGZpbGw9IiM4ZGEzYmUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlN1cnZlaSBOYXNpb25hbCBMaXRlcmFzaSBkYW4gSW5rbHVzaSBLZXVhbmdhbiAoU05MSUspIE90b3JpdGFzIEphc2EgS2V1YW5nYW4gKE9KSyk8L3RleHQ+CgogIDwhLS0gRGlhZ3JhbSBQZXJiYW5kaW5nYW4gMjAxOSB2cyAyMDIyIC0tPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCwgODApIj4KICAgIDwhLS0gMjAxOSAtLT4KICAgIDx0ZXh0IHg9IjEyMCIgeT0iMjAiIGZpbGw9IiNlYWYyZmYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5UYWh1biAyMDE5PC90ZXh0PgogICAgPHJlY3QgeD0iNDAiIHk9IjQwIiB3aWR0aD0iNzAiIGhlaWdodD0iMTIwIiBmaWxsPSIjMzQ5OGRiIiByeD0iNCIvPgogICAgPHRleHQgeD0iNzUiIHk9IjM1IiBmaWxsPSIjNzRiOWZmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+MzguMCU8L3RleHQ+CiAgICA8dGV4dCB4PSI3NSIgeT0iMTc1IiBmaWxsPSIjOGRhM2JlIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5MaXRlcmFzaTwvdGV4dD4KCiAgICA8cmVjdCB4PSIxMzAiIHk9IjQwIiB3aWR0aD0iNzAiIGhlaWdodD0iMTUwIiBmaWxsPSIjMmVjYzcxIiByeD0iNCIvPgogICAgPHRleHQgeD0iMTY1IiB5PSIzNSIgZmlsbD0iIzU1ZWZjNCIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjc2LjIlPC90ZXh0PgogICAgPHRleHQgeD0iMTY1IiB5PSIyMDUiIGZpbGw9IiM4ZGEzYmUiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPklua2x1c2k8L3RleHQ+CiAgICA8dGV4dCB4PSIxMjAiIHk9IjIyOCIgZmlsbD0iI2U3NGMzYyIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPkdhcDogMzguMiU8L3RleHQ+CiAgPC9nPgoKICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzOTAsIDgwKSI+CiAgICA8IS0tIDIwMjIgLS0+CiAgICA8dGV4dCB4PSIxMjAiIHk9IjIwIiBmaWxsPSIjZWFmMmZmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+VGFodW4gMjAyMjwvdGV4dD4KICAgIDxyZWN0IHg9IjQwIiB5PSI0MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjEzNSIgZmlsbD0iIzM0OThkYiIgcng9IjQiLz4KICAgIDx0ZXh0IHg9Ijc1IiB5PSIzNSIgZmlsbD0iIzc0YjlmZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPjQ5LjclPC90ZXh0PgogICAgPHRleHQgeD0iNzUiIHk9IjE5MCIgZmlsbD0iIzhkYTNiZSIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+TGl0ZXJhc2k8L3RleHQ+CgogICAgPHJlY3QgeD0iMTMwIiB5PSI0MCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjE2NSIgZmlsbD0iIzJlY2M3MSIgcng9IjQiLz4KICAgIDx0ZXh0IHg9IjE2NSIgeT0iMzUiIGZpbGw9IiM1NWVmYzQiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj44NS4xJTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE2NSIgeT0iMjIwIiBmaWxsPSIjOGRhM2JlIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5JbmtsdXNpPC90ZXh0PgogICAgPHRleHQgeD0iMTIwIiB5PSIyNDAiIGZpbGw9IiNlNzRjM2MiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5HYXA6IDM1LjQlPC90ZXh0PgogIDwvZz4KCiAgPHJlY3QgeD0iNjAiIHk9IjI4MCIgd2lkdGg9IjU4MCIgaGVpZ2h0PSIyOCIgZmlsbD0iIzEwMTgyMiIgc3Ryb2tlPSIjMmMzZTUwIiByeD0iNiIvPgogIDx0ZXh0IHg9IjM1MCIgeT0iMjk4IiBmaWxsPSIjZmZkMTY2IiBmb250LXNpemU9IjEwLjUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPuKaoO+4jyBNYWtuYSBHYXA6IE1hc3lhcmFrYXQgc3VkYWggYmFueWFrIG1lbmdndW5ha2FuIHByb2R1ayBrZXVhbmdhbiBkaWdpdGFsIChha3NlcyksIG5hbXVuIGJlbHVtIG1lbWFoYW1pIHJpc2lrb255YS48L3RleHQ+Cjwvc3ZnPg==",
+    "question": "Berdasarkan permasalahan kesenjangan literasi keuangan pada teks dan infografik OJK di atas, manakah dampak negatif yang PALING MUNGKIN timbul di tengah masyarakat jika edukasi keuangan tidak segera diperbaiki? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meningkatnya kasus gagal bayar pada peminjam muda akibat perilaku konsumtif yang tidak terukur."
+      },
+      {
+        "id": "B",
+        "text": "Masyarakat mudah tergiur oleh tawaran investasi ilegal atau bodong yang menjanjikan imbal hasil tidak wajar."
+      },
+      {
+        "id": "C",
+        "text": "Seluruh kantor perbankan konvensional akan gulung tikar dan menghentikan operasional kas mereka."
+      },
+      {
+        "id": "D",
+        "text": "Penyalahgunaan data identitas kependudukan oleh entitas pinjaman daring tanpa izin resmi OJK."
+      },
+      {
+        "id": "E",
+        "text": "Semua transaksi perbelanjaan di pasar tradisional wajib menggunakan mata uang kripto global."
+      }
+    ],
+    "correctAnswer": "ABD",
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Pembahasan:\n- Opsi A (BENAR): Rendahnya literasi membuat peminjam tidak menghitung kemampuan mencicil, memicu kredit macet.\n- Opsi B (BENAR): Minimnya pemahaman konsep 'high risk, high return' membuat korban investasi bodong terus berjatuhan.\n- Opsi D (BENAR): Korban sering kali tidak membaca syarat ketentuan dan membagikan data pribadi secara sembrono ke platform ilegal.\n- Opsi C (SALAH): Kesimpulan berlebihan (hiperbolis) yang tidak berdasar.\n- Opsi E (SALAH): Tidak relevan dengan konteks teks dan tidak rasional.",
+    "topic": "Penalaran Prediktif Dampak Fenomena Sosial",
+    "difficulty": "medium",
+    "source": "Simulasi UTBK SNBT Literasi Finansial 2024"
+  },
+  {
+    "id": "BINDO-067",
+    "question": "Bacalah kedua teks berikut dengan cermat!\n\n[Teks 2A]\nPendidikan vokasi dirancang secara spesifik untuk membekali peserta didik dengan keahlian terapan yang siap pakai di dunia industri. Kurikulum vokasi menitikberatkan pada porsi praktikum hingga 70% dan teori 30%. Sinergi erat dengan mitra industri memungkinkan lulusan vokasi langsung terserap ke pasar kerja karena kompetensi yang diajarkan selaras dengan kebutuhan riil industri manufaktur dan jasa modern.\n\n[Teks 2B]\nPendidikan akademik di jenjang universitas berfokus pada penguasaan teori fundamental, pengembangan metode riset ilmiah, serta penemuan ilmu pengetahuan baru. Mahasiswa akademik dilatih untuk berpikir konseptual, metodologis, dan kritis guna menelaah fenomena kompleks. Meskipun masa transisi menuju dunia kerja sering kali membutuhkan pelatihan adaptasi tambahan, lulusan akademik memiliki keunggulan fleksibilitas karier jangka panjang dan potensi kepemimpinan strategis.\n\nBerdasarkan Teks 2A dan Teks 2B di atas, tentukan SESUAI atau TIDAK SESUAI untuk setiap pernyataan berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Teks 2A menekankan orientasi lulusan yang siap kerja dengan keahlian terapan di dunia industri.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "1",
+        "text": "Teks 2B menyatakan bahwa kurikulum universitas akademik memiliki porsi praktikum 70% dan teori 30%.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Tidak Sesuai"
+      },
+      {
+        "id": "2",
+        "text": "Kedua teks sama-sama membicarakan karakteristik dan keunggulan spesifik dari dua jalur pendidikan tinggi yang berbeda.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "3",
+        "text": "Teks 2B menyatakan bahwa lulusan akademik sama sekali tidak dapat bekerja di industri mana pun.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Tidak Sesuai"
+      }
+    ],
+    "explanation": "Pembahasan komparasi teks:\n- Pernyataan 1 (SESUAI): Sesuai dengan kalimat pertama dan ketiga pada Teks 2A.\n- Pernyataan 2 (TIDAK SESUAI): Angka 70% praktikum dan 30% teori adalah ciri pendidikan vokasi pada Teks 2A, bukan pendidikan akademik pada Teks 2B.\n- Pernyataan 3 (SESUAI): Teks 2A mengulas vokasi (terapan), sedangkan Teks 2B mengulas akademik (teori & riset).\n- Pernyataan 4 (TIDAK SESUAI): Teks 2B menyebut lulusan akademik memiliki fleksibilitas karier dan potensi kepemimpinan strategis, bukan tidak bisa bekerja.",
+    "topic": "Sintesis Komparasi Dua Teks",
+    "difficulty": "medium",
+    "source": "Try Out Bimbel TKA B. Indonesia Tingkat Lanjut 2024"
+  },
+  {
+    "id": "BINDO-068",
+    "question": "Berdasarkan Teks 2A dan Teks 2B di atas, manakah perbedaan karakteristik mendasar antara pendidikan vokasi dan pendidikan akademik? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pendidikan vokasi berorientasi pada kemahiran teknis siap pakai, sedangkan akademik berorientasi pada pengembangan konseptual dan riset teoritis."
+      },
+      {
+        "id": "B",
+        "text": "Pendidikan vokasi memiliki proporsi pembelajaran praktikum yang jauh lebih besar daripada pembelajaran di kelas teoritis."
+      },
+      {
+        "id": "C",
+        "text": "Pendidikan akademik sama sekali tidak membutuhkan buku referensi maupun dosen pengajar di perguruan tinggi."
+      },
+      {
+        "id": "D",
+        "text": "Lulusan vokasi diproyeksikan langsung terserap pasar industri, sedangkan lulusan akademik dibekali fleksibilitas analisis dan kepemimpinan strategis."
+      },
+      {
+        "id": "E",
+        "text": "Pemerintah berencana membubarkan seluruh perguruan tinggi vokasi demi memprioritaskan pendidikan akademik."
+      }
+    ],
+    "correctAnswer": "ABD",
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Pembahasan:\n- Opsi A (BENAR): Merangkum esensi perbedaan fokus utama kedua teks.\n- Opsi B (BENAR): Disebutkan eksplisit praktikum vokasi mencapai 70%.\n- Opsi D (BENAR): Sesuai dengan proyeksi karier masing-masing jalur pendidikan pada kedua teks.\n- Opsi C (SALAH): Pernyataan mengada-ada dan tidak logis.\n- Opsi E (SALAH): Bertentangan dengan semangat integrasi kedua jenis pendidikan.",
+    "topic": "Analisis Perbedaan Fokus Antarteks",
+    "difficulty": "medium",
+    "source": "Try Out Bimbel TKA B. Indonesia Tingkat Lanjut 2024"
+  },
+  {
+    "id": "BINDO-069",
+    "question": "Cermati kalimat-kalimat berikut!\n\n(1) \"Berdasarkan pada hasil penelitian tersebut membuktikan bahwa ekstrak daun kelor efektif menurunkan kadar gula darah.\"\n(2) \"Meskipun pandemi telah mereda, masyarakat tetap dihimbau untuk selalu menjaga kebersihan diri.\"\n(3) \"Kenaikan harga bahan bakar minyak berimbas pada lonjakan biaya operasional industri transportasi logistik.\"\n(4) \"Para menteri-menteri Kabinet Indonesia Maju menghadiri rapat paripurna di istana negara.\"\n\nTentukan apakah kalimat di atas EFEKTIF atau TIDAK EFEKTIF menurut kaidah tata bahasa baku bahasa Indonesia!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Kalimat (1): 'Berdasarkan pada hasil penelitian tersebut membuktikan bahwa ekstrak daun kelor efektif menurunkan kadar gula darah.'",
+        "choices": [
+          "Efektif",
+          "Tidak Efektif"
+        ],
+        "correct": "Tidak Efektif"
+      },
+      {
+        "id": "1",
+        "text": "Kalimat (2): 'Meskipun pandemi telah mereda, masyarakat tetap dihimbau untuk selalu menjaga kebersihan diri.'",
+        "choices": [
+          "Efektif",
+          "Tidak Efektif"
+        ],
+        "correct": "Tidak Efektif"
+      },
+      {
+        "id": "2",
+        "text": "Kalimat (3): 'Kenaikan harga bahan bakar minyak berimbas pada lonjakan biaya operasional industri transportasi logistik.'",
+        "choices": [
+          "Efektif",
+          "Tidak Efektif"
+        ],
+        "correct": "Efektif"
+      },
+      {
+        "id": "3",
+        "text": "Kalimat (4): 'Para menteri-menteri Kabinet Indonesia Maju menghadiri rapat paripurna di istana negara.'",
+        "choices": [
+          "Efektif",
+          "Tidak Efektif"
+        ],
+        "correct": "Tidak Efektif"
+      }
+    ],
+    "explanation": "Pembahasan analisis keefektifan kalimat:\n- Kalimat (1) TIDAK EFEKTIF: Kehilangan subjek gramatikal karena didahului keterangan panjang ('Berdasarkan... membuktikan'). Seharusnya: 'Hasil penelitian tersebut membuktikan...' atau 'Berdasarkan hasil penelitian tersebut, terbukti bahwa...'.\n- Kalimat (2) TIDAK EFEKTIF: Menggunakan kata nonbaku 'dihimbau' (bentuk baku KBBI adalah 'diimbau' tanpa huruf 'h').\n- Kalimat (3) EFEKTIF: Struktur SPOK lengkap, hemat kata, dan menggunakan diksi baku yang cermat.\n- Kalimat (4) TIDAK EFEKTIF: Mengalami pleonasme (pemborosan kata jamak ganda: 'para menteri-menteri'; seharusnya cukup 'para menteri' atau 'menteri-menteri').",
+    "topic": "Kalimat Efektif & Analisis Struktur SPOK",
+    "difficulty": "hard",
+    "source": "Simulasi UTBK SNBT Pemahaman Bacaan dan Menulis (PBM) 2024"
+  },
+  {
+    "id": "BINDO-070",
+    "question": "Manakah di antara kalimat-kalimat berikut yang memenuhi syarat sebagai KALIMAT BAKU DAN EFEKTIF? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tahap awal standardisasi mutu produk ekspor memerlukan koordinasi intensif antarlembaga pemerintah."
+      },
+      {
+        "id": "B",
+        "text": "Untuk mempersingkat waktu, maka kami persilakan kepada Bapak Direktur untuk maju ke podium kehormatan."
+      },
+      {
+        "id": "C",
+        "text": "Penerapan kurikulum merdeka memberikan ruang bagi guru dalam mengembangkan modul pembelajaran kontekstual."
+      },
+      {
+        "id": "D",
+        "text": "Di mana tempat terjadinya kecelakaan beruntun itu masih dalam proses penyelidikan pihak kepolisian."
+      },
+      {
+        "id": "E",
+        "text": "Penelitian itu bertujuan untuk menganalisis efektivitas pupuk hayati terhadap peningkatan panen padi."
+      }
+    ],
+    "correctAnswer": "ACE",
+    "correctAnswers": [
+      "A",
+      "C",
+      "E"
+    ],
+    "explanation": "Pembahasan:\n- Kalimat A (EFEKTIF/BAKU): Subjek, predikat, dan objek jelas; penulisan 'standardisasi' dan 'antarlembaga' tepat menurut EYD.\n- Kalimat C (EFEKTIF/BAKU): Memiliki subjek dan predikat yang tegas dan bermakna lugas.\n- Kalimat E (EFEKTIF/BAKU): Struktur logis, kata 'menganalisis' dan 'efektivitas' baku.\n- Kalimat B (TIDAK EFEKTIF): Terdapat kesalahan logika 'mempersingkat waktu' (waktu tidak bisa disingkat) dan pemborosan konjungsi 'maka' serta preposisi 'kepada'.\n- Kalimat D (TIDAK EFEKTIF): Penggunaan kata tanya 'Di mana' sebagai subjek pernyataan adalah rancu dan tidak gramatikal.",
+    "topic": "Identifikasi Kalimat Baku & Efektif PBM",
+    "difficulty": "hard",
+    "source": "Simulasi UTBK SNBT Pemahaman Bacaan dan Menulis (PBM) 2024"
+  },
+  {
+    "id": "BINDO-071",
+    "question": "Bacalah teks berikut!\n\n\"(1) Tanaman transgenik atau genetically modified organism (GMO) terus menuai pro dan kontra di panggung global. (2) Kalangan ilmuwan pendukung menegaskan bahwa modifikasi genetika mampu menghasilkan varietas tanaman yang tahan terhadap serangan hama wereng dan cuaca kering ekstrem, sehingga dapat melipatgandakan produktivitas panen per hektare tanpa pemakaian pestisida kimiawi berlebih.\n\n(3) Di sisi lain, para pegiat lingkungan dan keanekaragaman hayati mengkhawatirkan ancaman kontaminasi genetik terhadap varietas padi lokal melalui penyerbukan silang liar. (4) Selain itu, tanaman transgenik dikhawatirkan dapat memicu resistensi hama sekunder baru yang jauh lebih kebal, serta memonopoli hak paten benih oleh korporasi multinasional yang dapat mematikan kedaulatan petani gurem.\"\n\nBerdasarkan teks di atas, tentukan apakah setiap pernyataan berikut BENAR atau SALAH!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Tanaman transgenik diakui oleh pendukungnya mampu mengurangi ketergantungan pada pemakaian pestisida kimiawi.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Para pegiat lingkungan mendukung sepenuhnya tanaman transgenik karena terbukti melestarikan plasma nutfah lokal.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "Kekhawatiran terhadap monopoli hak paten benih oleh korporasi merupakan salah satu argumen kontra dalam teks.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "3",
+        "text": "Kalimat (2) dan kalimat (3) dihubungkan oleh pertentangan pandangan (pandangan pro vs pandangan kontra).",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "Pembahasan evaluasi teks argumentatif:\n- Pernyataan 1 (BENAR): Sesuai dengan kalimat (2) 'tanpa pemakaian pestisida kimiawi berlebih'.\n- Pernyataan 2 (SALAH): Kalimat (3) menegaskan pegiat lingkungan justru khawatir terhadap ancaman kontaminasi varietas lokal.\n- Pernyataan 3 (BENAR): Sesuai kalimat (4) yang menyebutkan risiko monopoli hak paten benih oleh korporasi.\n- Pernyataan 4 (BENAR): Kalimat (2) mengulas manfaat (pro), sedangkan kalimat (3) diawali frasa 'Di sisi lain' menandai argumen kontra.",
+    "topic": "Evaluasi Argumen Teks Ilmiah Populer",
+    "difficulty": "medium",
+    "source": "Latihan TKA UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-072",
+    "question": "Berdasarkan teks tentang tanaman transgenik di atas, manakah dampak negatif potensial yang dikhawatirkan oleh para pegiat lingkungan? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Terjadinya kontaminasi genetik pada plasma nutfah tanaman lokal melalui penyerbukan silang liar."
+      },
+      {
+        "id": "B",
+        "text": "Munculnya strain hama baru yang resistan terhadap mekanisme pertahanan tanaman rekayasa genetika."
+      },
+      {
+        "id": "C",
+        "text": "Penurunan hasil panen secara instan menjadi nol persen di seluruh dunia sejak hari pertama penanaman."
+      },
+      {
+        "id": "D",
+        "text": "Terkikisnya kedaulatan petani akibat dominasi hak paten benih komersial oleh korporasi benih multinasional."
+      },
+      {
+        "id": "E",
+        "text": "Hilangnya kebutuhan air dan sinar matahari untuk proses fotosintesis seluruh jenis tumbuhan hijau."
+      }
+    ],
+    "correctAnswer": "ABD",
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Pembahasan:\n- Opsi A (BENAR): Sesuai kalimat (3) tentang ancaman kontaminasi genetik varietas lokal.\n- Opsi B (BENAR): Sesuai kalimat (4) tentang pemicu resistensi hama sekunder yang lebih kebal.\n- Opsi D (BENAR): Sesuai kalimat (4) tentang monopoli paten benih oleh korporasi yang merugikan petani gurem.\n- Opsi C (SALAH): Klaim tidak berdasar dan bertentangan dengan teks.\n- Opsi E (SALAH): Bertentangan dengan hukum biologi dasar.",
+    "topic": "Penalaran Fakta & Rincian Teks Eksplanasi",
+    "difficulty": "medium",
+    "source": "Latihan TKA UTBK SNBT Literasi B. Indonesia 2024"
+  },
+  {
+    "id": "BINDO-073",
+    "question": "Bacalah teks berikut!\n\n\"(1) Badan Bahasa Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi mencatat sedikitnya 11 bahasa daerah di Indonesia telah dinyatakan punah. (2) Sebagian besar bahasa yang punah tersebut berada di wilayah Indonesia timur, khususnya Maluku dan Papua. (3) Kepunahan ini disebabkan oleh menurunnya jumlah penutur jati secara drastis serta minimnya transmisi antargenerasi di dalam keluarga.\n\n(4) Arus urbanisasi dan perkawinan campur antarsuku turut mempercepat pergeseran preferensi berbahasa generasi muda ke arah bahasa Indonesia atau bahasa gaul perkotaan. (5) Apabila sebuah bahasa tidak lagi diajarkan kepada anak-anak, bahasa tersebut berada pada ambang kepunahan dalam kurun waktu satu hingga dua generasi berikutnya.\"\n\nBerdasarkan teks di atas, tentukan SESUAI atau TIDAK SESUAI untuk setiap pernyataan berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Sebanyak sebelas bahasa daerah di Indonesia telah dilaporkan mengalami kepunahan.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "1",
+        "text": "Kepunahan bahasa daerah semata-mata disebabkan oleh bencana alam gempa bumi dan tsunami.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Tidak Sesuai"
+      },
+      {
+        "id": "2",
+        "text": "Transmisi bahasa ibu dari orang tua kepada anak di lingkup keluarga memiliki peran vital dalam mencegah kepunahan bahasa.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      },
+      {
+        "id": "3",
+        "text": "Urbanisasi dan perkawinan campur antarsuku menjadi faktor pendorong pergeseran pemakaian bahasa daerah.",
+        "choices": [
+          "Sesuai",
+          "Tidak Sesuai"
+        ],
+        "correct": "Sesuai"
+      }
+    ],
+    "explanation": "Pembahasan verifikasi teks:\n- Pernyataan 1 (SESUAI): Sesuai kalimat (1) 'sedikitnya 11 bahasa daerah di Indonesia telah dinyatakan punah'.\n- Pernyataan 2 (TIDAK SESUAI): Teks menyebut penyebab kepunahan adalah penurunan penutur jati dan transmisi antargenerasi (bukan bencana alam).\n- Pernyataan 3 (SESUAI): Kalimat (3) dan (5) menegaskan pentingnya transmisi kepada generasi anak-anak.\n- Pernyataan 4 (SESUAI): Kalimat (4) menyebutkan urbanisasi dan perkawinan campur sebagai pemicu pergeseran bahasa.",
+    "topic": "Sosiolinguistik & Ketahanan Bahasa Daerah",
+    "difficulty": "easy",
+    "source": "Simulasi UTBK SNBT Literasi Kebudayaan 2024"
+  },
+  {
+    "id": "BINDO-074",
+    "question": "Berdasarkan teks vitalitas bahasa daerah di atas, langkah strategis apa saja yang RELEVAN DAN TEPAT guna mencegah kepunahan bahasa daerah di masa depan? (Jawaban benar lebih dari satu)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Memasukkan muatan lokal bahasa daerah ke dalam kurikulum pembelajaran jenjang sekolah dasar dan menengah."
+      },
+      {
+        "id": "B",
+        "text": "Melakukan digitalisasi, dokumentasi kamus, dan rekaman audio sastra lisan bahasa daerah yang terancam punah."
+      },
+      {
+        "id": "C",
+        "text": "Mewajibkan penggunaan bahasa daerah di dalam sidang pengadilan internasional dan forum diplomasi PBB."
+      },
+      {
+        "id": "D",
+        "text": "Menggalakkan festival tunas bahasa ibu dan lomba kreasi seni budaya bagi kalangan generasi muda."
+      },
+      {
+        "id": "E",
+        "text": "Melarang masyarakat daerah mempelajari bahasa Indonesia dan bahasa asing secara total."
+      }
+    ],
+    "correctAnswer": "ABD",
+    "correctAnswers": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Pembahasan solusi pelestarian bahasa:\n- Opsi A (BENAR): Kurikulum sekolah efektif menjamin transmisi bahasa kepada generasi muda.\n- Opsi B (BENAR): Dokumentasi linguistik dan digitalisasi menyelamatkan korpus bahasa dari kepunahan total.\n- Opsi D (BENAR): Festival dan ruang kreasi menumbuhkan kebanggaan generasi muda dalam menuturkan bahasa daerah.\n- Opsi C (SALAH): Forum internasional memiliki konvensi bahasa resmi tersendiri, usulan ini tidak realistis.\n- Opsi E (SALAH): Sikap isolasionis keliru; trigatra bangun bahasa mengajarkan utamakan bahasa Indonesia, lestarikan bahasa daerah, kuasai bahasa asing.",
+    "topic": "Pemecahan Masalah Sosio-Kultural",
+    "difficulty": "medium",
+    "source": "Simulasi UTBK SNBT Literasi Kebudayaan 2024"
+  },
+  {
+    "id": "BINDO-075",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDAgMzIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmdHcmFkNCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxOTIzIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzE0MjEzMSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNiZ0dyYWQ0KSIgcng9IjE0IiBzdHJva2U9IiMyYjNkNTAiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjM1MCIgeT0iMzQiIGZpbGw9IiMzOGVmN2QiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5JTkZPR1JBRklLOiAzIFBJTEFSIElOREVLUyBQRU1CQU5HVU5BTiBNQU5VU0lBIChJUE0pPC90ZXh0PgogIDx0ZXh0IHg9IjM1MCIgeT0iNTQiIGZpbGw9IiM4ZGEzYmUiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJhZGFuIFB1c2F0IFN0YXRpc3RpayAoQlBTKSAmYW1wOyBVbml0ZWQgTmF0aW9ucyBEZXZlbG9wbWVudCBQcm9ncmFtbWUgKFVORFApPC90ZXh0PgoKICA8IS0tIFRpZ2EgUGlsYXIgS2FydHUgLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDUsIDc1KSI+CiAgICA8IS0tIFBpbGFyIDE6IEtlc2VoYXRhbiAtLT4KICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxODUiIGhlaWdodD0iMTc1IiBmaWxsPSIjMTAxYzI5IiBzdHJva2U9IiNlNzRjM2MiIHN0cm9rZS13aWR0aD0iMS41IiByeD0iMTAiLz4KICAgIDx0ZXh0IHg9IjkyIiB5PSIzMCIgZmlsbD0iI2ZmNzY3NSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPvCfj6UgMS4gS0VTRUhBVEFOPC90ZXh0PgogICAgPGxpbmUgeDE9IjIwIiB5MT0iNDIiIHgyPSIxNjUiIHkyPSI0MiIgc3Ryb2tlPSIjMzM0NjVhIi8+CiAgICA8dGV4dCB4PSI5MiIgeT0iNzAiIGZpbGw9IiNlYWYyZmYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSI2MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPkluZGlrYXRvciBLdW5jaTo8L3RleHQ+CiAgICA8dGV4dCB4PSI5MiIgeT0iOTUiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5VbXVyIEhhcmFwYW4gSGlkdXA8L3RleHQ+CiAgICA8dGV4dCB4PSI5MiIgeT0iMTE1IiBmaWxsPSIjZmZkMTY2IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+c2FhdCBMYWhpciAoVUhIKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjkyIiB5PSIxNDUiIGZpbGw9IiM4ZGEzYmUiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPlRhcmdldDogNzMuNSBUYWh1bjwvdGV4dD4KCiAgICA8IS0tIFBpbGFyIDI6IFBlbmRpZGlrYW4gLS0+CiAgICA8cmVjdCB4PSIyMTAiIHk9IjAiIHdpZHRoPSIxODUiIGhlaWdodD0iMTc1IiBmaWxsPSIjMTAxYzI5IiBzdHJva2U9IiMzNDk4ZGIiIHN0cm9rZS13aWR0aD0iMS41IiByeD0iMTAiLz4KICAgIDx0ZXh0IHg9IjMwMiIgeT0iMzAiIGZpbGw9IiM3NGI5ZmYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj7wn46TIDIuIFBFTkRJRElLQU48L3RleHQ+CiAgICA8bGluZSB4MT0iMjMwIiB5MT0iNDIiIHgyPSIzNzUiIHkyPSI0MiIgc3Ryb2tlPSIjMzM0NjVhIi8+CiAgICA8dGV4dCB4PSIzMDIiIHk9IjY1IiBmaWxsPSIjZWFmMmZmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5EdWEgSW5kaWthdG9yOjwvdGV4dD4KICAgIDx0ZXh0IHg9IjMwMiIgeT0iOTAiIGZpbGw9IiM3NGI5ZmYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj4xLiBIYXJhcGFuIExhbWEgU2Vrb2xhaCAoSExTKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjMwMiIgeT0iMTE1IiBmaWxsPSIjNzRiOWZmIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+Mi4gUmF0YS1yYXRhIExhbWEgU2Vrb2xhaCAoUkxTKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjMwMiIgeT0iMTQ1IiBmaWxsPSIjOGRhM2JlIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5SZXJhdGEgTmFzaW9uYWw6IDguNyBUYWh1bjwvdGV4dD4KCiAgICA8IS0tIFBpbGFyIDM6IFN0YW5kYXIgSGlkdXAgTGF5YWsgLS0+CiAgICA8cmVjdCB4PSI0MjAiIHk9IjAiIHdpZHRoPSIxODUiIGhlaWdodD0iMTc1IiBmaWxsPSIjMTAxYzI5IiBzdHJva2U9IiMyZWNjNzEiIHN0cm9rZS13aWR0aD0iMS41IiByeD0iMTAiLz4KICAgIDx0ZXh0IHg9IjUxMiIgeT0iMzAiIGZpbGw9IiM1NWVmYzQiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj7wn5K8IDMuIFNUQU5EQVIgSElEVVA8L3RleHQ+CiAgICA8bGluZSB4MT0iNDQwIiB5MT0iNDIiIHgyPSI1ODUiIHkyPSI0MiIgc3Ryb2tlPSIjMzM0NjVhIi8+CiAgICA8dGV4dCB4PSI1MTIiIHk9IjcwIiBmaWxsPSIjZWFmMmZmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iNjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIj5JbmRpa2F0b3IgS3VuY2k6PC90ZXh0PgogICAgPHRleHQgeD0iNTEyIiB5PSI5NSIgZmlsbD0iIzU1ZWZjNCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPlBlbmdlbHVhcmFuIFJpaWw8L3RleHQ+CiAgICA8dGV4dCB4PSI1MTIiIHk9IjExNSIgZmlsbD0iIzU1ZWZjNCIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWkiPnBlciBLYXBpdGEgZGlzZXN1YWlrYW48L3RleHQ+CiAgICA8dGV4dCB4PSI1MTIiIHk9IjE0NSIgZmlsbD0iIzhkYTNiZSIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+UGFyaXRhcyBEYXlhIEJlbGkgKFBQUCk8L3RleHQ+CiAgPC9nPgoKICA8IS0tIFJhbmdrdW1hbiBTdGF0dXMgLS0+CiAgPHJlY3QgeD0iNDUiIHk9IjI2NSIgd2lkdGg9IjYwNSIgaGVpZ2h0PSI0MCIgZmlsbD0iIzEwMTgyMiIgc3Ryb2tlPSIjMmMzZTUwIiByeD0iOCIvPgogIDx0ZXh0IHg9IjM0NyIgeT0iMjg5IiBmaWxsPSIjZmZkMTY2IiBmb250LXNpemU9IjExIiBmb250LWZhbWlseT0ic3lzdGVtLXVpIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5LYXRlZ29yaSBJUE06ICZsdDs2MCBSZW5kYWggfCA2MC02OSBTZWRhbmcgfCA3MC03OSBUaW5nZ2kgfCAmZ2U7ODAgU2FuZ2F0IFRpbmdnaTwvdGV4dD4KPC9zdmc+",
+    "question": "Cermati infografik 3 Pilar Indeks Pembangunan Manusia (IPM) di atas dan baca ulasan berikut!\n\n\"IPM merupakan indikator komposit yang mengukur keberhasilan suatu negara dalam membangun kualitas hidup manusia. IPM dibentuk oleh tiga dimensi fundamental: umur panjang dan hidup sehat (kesehatan), pengetahuan (pendidikan), serta standar hidup layak (ekonomi). Suatu daerah tidak dapat dikatakan berhasil dalam pembangunan manusia hanya dengan mengandalkan pertumbuhan ekonomi semata jika angka rata-rata lama sekolah warganya masih rendah atau akses fasilitas kesehatan masih tertinggal.\"\n\nBerdasarkan infografik dan ulasan di atas, tentukan apakah pernyataan berikut BENAR atau SALAH!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Indikator umur harapan hidup saat lahir (UHH) digunakan untuk mewakili dimensi kesehatan dalam perhitungan IPM.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Dimensi pendidikan dalam IPM diukur melalui dua indikator: Harapan Lama Sekolah (HLS) dan Rata-rata Lama Sekolah (RLS).",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "2",
+        "text": "Daerah dengan nilai IPM sebesar 82 termasuk dalam kategori IPM dengan status 'Sangat Tinggi'.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "3",
+        "text": "Standar hidup layak dalam IPM semata-mata dihitung berdasarkan jumlah gedung pencakar langit di ibu kota.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "explanation": "Pembahasan analisis infografik IPM:\n- Pernyataan 1 (BENAR): Pilar 1 (Kesehatan) menggunakan indikator Umur Harapan Hidup saat Lahir (UHH).\n- Pernyataan 2 (BENAR): Pilar 2 (Pendidikan) mencakup HLS dan RLS.\n- Pernyataan 3 (BENAR): Skala kategori pada infografik menyebut nilai >= 80 berstatus 'Sangat Tinggi' (angka 82 > 80).\n- Pernyataan 4 (SALAH): Standar hidup layak diukur dari pengeluaran riil per kapita yang disesuaikan paritas daya beli (PPP), bukan gedung fisik.",
+    "topic": "Analisis Dimensi Indikator Pembangunan",
+    "difficulty": "medium",
+    "source": "Simulasi UTBK SNBT Literasi Sosio-Ekonomi 2024"
+  }
+]

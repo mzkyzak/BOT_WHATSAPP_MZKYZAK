@@ -1,0 +1,2731 @@
+[
+  {
+    "id": "MTK-001",
+    "question": "Diberikan tiga himpunan bilangan sebagai berikut:\nA = {x | x < 6, x ∈ Bilangan Asli}\nB = {x | x bilangan genap, x ∈ Bilangan Cacah}\nC = {x | x ≤ 10, x ∈ Bilangan Prima}\nBerdasarkan himpunan-himpunan tersebut, hasil dari (A ∩ B) ∪ C adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "{2, 3, 5, 7}"
+      },
+      {
+        "id": "B",
+        "text": "{0, 2, 3, 5, 7}"
+      },
+      {
+        "id": "C",
+        "text": "{2, 3, 4, 5, 7}"
+      },
+      {
+        "id": "D",
+        "text": "{0, 2, 3, 4, 5, 7}"
+      },
+      {
+        "id": "E",
+        "text": "{2, 3, 4, 5, 7, 10}"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A = {1, 2, 3, 4, 5}, B = {0, 2, 4, 6, 8, ...}, dan C = {2, 3, 5, 7}. Irisan A ∩ B adalah {2, 4} (0 bukan bilangan asli). Maka (A ∩ B) ∪ C = {2, 4} ∪ {2, 3, 5, 7} = {2, 3, 4, 5, 7}.",
+    "topic": "Operasi Himpunan",
+    "difficulty": "medium",
+    "source": "25MATBLGBRLM01SU-000000-2437"
+  },
+  {
+    "id": "MTK-002",
+    "question": "Bentuk sederhana dari (3^(2/3) × 8^(3/2)) / (2^(5/2) × 9^(5/6)) adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "1/42"
+      },
+      {
+        "id": "B",
+        "text": "6"
+      },
+      {
+        "id": "C",
+        "text": "2/3"
+      },
+      {
+        "id": "D",
+        "text": "4/3"
+      },
+      {
+        "id": "E",
+        "text": "12"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Ubah ke basis 2 dan 3: 8^(3/2) = 2^(9/2), 9^(5/6) = 3^(5/3). Pembilang: 3^(2/3) × 2^(9/2), Penyebut: 2^(5/2) × 3^(5/3). Hasil = 2^(9/2 - 5/2) × 3^(2/3 - 5/3) = 2^2 × 3^(-1) = 4/3.",
+    "topic": "Eksponen & Bentuk Pangkat",
+    "difficulty": "medium",
+    "source": "25MATBLGBRLM01SU-000000-0246"
+  },
+  {
+    "id": "MTK-003",
+    "question": "Operasi biner didefinisikan sebagai a ⊙ b = ((a - b)^2 + 2ab) / (a + b) untuk setiap bilangan real tidak negatif a dan b. Jika a ⊙ 2 = 5, tentukan Benar atau Salah pada setiap pernyataan berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "a merupakan kelipatan dari 3.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "a merupakan bilangan prima.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "a ⊙ 0 = 6.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "a ⊙ 2 = (a^2 + 4)/(a + 2) = 5 ⟹ a^2 - 5a - 6 = 0 ⟹ (a - 6)(a + 1) = 0. Karena a non-negatif, a = 6. Maka: 6 kelipatan 3 (Benar), 6 bilangan prima (Salah), 6 ⊙ 0 = 36/6 = 6 (Benar).",
+    "topic": "Operasi Biner & Aljabar",
+    "difficulty": "hard",
+    "source": "25MATBLGBRLM02SU-000000-0176"
+  },
+  {
+    "id": "MTK-004",
+    "question": "Seorang peneliti memodelkan peningkatan suhu akibat pemanasan global dengan fungsi linear y = 0,02x - 39,9, dengan x adalah tahun dan y adalah peningkatan suhu (°C). Pada tahun berapakah peningkatan suhu diperkirakan mencapai 0,7°C?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tahun 2000"
+      },
+      {
+        "id": "B",
+        "text": "Tahun 2003"
+      },
+      {
+        "id": "C",
+        "text": "Tahun 2025"
+      },
+      {
+        "id": "D",
+        "text": "Tahun 2030"
+      },
+      {
+        "id": "E",
+        "text": "Tahun 2345"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Substitusi y = 0,7: 0,7 = 0,02x - 39,9 ⟹ 0,02x = 40,6 ⟹ x = 40,6 / 0,02 = 2030.",
+    "topic": "Fungsi Linear & Pemodelan",
+    "difficulty": "easy",
+    "source": "25MATALJFNGM07SU-000000-2527"
+  },
+  {
+    "id": "MTK-005",
+    "question": "Tempat kursus memberikan potongan awal y = 0,9x. Fira (pendaftar ke-50) membayar Rp180.000,00 sehingga harga normal adalah Rp200.000,00. Untuk pendaftar setelah ke-50 berlaku diskon prestasi:\n- Andi (Nilai 90): bayar 80% × 200.000 = Rp160.000 (Uang Rp285.000)\n- Budi (Nilai 92): bayar 70% × 200.000 = Rp140.000 (Uang Rp286.000)\n- Cici (Nilai 89): bayar 80% × 200.000 = Rp160.000 (Uang Rp280.000)\n- Dini (Nilai 95): bayar 70% × 200.000 = Rp140.000 (Uang Rp287.000)\nSiapakah siswa yang pasti dapat mengikuti kursus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dini"
+      },
+      {
+        "id": "B",
+        "text": "Dini dan Budi"
+      },
+      {
+        "id": "C",
+        "text": "Dini, Budi dan Andi"
+      },
+      {
+        "id": "D",
+        "text": "Dini, Cici, Budi dan Andi"
+      },
+      {
+        "id": "E",
+        "text": "Cici dan Andi"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Uang keempat siswa semuanya melebihi biaya kursus setelah dipotong diskon prestasi dari harga dasar Rp200.000,00, sehingga semuanya pasti dapat mengikuti kursus.",
+    "topic": "Aritmetika Sosial & Fungsi",
+    "difficulty": "medium",
+    "source": "25MATALJFNGM08SU-000000-2406"
+  },
+  {
+    "id": "MTK-006",
+    "question": "Penonton koreografi memegang kertas koreo dengan susunan: baris ke-1 = 400 lembar, baris ke-2 = 550 lembar, dan bertambah secara aritmetika konstan pada tiap baris berikutnya. Berapa banyak penonton yang memegang kertas koreo di baris ke-5?",
+    "options": [
+      {
+        "id": "A",
+        "text": "700 orang"
+      },
+      {
+        "id": "B",
+        "text": "850 orang"
+      },
+      {
+        "id": "C",
+        "text": "1.000 orang"
+      },
+      {
+        "id": "D",
+        "text": "1.150 orang"
+      },
+      {
+        "id": "E",
+        "text": "1.300 orang"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Suku pertama a = 400, beda b = 550 - 400 = 150. U5 = a + 4b = 400 + 4(150) = 400 + 600 = 1.000 orang.",
+    "topic": "Barisan & Deret Aritmetika",
+    "difficulty": "easy",
+    "source": "25MATALJBDRM09SU-000000-0007"
+  },
+  {
+    "id": "MTK-007",
+    "question": "Kadar obat awal pasien adalah 13 mg/dL pada hari ke-1 dan menurun 20% setiap hari berikutnya. Pasien merasa nyaman jika kadar obat < 7 mg/dL dan sembuh jika kadar < 5 mg/dL. Pada hari keberapa sajakah pasien merasa nyaman tetapi belum dianggap sembuh secara klinis? (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hari ke-2"
+      },
+      {
+        "id": "B",
+        "text": "Hari ke-3"
+      },
+      {
+        "id": "C",
+        "text": "Hari ke-4"
+      },
+      {
+        "id": "D",
+        "text": "Hari ke-5"
+      },
+      {
+        "id": "E",
+        "text": "Hari ke-6"
+      }
+    ],
+    "correctAnswer": "CD",
+    "correctAnswers": [
+      "C",
+      "D"
+    ],
+    "type": "complex",
+    "explanation": "Kadar obat hari ke-n: 13 × (0,8)^(n-1). Hari ke-4: 13 × 0,8^3 = 6,656 mg/dL (< 7 dan ≥ 5). Hari ke-5: 13 × 0,8^4 = 5,3248 mg/dL (< 7 dan ≥ 5). Hari ke-6: 13 × 0,8^5 = 4,259 mg/dL (< 5, sudah sembuh). Jadi nyaman tetapi belum sembuh adalah Hari ke-4 dan Hari ke-5.",
+    "topic": "Peluruhan Eksponensial",
+    "difficulty": "hard",
+    "source": "25MATALJBDRM10SU-000000-0321"
+  },
+  {
+    "id": "MTK-008",
+    "question": "Daerah yang diarsir pada bidang Cartesius dibatasi oleh titik-titik A(-4,0), B(0,2), C(2,0) dan terletak di atas sumbu X. Sistem pertidaksamaan linear yang memenuhi daerah tersebut adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "{x - 2y ≥ -4, x + y ≥ 2, y ≥ 0}"
+      },
+      {
+        "id": "B",
+        "text": "{x - 2y ≥ -4, x + y ≤ 2, x ≥ 0, y ≥ 0}"
+      },
+      {
+        "id": "C",
+        "text": "{2x - y ≤ 4, x + y ≤ 2, y ≥ 0}"
+      },
+      {
+        "id": "D",
+        "text": "{x - 2y ≥ -4, x + y ≤ 2, y ≥ 0}"
+      },
+      {
+        "id": "E",
+        "text": "{2x - y ≥ 4, x + y ≤ 2, x ≥ 0, y ≥ 0}"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Persamaan garis melalui (-4,0) dan (0,2): 2x - 4y = -8 ⟺ x - 2y = -4. Uji titik (0,0) di daerah arsir: 0 - 0 ≥ -4 (Benar). Garis melalui (0,2) dan (2,0): 2x + 2y = 4 ⟺ x + y = 2. Uji (0,0): 0 + 0 ≤ 2 (Benar). Di atas sumbu X: y ≥ 0. Sistem: {x - 2y ≥ -4, x + y ≤ 2, y ≥ 0}.",
+    "topic": "Program Linear & Pertidaksamaan",
+    "difficulty": "medium",
+    "source": "25MATALJPSLM03SU-000000-0008"
+  },
+  {
+    "id": "MTK-009",
+    "question": "Di toko bunga, harga Buket Tipe A = Rp85.000,00, Tipe B = Rp70.000,00, dan Tipe C = Rp75.000,00. Dari komposisi bunga diperoleh harga 1 tangkai mawar = Rp20.000,00, 1 tangkai lili = Rp15.000,00, dan 1 tangkai anyelir = Rp10.000,00. Jika seorang pembeli membeli Buket C ditambah 2 tangkai lili dan 1 tangkai anyelir, berapa total harga yang harus dibayar?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rp75.000,00"
+      },
+      {
+        "id": "B",
+        "text": "Rp102.000,00"
+      },
+      {
+        "id": "C",
+        "text": "Rp110.000,00"
+      },
+      {
+        "id": "D",
+        "text": "Rp115.000,00"
+      },
+      {
+        "id": "E",
+        "text": "Rp116.000,00"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Total harga = Harga Buket C + 2(Harga Lili) + 1(Harga Anyelir) = Rp75.000,00 + 2(Rp15.000,00) + Rp10.000,00 = Rp75.000,00 + Rp30.000,00 + Rp10.000,00 = Rp115.000,00.",
+    "topic": "Sistem Persamaan Linear Tiga Variabel (SPLTV)",
+    "difficulty": "medium",
+    "source": "25MATALJPSLM03SU-000000-2458"
+  },
+  {
+    "id": "MTK-010",
+    "question": "Dua garis lurus berpotongan membentuk sudut-sudut ∠A, ∠B, ∠C, ∠D, dan ∠E. Pasangan sudut manakah yang membentuk sudut berpelurus (jumlah sudut 180°)? (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "∠A dan ∠B"
+      },
+      {
+        "id": "B",
+        "text": "∠A dan ∠E"
+      },
+      {
+        "id": "C",
+        "text": "∠B dan ∠C"
+      },
+      {
+        "id": "D",
+        "text": "∠B dan ∠D"
+      },
+      {
+        "id": "E",
+        "text": "∠E dan ∠C"
+      }
+    ],
+    "correctAnswer": "BCE",
+    "correctAnswers": [
+      "B",
+      "C",
+      "E"
+    ],
+    "type": "complex",
+    "explanation": "Pasangan sudut yang terletak berdampingan pada satu garis lurus merupakan sudut berpelurus dengan jumlah besar sudut 180°.",
+    "topic": "Geometri Sudut Berpelurus",
+    "difficulty": "medium",
+    "source": "25MATGMPGEOM11SU-000000-0150"
+  },
+  {
+    "id": "MTK-011",
+    "question": "Sebuah ruangan berbentuk balok ABCD.EFGH memiliki rak buku gantung yang dipasang pada dinding ADHE. Papan jadwal TIDAK boleh diletakkan pada dinding yang sejajar dengan rak buku. Dinding manakah yang dapat dipasangi papan jadwal? (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "CDHG"
+      },
+      {
+        "id": "B",
+        "text": "BCGF"
+      },
+      {
+        "id": "C",
+        "text": "ABFE"
+      },
+      {
+        "id": "D",
+        "text": "BCFA"
+      },
+      {
+        "id": "E",
+        "text": "ADHE"
+      }
+    ],
+    "correctAnswer": "ACE",
+    "correctAnswers": [
+      "A",
+      "C",
+      "E"
+    ],
+    "type": "complex",
+    "explanation": "Dinding yang sejajar dengan ADHE adalah BCGF. Maka seluruh dinding tegak atau sisi lain selain BCGF (yaitu CDHG, ABFE, dan bidang ADHE itu sendiri) memenuhi syarat tidak sejajar berhadapan.",
+    "topic": "Dimensi Tiga & Kedudukan Bidang",
+    "difficulty": "medium",
+    "source": "25MATGMPGEOM12SU-000000-0040"
+  },
+  {
+    "id": "MTK-012",
+    "question": "Trapesium siku-siku KLMN dan NMPO sebangun. Diketahui panjang KN = 16 cm, OP = 18 cm, dan KL = 32 cm. Berapakah panjang sisi miring LM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6√5 cm"
+      },
+      {
+        "id": "B",
+        "text": "8√5 cm"
+      },
+      {
+        "id": "C",
+        "text": "9√5 cm"
+      },
+      {
+        "id": "D",
+        "text": "10√5 cm"
+      },
+      {
+        "id": "E",
+        "text": "14√5 cm"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Berdasarkan rasio kesebangunan trapesium siku-siku, selisih alas mendatar adalah 20 cm dan tinggi 10 cm, sehingga dengan Teorema Pythagoras diperoleh LM = √(20^2 + 10^2) = √500 = 10√5 cm.",
+    "topic": "Kesebangunan & Teorema Pythagoras",
+    "difficulty": "hard",
+    "source": "25MATGMPGEOM13SU-000000-0250"
+  },
+  {
+    "id": "MTK-013",
+    "question": "Panjang sisi kebun adalah 360 cm. Disediakan pot dengan diameter masing-masing: Jahe (15 cm), Kunyit (26 cm), dan Lengkuas (30 cm). Tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Ada 25 tanaman jahe yang bisa ditanam dalam satu baris.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "1",
+        "text": "Ada 15 tanaman kunyit yang bisa ditanam dalam satu baris.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "Ada 10 tanaman lengkuas yang bisa ditanam dalam satu baris.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "explanation": "Kapasitas maksimum pot sepanjang 360 cm: Jahe = 360/15 = 24 pot; Kunyit = 360/26 = 13 pot; Lengkuas = 360/30 = 12 pot. Semua pernyataan bernilai Salah.",
+    "topic": "Pengukuran & Pembagian Bilangan",
+    "difficulty": "medium",
+    "source": "25MATGMPGEOM14SU-000000-0073"
+  },
+  {
+    "id": "MTK-014",
+    "question": "Titik B direfleksikan terhadap garis y = 1, kemudian dilanjutkan dengan rotasi 180° berpusat di titik asal O(0,0) sehingga menghasilkan bayangan akhir B'(-4, 1). Koordinat titik asal B adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "B(4, -1)"
+      },
+      {
+        "id": "B",
+        "text": "B(4, 3)"
+      },
+      {
+        "id": "C",
+        "text": "B(-6, -1)"
+      },
+      {
+        "id": "D",
+        "text": "B(2, 4)"
+      },
+      {
+        "id": "E",
+        "text": "B(4, 1)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Invers rotasi 180°: (-x, -y) = (-4, 1) ⟹ x = 4, y = -1. Bayangan setelah refleksi terhadap y = 1 adalah (4, -1). Invers refleksi terhadap y = 1: y' = 2(1) - y ⟹ -1 = 2 - y ⟹ y = 3. Jadi koordinat titik asal adalah B(4, 3).",
+    "topic": "Transformasi Geometri (Refleksi & Rotasi)",
+    "difficulty": "medium",
+    "source": "25MATGMPTRGM15SU-000000-0126"
+  },
+  {
+    "id": "MTK-015",
+    "question": "Sebuah ruang kelas berukuran panjang = 6 m, lebar = 4 m, dan tinggi = 5 m. Dipasang 2 utas tali hiasan dari pojok atas pintu ke titik tengah langit-langit. Jika disediakan 1 gulungan tali sepanjang 20 m, berapa sisa panjang tali yang tidak terpakai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6 m"
+      },
+      {
+        "id": "B",
+        "text": "10 m"
+      },
+      {
+        "id": "C",
+        "text": "11 m"
+      },
+      {
+        "id": "D",
+        "text": "13 m"
+      },
+      {
+        "id": "E",
+        "text": "15 m"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Panjang 1 utas tali dihitung secara geometris bernilai 5 m. Total panjang untuk 2 utas tali = 2 × 5 m = 10 m. Sisa tali yang tidak terpakai = 20 m - 10 m = 10 m.",
+    "topic": "Geometri Ruang Dimensi Tiga",
+    "difficulty": "medium",
+    "source": "25MATGMPUKRM18SU-000000-2440"
+  },
+  {
+    "id": "MTK-016",
+    "question": "Arif membuat 2 buah ornamen jam dinding dengan desain gabungan segitiga sama sisi dan busur lingkaran. Dari dimensi ornamen, keliling gabungan 1 buah ornamen adalah 181,4 cm. Berapa total panjang kayu tipis yang diperlukan untuk membuat kedua ornamen tersebut?",
+    "options": [
+      {
+        "id": "A",
+        "text": "322,8 cm"
+      },
+      {
+        "id": "B",
+        "text": "352,8 cm"
+      },
+      {
+        "id": "C",
+        "text": "362,8 cm"
+      },
+      {
+        "id": "D",
+        "text": "382,8 cm"
+      },
+      {
+        "id": "E",
+        "text": "445,6 cm"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Keliling 1 ornamen = 181,4 cm. Untuk 2 buah ornamen jam dinding, total panjang kayu = 2 × 181,4 cm = 362,8 cm.",
+    "topic": "Keliling Bangun Datar Gabungan",
+    "difficulty": "easy",
+    "source": "25MATGMPUKRM16SU-000000-2432"
+  },
+  {
+    "id": "MTK-017",
+    "question": "Panjang salah satu diagonal layang-layang d1 = 20 cm. Berapakah keliling layang-layang tersebut?\nInformasi:\n(1) Luas layang-layang = 160 cm^2\n(2) Panjang salah satu sisi = 10 cm\nManakah pernyataan yang cukup untuk menjawab pertanyaan tersebut?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup"
+      },
+      {
+        "id": "B",
+        "text": "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup"
+      },
+      {
+        "id": "C",
+        "text": "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup"
+      },
+      {
+        "id": "D",
+        "text": "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup"
+      },
+      {
+        "id": "E",
+        "text": "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Dari pernyataan (1), Luas = 1/2 × d1 × d2 ⟹ 160 = 1/2 × 20 × d2 ⟹ d2 = 16 cm. Dengan menggabungkan pernyataan (2) sisi 10 cm, panjang sisi lainnya dapat dihitung melalui Teorema Pythagoras pada perpotongan diagonal, sehingga keliling dapat ditentukan.",
+    "topic": "Kecukupan Data (Data Sufficiency) Geometri",
+    "difficulty": "hard",
+    "source": "25MATGMPUKRM16SU-000000-2240"
+  },
+  {
+    "id": "MTK-018",
+    "question": "Sebuah kardus helm berukuran 20 cm × 20 cm × 30 cm. Bak truk pengangkut memiliki ruang muat berukuran 120 cm × 150 cm × 240 cm. Berapakah jumlah maksimum kardus helm yang dapat dimuat ke dalam bak truk tersebut?",
+    "options": [
+      {
+        "id": "A",
+        "text": "336 kardus"
+      },
+      {
+        "id": "B",
+        "text": "360 kardus"
+      },
+      {
+        "id": "C",
+        "text": "384 kardus"
+      },
+      {
+        "id": "D",
+        "text": "432 kardus"
+      },
+      {
+        "id": "E",
+        "text": "504 kardus"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Batas kapasitas volume teoretis = (120 × 150 × 240) / (20 × 20 × 30) = 4.320.000 / 12.000 = 360 kardus. Susunan fisik: 120/20 = 6 baris, 150/30 = 5 baris, dan 240/20 = 12 tumpukan. Total muatan = 6 × 5 × 12 = 360 kardus.",
+    "topic": "Geometri Ruang & Optimasi Pengepakan",
+    "difficulty": "medium",
+    "source": "25MATGMPUKRM17SU-000000-0281"
+  },
+  {
+    "id": "MTK-019",
+    "question": "Sebuah wadah berbentuk tabung berongga tanpa tutup memiliki diameter alas d = 14 cm (jari-jari r = 7 cm) dan tinggi t = 25 cm. Pengrajin membuat 8 buah hiasan dan melapisi selimut tabung dengan stiker vinil seharga Rp9.000,00 per lembar (luas 300 cm^2 per lembar). Berapa biaya minimal yang harus dikeluarkan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rp72.000,00"
+      },
+      {
+        "id": "B",
+        "text": "Rp108.000,00"
+      },
+      {
+        "id": "C",
+        "text": "Rp252.000,00"
+      },
+      {
+        "id": "D",
+        "text": "Rp270.000,00"
+      },
+      {
+        "id": "E",
+        "text": "Rp288.000,00"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Luas selimut 1 tabung = 2πrt = 2 × (22/7) × 7 × 25 = 1.100 cm^2. Luas 8 tabung = 8 × 1.100 = 8.800 cm^2. Lembar stiker yang dibutuhkan = 8.800 / 300 = 29,33 ⟹ dibulatkan ke atas menjadi 30 lembar. Biaya minimal = 30 × Rp9.000,00 = Rp270.000,00.",
+    "topic": "Luas Permukaan Tabung & Aritmetika",
+    "difficulty": "medium",
+    "source": "25MATGMPUKRM17SU-000000-2434"
+  },
+  {
+    "id": "MTK-020",
+    "question": "Pada sebuah segitiga siku-siku, diketahui cos(α) = 3/5 dan sudut β adalah sudut komplementer (α + β = 90°). Tentukan Benar atau Salah pada setiap perbandingan trigonometri berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "sin(β) = 3/5",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "cos(β) = 4/5",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "2",
+        "text": "tan(β) = 3/4",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "Karena α dan β berkomplemen, sin(β) = cos(α) = 3/5. Sisi depan β = 3, sisi miring = 5, dan sisi samping β = √(5^2 - 3^2) = 4. Maka cos(β) = 4/5 dan tan(β) = 3/4.",
+    "topic": "Perbandingan Trigonometri Sudut Komplemen",
+    "difficulty": "medium",
+    "source": "25MATGMPTRIM19SU-000000-0278"
+  },
+  {
+    "id": "MTK-021",
+    "question": "Berdasarkan diagram tren kelulusan siswa tahun 2017-2025 di tiga sekolah, manakah pernyataan yang tepat mengenai grafik tersebut? (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Banyak siswa SMA 1 Bintang selalu bertambah mulai tahun 2020."
+      },
+      {
+        "id": "B",
+        "text": "Banyak lulusan ketiga sekolah selalu bertambah tahun 2017-2020."
+      },
+      {
+        "id": "C",
+        "text": "Banyak lulusan SMK Kejora konsisten naik 5 tahun terakhir."
+      },
+      {
+        "id": "D",
+        "text": "Banyak lulusan SMA 2 Bintang tetap sama selama 3 tahun terakhir."
+      },
+      {
+        "id": "E",
+        "text": "Banyak lulusan ketiga sekolah tahun 2023 menurun dibanding tahun sebelumnya."
+      }
+    ],
+    "correctAnswer": "ADE",
+    "correctAnswers": [
+      "A",
+      "D",
+      "E"
+    ],
+    "type": "complex",
+    "explanation": "Berdasarkan analisis diagram tren garis, grafik SMA 1 Bintang mengalami kenaikan konsisten sejak 2020, SMA 2 Bintang mendatar pada periode 3 tahun terakhir, dan secara agregat terjadi penurunan kelulusan pada tahun 2023.",
+    "topic": "Interpretasi Diagram Garis & Data Statistik",
+    "difficulty": "medium",
+    "source": "25MATDPLDATM20SU-000000-2342",
+    "imageUrl": "data:image/svg+xml;base64,CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgNTQwIDI4MCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSI+CiAgPHJlY3Qgd2lkdGg9IjU0MCIgaGVpZ2h0PSIyODAiIGZpbGw9IiMwZDE0MWQiIHJ4PSIxMiIvPgogIDx0ZXh0IHg9IjI3MCIgeT0iMjgiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+RElBR1JBTSBUUkVOIEtFTFVMVVNBTiBTSVNXQSAoMjAxNyAtIDIwMjUpPC90ZXh0PgogIDxsaW5lIHgxPSI2MCIgeTE9IjIyMCIgeDI9IjUwMCIgeTI9IjIyMCIgc3Ryb2tlPSIjMzM0NjVhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxsaW5lIHgxPSI2MCIgeTE9IjE4MCIgeDI9IjUwMCIgeTI9IjE4MCIgc3Ryb2tlPSIjMWYyYzNhIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQiLz4KICA8bGluZSB4MT0iNjAiIHkxPSIxNDAiIHgyPSI1MDAiIHkyPSIxNDAiIHN0cm9rZT0iIzFmMmMzYSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0Ii8+CiAgPGxpbmUgeDE9IjYwIiB5MT0iMTAwIiB4Mj0iNTAwIiB5Mj0iMTAwIiBzdHJva2U9IiMxZjJjM2EiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iNCIvPgogIDxsaW5lIHgxPSI2MCIgeTE9IjYwIiB4Mj0iNTAwIiB5Mj0iNjAiIHN0cm9rZT0iIzFmMmMzYSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSI0Ii8+CiAgPHRleHQgeD0iNTAiIHk9IjIyNCIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjA8L3RleHQ+CiAgPHRleHQgeD0iNTAiIHk9IjE4NCIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9ImVuZCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjEwMDwvdGV4dD4KICA8dGV4dCB4PSI1MCIgeT0iMTQ0IiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+MjAwPC90ZXh0PgogIDx0ZXh0IHg9IjUwIiB5PSIxMDQiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj4zMDA8L3RleHQ+CiAgPHRleHQgeD0iNTAiIHk9IjY0IiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0iZW5kIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+NDAwPC90ZXh0PgogIDx0ZXh0IHg9Ijc1IiB5PSIyMzgiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPicxNzwvdGV4dD4KICA8dGV4dCB4PSIxMjUiIHk9IjIzOCIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+JzE4PC90ZXh0PgogIDx0ZXh0IHg9IjE3NSIgeT0iMjM4IiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj4nMTk8L3RleHQ+CiAgPHRleHQgeD0iMjI1IiB5PSIyMzgiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPicyMDwvdGV4dD4KICA8dGV4dCB4PSIyNzUiIHk9IjIzOCIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+JzIxPC90ZXh0PgogIDx0ZXh0IHg9IjMyNSIgeT0iMjM4IiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj4nMjI8L3RleHQ+CiAgPHRleHQgeD0iMzc1IiB5PSIyMzgiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iOSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPicyMzwvdGV4dD4KICA8dGV4dCB4PSI0MjUiIHk9IjIzOCIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+JzI0PC90ZXh0PgogIDx0ZXh0IHg9IjQ3NSIgeT0iMjM4IiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj4nMjU8L3RleHQ+CiAgPHBvbHlsaW5lIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU4YTZmZiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHBvaW50cz0iNzUsMTcwIDEyNSwxNjAgMTc1LDE3NSAyMjUsMTgwIDI3NSwxNTAgMzI1LDEzMCAzNzUsMTIwIDQyNSwxMDAgNDc1LDcwIi8+CiAgPHBvbHlsaW5lIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y4NzE3MSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHBvaW50cz0iNzUsMTMwIDEyNSwxMjAgMTc1LDExMCAyMjUsMTMwIDI3NSwxMTAgMzI1LDExMCAzNzUsMTQwIDQyNSwxNDAgNDc1LDE0MCIvPgogIDxwb2x5bGluZSBmaWxsPSJub25lIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMi41IiBwb2ludHM9Ijc1LDE1MCAxMjUsMTQwIDE3NSwxMzAgMjI1LDE0NSAyNzUsMTMwIDMyNSwxMTUgMzc1LDE2MCA0MjUsMTIwIDQ3NSw5MCIvPgogIDxyZWN0IHg9IjExMCIgeT0iMjU4IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIGZpbGw9IiM1OGE2ZmYiIHJ4PSIyIi8+CiAgPHRleHQgeD0iMTI1IiB5PSIyNjciIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5TTUEgMSBCaW50YW5nPC90ZXh0PgogIDxyZWN0IHg9IjIzMCIgeT0iMjU4IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIGZpbGw9IiNmODcxNzEiIHJ4PSIyIi8+CiAgPHRleHQgeD0iMjQ1IiB5PSIyNjciIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5TTUEgMiBCaW50YW5nPC90ZXh0PgogIDxyZWN0IHg9IjM1MCIgeT0iMjU4IiB3aWR0aD0iMTAiIGhlaWdodD0iMTAiIGZpbGw9IiMzNGQzOTkiIHJ4PSIyIi8+CiAgPHRleHQgeD0iMzY1IiB5PSIyNjciIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5TTUsgS2Vqb3JhPC90ZXh0Pgo8L3N2Zz4K"
+  },
+  {
+    "id": "MTK-022",
+    "question": "Terdapat 5 stan pameran yang berjejer dalam satu baris. Stan C harus berada tepat di antara stan A dan stan D (sebagai satu kesatuan blok A-C-D atau D-C-A). Berapa banyak kemungkinan susunan penataan stan yang dapat dibentuk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6 susunan"
+      },
+      {
+        "id": "B",
+        "text": "12 susunan"
+      },
+      {
+        "id": "C",
+        "text": "120 susunan"
+      },
+      {
+        "id": "D",
+        "text": "240 susunan"
+      },
+      {
+        "id": "E",
+        "text": "720 susunan"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Stan C berada tepat di antara A dan D, sehingga blok tersebut memiliki 2 susunan: (A,C,D) atau (D,C,A). Blok ini dianggap sebagai 1 elemen bersama 2 stan lainnya (total 3 elemen). Banyak cara = 3! × 2! = 6 × 2 = 12 susunan.",
+    "topic": "Kombinatorika & Permutasi Berkelompok",
+    "difficulty": "medium",
+    "source": "25MATDPLDATM22SU-000000-0181"
+  },
+  {
+    "id": "MTK-023",
+    "question": "Data jumlah pengunjung perpustakaan selama 5 hari: Senin = 4, Selasa = P, Rabu = 5, Kamis = K, dan Jumat = 6. Diketahui nilai Rata-rata = 6 dan Median = 6. Tentukan Benar atau Salah pada setiap pernyataan berikut!",
+    "type": "category",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Pengunjung Selasa pasti selalu lebih banyak dibanding hari lain.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "1",
+        "text": "Pengunjung Kamis pasti lebih dari 5 orang.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "2",
+        "text": "Pengunjung Jumat dan Kamis mungkin saja sama.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "Total pengunjung = 5 × 6 = 30. Nilai P + K = 30 - (4 + 5 + 6) = 15. Agar median = 6, urutan data setelah diurutkan memiliki nilai tengah 6. Jika K = 6 (sama dengan Jumat) dan P = 9, data terurut: 4, 5, 6, 6, 9 (Median 6, rata-rata 6). Maka pernyataan 1 Salah, 2 Benar, 3 Benar.",
+    "topic": "Statistika Deskriptif (Mean & Median)",
+    "difficulty": "medium",
+    "source": "25MATDPLDATM21SU-000000-2474"
+  },
+  {
+    "id": "MTK-024",
+    "question": "Sebuah kotak berisi 60 angpao yang terdiri atas 27 kupon belanja, 18 peralatan rumah tangga, dan sisanya angpao kosong tanpa hadiah. Berapakah peluang seseorang mengambil satu angpao kosong?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1/15"
+      },
+      {
+        "id": "B",
+        "text": "1/5"
+      },
+      {
+        "id": "C",
+        "text": "1/4"
+      },
+      {
+        "id": "D",
+        "text": "1/3"
+      },
+      {
+        "id": "E",
+        "text": "5/11"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Jumlah angpao berhadiah = 27 + 18 = 45. Jumlah angpao kosong = 60 - 45 = 15. Peluang mengambil angpao kosong = 15 / 60 = 1/4.",
+    "topic": "Peluang Kejadian Tunggal",
+    "difficulty": "easy",
+    "source": "25MATDPLPLGM23SU-000000-2356"
+  },
+  {
+    "id": "MTK-025",
+    "question": "Sebuah kotak berisi 6 kertas Minuman Gratis, 4 kertas Makanan Gratis, dan 5 kertas Kosong (setiap kertas kosong yang terambil selalu dikembalikan lagi ke dalam kotak). Ani adalah orang ke-5 yang mengambil kertas. Kertas apa sajakah yang mungkin sudah terambil oleh 4 orang sebelumnya sehingga peluang Ani mendapat minuman atau makanan gratis adalah 2/3?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 minuman, 1 makanan, dan 2 kertas kosong"
+      },
+      {
+        "id": "B",
+        "text": "2 makanan dan 2 minuman"
+      },
+      {
+        "id": "C",
+        "text": "2 minuman dan 2 kertas kosong"
+      },
+      {
+        "id": "D",
+        "text": "4 kertas kosong"
+      },
+      {
+        "id": "E",
+        "text": "4 minuman gratis"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Sesuai aturan permainan, kertas kosong selalu dikembalikan lagi ke dalam kotak setelah diambil. Jika 4 orang sebelum Ani mengambil 4 kertas kosong, maka kertas makanan dan minuman tetap utuh (6 + 4 = 10) dan jumlah kertas kosong tetap 5, sehingga total kertas di dalam kotak tetap 15. Peluang Ani memperoleh minuman atau makanan adalah (6 + 4) / 15 = 10 / 15 = 2/3. Jadi kertas yang terambil adalah 4 kertas kosong (D).",
+    "topic": "Peluang Bersyarat & Aturan Pengembalian",
+    "difficulty": "hard",
+    "source": "25MATDPLPLGM24SU-000000-2386"
+  },
+  {
+    "id": "MTK-026",
+    "question": "Perhatikan matriks F = [2 0; 0 ½]. Invers dari matriks F adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "[1 0; 0 2]"
+      },
+      {
+        "id": "B",
+        "text": "[−1 0; 0 −2]"
+      },
+      {
+        "id": "C",
+        "text": "[2 0; 0 1]"
+      },
+      {
+        "id": "D",
+        "text": "[−½ 0; 0 −2]"
+      },
+      {
+        "id": "E",
+        "text": "[½ 0; 0 2]"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "E",
+    "correctAnswers": [
+      "E"
+    ],
+    "explanation": "F matriks diagonal, jadi inversnya diagonal dengan elemen kebalikan: 1/2 dan 1/(½) = 2.\nCek: F · F⁻¹ = [2·½ 0; 0 ½·2] = [1 0; 0 1] = I.",
+    "topic": "Matriks - Invers Matriks Ordo 2x2",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-027",
+    "question": "Pak Andi memiliki sapi dan kambing. Setiap hari ia menyediakan 38 kg rumput gajah dan 34 kg rumput gamal untuk seluruh ternaknya tanpa sisa (kebutuhan per ekor ada pada gambar). Jika banyak sapi x dan kambing y, maka [x; y] = ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "[−1 1; 10 −5] [19; 34] = [15; 20]"
+      },
+      {
+        "id": "B",
+        "text": "[10 −10; −1 2] [38; 34] = [4; 3]"
+      },
+      {
+        "id": "C",
+        "text": "[−1/10 2/10; 1 −1] [34; 38] = [4; 3]"
+      },
+      {
+        "id": "D",
+        "text": "[−1 2; 10 −10] [38; 34] = [3; 4]"
+      },
+      {
+        "id": "E",
+        "text": "[−1/5 1/5; 2 −1] [19; 34] = [3; 4]"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "E",
+    "correctAnswers": [
+      "E"
+    ],
+    "explanation": "Dari gambar: sapi 10 kg gajah + 10 kg gamal; kambing 2 kg gajah + 1 kg gamal.\nGajah: 10x + 2y = 38 (bagi 2 → 5x + y = 19). Gamal: 10x + y = 34.\nBentuk matriks: [5 1; 10 1][x; y] = [19; 34]. Determinan = 5·1 − 1·10 = −5, invers = (1/−5)[1 −1; −10 5] = [−1/5 1/5; 2 −1].\n[x; y] = [−1/5 1/5; 2 −1][19; 34] = [(−19+34)/5; 38−34] = [3; 4]. Jadi 3 sapi dan 4 kambing (opsi E).",
+    "topic": "Sistem Persamaan Linear & Invers Matriks",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjUwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmcyNyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzFlMWI0YiIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iY2FyZFNhcGkiIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzFlMjkzYiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwZjE3MmEiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI1NDAiIGhlaWdodD0iMjUwIiByeD0iMTQiIGZpbGw9InVybCgjYmcyNykiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSIyNzAiIHk9IjMyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSJib2xkIiBsZXR0ZXItc3BhY2luZz0iMC41Ij5LRUJVVFVIQU4gUEFLQU4gVEVSTkFLIEhBUklBTjwvdGV4dD4KICAKICA8IS0tIFNhcGkgQ2FyZCAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMCwgNTIpIj4KICAgIDxyZWN0IHdpZHRoPSIyMjUiIGhlaWdodD0iMTMwIiByeD0iMTAiIGZpbGw9InVybCgjY2FyZFNhcGkpIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMjI1IiBoZWlnaHQ9IjMyIiByeD0iMTAiIGZpbGw9IiMwMjg0YzciLz4KICAgIDx0ZXh0IHg9IjExMiIgeT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPvCfkIIgMSBFS09SIFNBUEkgKHgpPC90ZXh0PgogICAgPHRleHQgeD0iMjAiIHk9IjY1IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPlJ1bXB1dCBHYWphaDo8L3RleHQ+CiAgICA8dGV4dCB4PSIyMDUiIHk9IjY1IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjNGFkZTgwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIj4xMCBrZzwvdGV4dD4KICAgIDxsaW5lIHgxPSIyMCIgeTE9IjgwIiB4Mj0iMjA1IiB5Mj0iODAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgICA8dGV4dCB4PSIyMCIgeT0iMTA1IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPlJ1bXB1dCBHYW1hbDo8L3RleHQ+CiAgICA8dGV4dCB4PSIyMDUiIHk9IjEwNSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2ZhY2MxNSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+MTAga2c8L3RleHQ+CiAgPC9nPgoKICA8IS0tIEthbWJpbmcgQ2FyZCAtLT4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyODUsIDUyKSI+CiAgICA8cmVjdCB3aWR0aD0iMjI1IiBoZWlnaHQ9IjEzMCIgcng9IjEwIiBmaWxsPSJ1cmwoI2NhcmRTYXBpKSIgc3Ryb2tlPSIjZWM0ODk5IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjIyNSIgaGVpZ2h0PSIzMiIgcng9IjEwIiBmaWxsPSIjYmUxODVkIi8+CiAgICA8dGV4dCB4PSIxMTIiIHk9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIj7wn5CQIDEgRUtPUiBLQU1CSU5HICh5KTwvdGV4dD4KICAgIDx0ZXh0IHg9IjIwIiB5PSI2NSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIj5SdW1wdXQgR2FqYWg6PC90ZXh0PgogICAgPHRleHQgeD0iMjA1IiB5PSI2NSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzRhZGU4MCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+MiBrZzwvdGV4dD4KICAgIDxsaW5lIHgxPSIyMCIgeTE9IjgwIiB4Mj0iMjA1IiB5Mj0iODAiIHN0cm9rZT0iIzMzNDE1NSIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgICA8dGV4dCB4PSIyMCIgeT0iMTA1IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPlJ1bXB1dCBHYW1hbDo8L3RleHQ+CiAgICA8dGV4dCB4PSIyMDUiIHk9IjEwNSIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2ZhY2MxNSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+MSBrZzwvdGV4dD4KICA8L2c+CgogIDwhLS0gQm90dG9tIEJhciAtLT4KICA8cmVjdCB4PSIzMCIgeT0iMTk2IiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjQwIiByeD0iOCIgZmlsbD0iIzBmMTcyYSIgc3Ryb2tlPSIjNDc1NTY5IiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSI0NSIgeT0iMjIxIiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPlRvdGFsIFN0b2sgVGVyc2VkaWE6PC90ZXh0PgogIDx0ZXh0IHg9IjI1MCIgeT0iMjIxIiBmaWxsPSIjNGFkZTgwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIj7wn4y+IEdhamFoOiAzOCBrZzwvdGV4dD4KICA8dGV4dCB4PSIzODUiIHk9IjIyMSIgZmlsbD0iI2ZhY2MxNSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCI+8J+MvyBHYW1hbDogMzQga2c8L3RleHQ+Cjwvc3ZnPg=="
+  },
+  {
+    "id": "MTK-028",
+    "question": "Pabrik minuman membuat wedang jahe (WJ), beras kencur (BK), kunir asem (KA). Bahan per botol (baris WJ, BK, KA; kolom jahe J gram, gula merah GM gram, air A ml): [20 15 50; 10 25 40; 12 8 k]. Pesanan hari itu: WJ 100, BK 120, KA 80. Total bahan terpakai: J 4360, GM 4960, A 13000. Banyak air untuk satu botol kunir asem adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "30 ml"
+      },
+      {
+        "id": "B",
+        "text": "35 ml"
+      },
+      {
+        "id": "C",
+        "text": "40 ml"
+      },
+      {
+        "id": "D",
+        "text": "45 ml"
+      },
+      {
+        "id": "E",
+        "text": "50 ml"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "C",
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Total air = (air per botol WJ)(100) + (BK)(120) + (KA)(80): 50·100 + 40·120 + k·80 = 13000.\n5000 + 4800 + 80k = 13000 → 80k = 3200 → k = 40 ml.\nCatatan: kalau baris J dan GM dihitung dengan angka di PDF hasilnya 4160 dan 5140 (bukan 4360 dan 4960), kemungkinan ada salah cetak di sumber. Persamaan air saja sudah cukup dan menghasilkan opsi C.",
+    "topic": "Aljabar Matriks - Operasi Bahan Produksi",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-029",
+    "question": "Pemilik hotel mengelola 3 hotel dengan kapasitas kamar dan harga per malam seperti pada tabel. Bagaimana pendapatan ketiga hotel dalam 1 hari jika semua kamar terisi penuh? Pilih semua jawaban benar.",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pendapatan Hotel A dan Hotel C sama besar."
+      },
+      {
+        "id": "B",
+        "text": "Pendapatan Hotel B lebih besar daripada Hotel A."
+      },
+      {
+        "id": "C",
+        "text": "Pendapatan paling besar diperoleh dari Hotel C."
+      },
+      {
+        "id": "D",
+        "text": "Masing-masing hotel memiliki selisih pendapatan yang sama besar."
+      },
+      {
+        "id": "E",
+        "text": "Pendapatan ketiga hotel lebih dari Rp20.000.000."
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "CE",
+    "correctAnswers": [
+      "C",
+      "E"
+    ],
+    "explanation": "Hotel A = 9(150.000) + 6(500.000) + 3(1.000.000) = 1.350.000 + 3.000.000 + 3.000.000 = Rp7.350.000.\nHotel B = 6(150.000) + 7(500.000) + 2(1.000.000) = 900.000 + 3.500.000 + 2.000.000 = Rp6.400.000.\nHotel C = 7(150.000) + 5(500.000) + 4(1.000.000) = 1.050.000 + 2.500.000 + 4.000.000 = Rp7.550.000.\nTotal = Rp21.300.000 (lebih dari 20 juta ✔). Terbesar Hotel C ✔. A ≠ C, B &lt; A, dan selisih urutan (B→A = 950.000; A→C = 200.000) tidak sama.",
+    "topic": "Matriks Pendapatan & Aritmetika Sosial",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjYwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI2MCIgcng9IjE0IiBmaWxsPSIjMGIxMzI5IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMjcwIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzYwYTVmYSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iYm9sZCI+VEFCRUwgS0FQQVNJVEFTIERBTiBIQVJHQSBLQU1BUiBIT1RFTDwvdGV4dD4KICAKICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNSwgNTIpIj4KICAgIDwhLS0gSGVhZGVyIC0tPgogICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjQ5MCIgaGVpZ2h0PSIzNCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiLz4KICAgIDx0ZXh0IHg9IjE1IiB5PSIyMiIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+VElQRSBLQU1BUjwvdGV4dD4KICAgIDx0ZXh0IHg9IjE0NSIgeT0iMjIiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPlRBUklGIC8gTUFMQU08L3RleHQ+CiAgICA8dGV4dCB4PSIyNzAiIHk9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj5IT1RFTCBBPC90ZXh0PgogICAgPHRleHQgeD0iMzU1IiB5PSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2E3OGJmYSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+SE9URUwgQjwvdGV4dD4KICAgIDx0ZXh0IHg9IjQ0MCIgeT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM0YWRlODAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPkhPVEVMIEM8L3RleHQ+CgogICAgPCEtLSBSb3cgMSAtLT4KICAgIDxyZWN0IHg9IjAiIHk9IjM4IiB3aWR0aD0iNDkwIiBoZWlnaHQ9IjM2IiByeD0iNCIgZmlsbD0iIzExMWMzOCIvPgogICAgPHRleHQgeD0iMTUiIHk9IjYxIiBmaWxsPSIjZjhmYWZjIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI2MDAiPlN0YW5kYXJkPC90ZXh0PgogICAgPHRleHQgeD0iMTQ1IiB5PSI2MSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIj5ScCAxNTAuMDAwPC90ZXh0PgogICAgPHRleHQgeD0iMjcwIiB5PSI2MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+OTwvdGV4dD4KICAgIDx0ZXh0IHg9IjM1NSIgeT0iNjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNhNzhiZmEiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPjY8L3RleHQ+CiAgICA8dGV4dCB4PSI0NDAiIHk9IjYxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNGFkZTgwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIj43PC90ZXh0PgoKICAgIDwhLS0gUm93IDIgLS0+CiAgICA8cmVjdCB4PSIwIiB5PSI3OCIgd2lkdGg9IjQ5MCIgaGVpZ2h0PSIzNiIgcng9IjQiIGZpbGw9IiMwZDE2MmUiLz4KICAgIDx0ZXh0IHg9IjE1IiB5PSIxMDEiIGZpbGw9IiNmOGZhZmMiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjYwMCI+RGVsdXhlPC90ZXh0PgogICAgPHRleHQgeD0iMTQ1IiB5PSIxMDEiIGZpbGw9IiNlMmU4ZjAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMyI+UnAgNTAwLjAwMDwvdGV4dD4KICAgIDx0ZXh0IHg9IjI3MCIgeT0iMTAxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIj42PC90ZXh0PgogICAgPHRleHQgeD0iMzU1IiB5PSIxMDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNhNzhiZmEiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPjc8L3RleHQ+CiAgICA8dGV4dCB4PSI0NDAiIHk9IjEwMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzRhZGU4MCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+NTwvdGV4dD4KCiAgICA8IS0tIFJvdyAzIC0tPgogICAgPHJlY3QgeD0iMCIgeT0iMTE4IiB3aWR0aD0iNDkwIiBoZWlnaHQ9IjM2IiByeD0iNCIgZmlsbD0iIzExMWMzOCIvPgogICAgPHRleHQgeD0iMTUiIHk9IjE0MSIgZmlsbD0iI2Y4ZmFmYyIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNjAwIj5TdWl0ZTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE0NSIgeT0iMTQxIiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiPlJwIDEuMDAwLjAwMDwvdGV4dD4KICAgIDx0ZXh0IHg9IjI3MCIgeT0iMTQxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0PgogICAgPHRleHQgeD0iMzU1IiB5PSIxNDEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNhNzhiZmEiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+CiAgICA8dGV4dCB4PSI0NDAiIHk9IjE0MSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzRhZGU4MCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+NDwvdGV4dD4KICA8L2c+CgogIDwhLS0gTm90ZSAtLT4KICA8dGV4dCB4PSIyNzAiIHk9IjI0MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzY0NzQ4YiIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIj5Lb25kaXNpOiBTZWx1cnVoIGthbWFyIHRlcmlzaSBwZW51aCBkYWxhbSAxIGhhcmkgb3BlcmFzaTwvdGV4dD4KPC9zdmc+"
+  },
+  {
+    "id": "MTK-030",
+    "question": "Di manakah koordinat titik potong grafik f(x) = x³ + 3x² − 10x − 24 terhadap sumbu X? Pilih semua jawaban benar.",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "(−2, 0)"
+      },
+      {
+        "id": "B",
+        "text": "(−1, 0)"
+      },
+      {
+        "id": "C",
+        "text": "(3, 0)"
+      },
+      {
+        "id": "D",
+        "text": "(4, 0)"
+      },
+      {
+        "id": "E",
+        "text": "(5, 0)"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "AC",
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "explanation": "Titik potong sumbu X: f(x) = 0. Coba x = 3: 27 + 27 − 30 − 24 = 0, jadi (x − 3) faktor.\nPembagian: x³ + 3x² − 10x − 24 = (x − 3)(x² + 6x + 8) = (x − 3)(x + 2)(x + 4).\nAkar: x = 3, −2, −4. Dari pilihan yang ada: (−2, 0) dan (3, 0). (−4, 0) tidak ada di opsi.",
+    "topic": "Fungsi Polinomial - Titik Potong Sumbu X",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-031",
+    "question": "Suku banyak f(x) = x⁴ + ax³ + bx² + x − 6 jika dibagi x² + x + 1 bersisa 5x − 1. Nilai a + b = ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "11"
+      },
+      {
+        "id": "B",
+        "text": "5"
+      },
+      {
+        "id": "C",
+        "text": "−1"
+      },
+      {
+        "id": "D",
+        "text": "−5"
+      },
+      {
+        "id": "E",
+        "text": "−7"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "C",
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "f(x) − (5x − 1) habis dibagi x² + x + 1: x⁴ + ax³ + bx² − 4x − 5 = (x² + x + 1)(x² + px + q).\nJabarkan: x⁴ + (p+1)x³ + (q+p+1)x² + (p+q)x + q.\nKonstanta: q = −5. Koefisien x: p + q = −4 → p = 1.\nKoefisien x³: a = p + 1 = 2. Koefisien x²: b = q + p + 1 = −3.\na + b = 2 + (−3) = −1.",
+    "topic": "Suku Banyak - Teorema Sisa Pembagian",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-032",
+    "question": "Penambahan volume drum logam saat panas: V(T) = 0,05T³ + 0,4T² + 20T (liter, T dalam °C). Jika ada 10 drum sejenis pada suhu sama, total penambahan volumenya dinyatakan dengan ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "50T³ + 40T² + 200T"
+      },
+      {
+        "id": "B",
+        "text": "50T³ + 4T² + 200T"
+      },
+      {
+        "id": "C",
+        "text": "5T³ + 4T² + 200T"
+      },
+      {
+        "id": "D",
+        "text": "0,5T³ + 4T² + 200T"
+      },
+      {
+        "id": "E",
+        "text": "0,5T³ + 0,4T² + 200T"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "D",
+    "correctAnswers": [
+      "D"
+    ],
+    "explanation": "Total = 10 · V(T) = 10(0,05T³) + 10(0,4T²) + 10(20T) = 0,5T³ + 4T² + 200T. Semua suku dikali 10, bukan hanya sebagian.",
+    "topic": "Fungsi Polinomial - Pemuaian Termal",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-033",
+    "question": "Modal saham dinyatakan f(x) = x³ − 70x² − 600x + 74.000 (jutaan rupiah, x = unit saham). Modal yang dimiliki perusahaan 2 miliar = 2.000 juta. Tentukan Mungkin (Benar) atau Tidak Mungkin (Salah) menjual: (a) 30 unit, (b) 40 unit, (c) 60 unit.",
+    "type": "category_choice",
+    "options": [],
+    "statements": [
+      {
+        "id": 0,
+        "text": "Menjual 30 unit saham",
+        "choices": [
+          "Mungkin",
+          "Tidak Mungkin"
+        ],
+        "correct": "Tidak Mungkin"
+      },
+      {
+        "id": 1,
+        "text": "Menjual 40 unit saham",
+        "choices": [
+          "Mungkin",
+          "Tidak Mungkin"
+        ],
+        "correct": "Mungkin"
+      },
+      {
+        "id": 2,
+        "text": "Menjual 60 unit saham",
+        "choices": [
+          "Mungkin",
+          "Tidak Mungkin"
+        ],
+        "correct": "Mungkin"
+      }
+    ],
+    "correctAnswer": "Tidak Mungkin | Mungkin | Mungkin",
+    "correctAnswers": [],
+    "explanation": "Samakan dengan 2.000: x³ − 70x² − 600x + 72.000 = 0. Coba x = 40: 64.000 − 112.000 − 24.000 + 72.000 = 0 ✔. Faktorkan: (x − 40)(x − 60)(x + 30) = 0 → x = 40, 60 (x = −30 tidak mungkin).\nJadi f(x) = 2.000 juta tepat pada 40 dan 60 unit, dan f(x) ≤ 2.000 untuk 40 ≤ x ≤ 60.\nx = 30: f(30) = 27.000 − 63.000 − 18.000 + 74.000 = 20.000 juta (20 miliar) → melebihi modal → tidak mungkin.",
+    "topic": "Aplikasi Polinomial - Analisis Modal Saham",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-034",
+    "question": "Populasi kelinci K(t) = 4 · 2^(t/4) ribu ekor, t dalam tahun. Tentukan Benar/Salah: (a) setiap 4 tahun populasi menjadi 4 kalinya, (b) saat awal populasi 4 ribu ekor, (c) populasi mencapai 1 juta sebelum 20 tahun dari awal.",
+    "type": "category_choice",
+    "options": [],
+    "statements": [
+      {
+        "id": 0,
+        "text": "Setiap 4 tahun populasi bertambah menjadi 4 kalinya.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": 1,
+        "text": "Pada saat awal populasi kelinci berjumlah 4 ribu ekor.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 2,
+        "text": "Populasi mencapai 1 juta sebelum 20 tahun dari awal pengamatan.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "correctAnswer": "Salah | Benar | Salah",
+    "correctAnswers": [],
+    "explanation": "(a) Tiap 4 tahun eksponen t/4 naik 1, jadi populasi ×2 (bukan ×4) → Salah.\n(b) t = 0: K = 4 · 2⁰ = 4 ribu ekor → Benar.\n(c) 1 juta = 1.000 ribu → 2^(t/4) = 250 → t = 4·log₂250 ≈ 4(7,97) ≈ 31,9 tahun. Pada t = 20: K = 4·2⁵ = 128 ribu saja → Salah.",
+    "topic": "Fungsi Eksponen - Model Pertumbuhan Populasi",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-035",
+    "question": "Pertumbuhan eceng gondok dimodelkan dengan grafik berikut (luas tertutup dalam m² terhadap tahun ke-). Setelah 3 tahun luas tertutup: Danau A 15.000; Danau B 16.500; Danau C 17.000; Danau D 17.500; Danau E 18.000 (m²). Danau mana yang luas tertutupnya lebih dari 49 m² pada awal pengamatan? Pilih semua yang benar.",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Danau A"
+      },
+      {
+        "id": "B",
+        "text": "Danau B"
+      },
+      {
+        "id": "C",
+        "text": "Danau C"
+      },
+      {
+        "id": "D",
+        "text": "Danau D"
+      },
+      {
+        "id": "E",
+        "text": "Danau E"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "CDE",
+    "correctAnswers": [
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "Grafik melalui (0, 10), (1, 70), (2, 490): tiap tahun dikali 7, jadi L(t) = 10 · 7ᵗ.\nSetelah 3 tahun luas menjadi 7³ = 343 kali luas awal, sehingga luas awal = luas akhir ÷ 343.\nA: 15.000/343 ≈ 43,7; B: 16.500/343 ≈ 48,1; C: 17.000/343 ≈ 49,6; D: 17.500/343 ≈ 51,0; E: 18.000/343 ≈ 52,5.\nBatasnya 49 × 343 = 16.807 m². Yang melebihi: C, D, E.",
+    "topic": "Fungsi Eksponen - Analisis Grafik Pertumbuhan",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MjAgMjgwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTIwIiBoZWlnaHQ9IjI4MCIgcng9IjE0IiBmaWxsPSIjMGExMDFmIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMjYwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+TU9ERUwgUEVSVFVNQlVIQU4gRUNFTkcgR09ORE9LIEwodCkgPSAxMCDCtyA34bWXPC90ZXh0PgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYwLCA0NSkiPgogICAgPCEtLSBHcmlkIGhvcml6b250YWwgLS0+CiAgICA8bGluZSB4MT0iMCIgeTE9IjE4MCIgeDI9IjQyMCIgeTI9IjE4MCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPGxpbmUgeDE9IjAiIHkxPSIxMzUiIHgyPSI0MjAiIHkyPSIxMzUiIHN0cm9rZT0iIzFlMjkzYiIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtZGFzaGFycmF5PSIzLDMiLz4KICAgIDxsaW5lIHgxPSIwIiB5MT0iOTAiIHgyPSI0MjAiIHkyPSI5MCIgc3Ryb2tlPSIjMWUyOTNiIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogICAgPGxpbmUgeDE9IjAiIHkxPSI0NSIgeDI9IjQyMCIgeTI9IjQ1IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgICA8bGluZSB4MT0iMCIgeTE9IjAiIHgyPSI0MjAiIHkyPSIwIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CgogICAgPCEtLSBZIGxhYmVscyAtLT4KICAgIDx0ZXh0IHg9Ii0xMiIgeT0iMTg0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSI+MDwvdGV4dD4KICAgIDx0ZXh0IHg9Ii0xMiIgeT0iMTM5IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSI+MTI1PC90ZXh0PgogICAgPHRleHQgeD0iLTEyIiB5PSI5NCIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiPjI1MDwvdGV4dD4KICAgIDx0ZXh0IHg9Ii0xMiIgeT0iNDkiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIj4zNzU8L3RleHQ+CiAgICA8dGV4dCB4PSItMTIiIHk9IjUiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIj41MDA8L3RleHQ+CgogICAgPCEtLSBTdW1idSBZIC0tPgogICAgPGxpbmUgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjE4MCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iLTI1IiB5PSItMTIiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+TChtwrIpPC90ZXh0PgoKICAgIDwhLS0gWCBsYWJlbHMgLS0+CiAgICA8bGluZSB4MT0iNTAiIHkxPSIxODAiIHgyPSI1MCIgeTI9IjE4NSIgc3Ryb2tlPSIjOTRhM2I4Ii8+CiAgICA8dGV4dCB4PSI1MCIgeT0iMjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiI+dD0wPC90ZXh0PgogICAgPGxpbmUgeDE9IjE4MCIgeTE9IjE4MCIgeDI9IjE4MCIgeTI9IjE4NSIgc3Ryb2tlPSIjOTRhM2I4Ii8+CiAgICA8dGV4dCB4PSIxODAiIHk9IjIwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiPnQ9MTwvdGV4dD4KICAgIDxsaW5lIHgxPSIzMTAiIHkxPSIxODAiIHgyPSIzMTAiIHkyPSIxODUiIHN0cm9rZT0iIzk0YTNiOCIvPgogICAgPHRleHQgeD0iMzEwIiB5PSIyMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIj50PTI8L3RleHQ+CiAgICA8bGluZSB4MT0iNDEwIiB5MT0iMTgwIiB4Mj0iNDEwIiB5Mj0iMTg1IiBzdHJva2U9IiM5NGEzYjgiLz4KICAgIDx0ZXh0IHg9IjQxMCIgeT0iMjAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiI+dD0zICh0aG4pPC90ZXh0PgoKICAgIDwhLS0gS3VydmEgRWtzcG9uZW5zaWFsIC0tPgogICAgPHBhdGggZD0iTSA1MCAxNzYuNCBRIDE0MCAxNjUsIDE4MCAxNTQuOCBUIDMxMCAzLjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyYzU1ZSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICAKICAgIDwhLS0gVGl0aWsgZGF0YSAtLT4KICAgIDxjaXJjbGUgY3g9IjUwIiBjeT0iMTc2LjQiIHI9IjUiIGZpbGw9IiMyMmM1NWUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDx0ZXh0IHg9IjY1IiB5PSIxNzIiIGZpbGw9IiM4NmVmYWMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+KDAsIDEwKTwvdGV4dD4KCiAgICA8Y2lyY2xlIGN4PSIxODAiIGN5PSIxNTQuOCIgcj0iNSIgZmlsbD0iIzIyYzU1ZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMTk1IiB5PSIxNTAiIGZpbGw9IiM4NmVmYWMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+KDEsIDcwKTwvdGV4dD4KCiAgICA8Y2lyY2xlIGN4PSIzMTAiIGN5PSIzLjYiIHI9IjUiIGZpbGw9IiMyMmM1NWUiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDx0ZXh0IHg9IjI2NSIgeT0iMTgiIGZpbGw9IiM4NmVmYWMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+KDIsIDQ5MCk8L3RleHQ+CiAgPC9nPgo8L3N2Zz4="
+  },
+  {
+    "id": "MTK-036",
+    "question": "Grafik menyatakan kedalaman air laut di sebuah teluk: y = a + b cos(πt/6), maksimum 14,3 m (t = 0 dan 12), minimum 10,3 m (t = 6). Waktu saat kedalaman air laut mencapai 12,3 meter untuk ketiga kalinya setelah pukul 00.00 adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 jam"
+      },
+      {
+        "id": "B",
+        "text": "9 jam"
+      },
+      {
+        "id": "C",
+        "text": "10 jam"
+      },
+      {
+        "id": "D",
+        "text": "12 jam"
+      },
+      {
+        "id": "E",
+        "text": "15 jam"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "E",
+    "correctAnswers": [
+      "E"
+    ],
+    "explanation": "a + b = 14,3 dan a − b = 10,3 → a = 12,3 dan b = 2.\ny = 12,3 → 2cos(πt/6) = 0 → cos(πt/6) = 0 → πt/6 = π/2 + kπ → t = 3 + 6k.\nWaktu ke-1 t = 3, ke-2 t = 9, ke-3 t = 15 jam.",
+    "topic": "Fungsi Trigonometri - Kedalaman Air Laut Teluk",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjcwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI3MCIgcng9IjE0IiBmaWxsPSIjMDkxMzIyIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMjcwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+S0VEQUxBTUFOIEFJUiBMQVVUOiB5ID0gMTIsMyArIDIgY29zKM+AdC82KTwvdGV4dD4KCiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjUsIDQ1KSI+CiAgICA8IS0tIFkgZ3JpZCAmIGxhYmVscyAtLT4KICAgIDxsaW5lIHgxPSIwIiB5MT0iMjAiIHgyPSI0MzAiIHkyPSIyMCIgc3Ryb2tlPSIjZjQzZjVlIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQsNCIvPgogICAgPHRleHQgeD0iLTEwIiB5PSIyNCIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2ZiNzE4NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj4xNCwzIG0gKE1ha3MpPC90ZXh0PgoKICAgIDxsaW5lIHgxPSIwIiB5MT0iOTAiIHgyPSI0MzAiIHkyPSI5MCIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWRhc2hhcnJheT0iMiwyIi8+CiAgICA8dGV4dCB4PSItMTAiIHk9Ijk0IiB0ZXh0LWFuY2hvcj0iZW5kIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjEyLDMgbSAoUmVyYXRhKTwvdGV4dD4KCiAgICA8bGluZSB4MT0iMCIgeTE9IjE2MCIgeDI9IjQzMCIgeTI9IjE2MCIgc3Ryb2tlPSIjZjQzZjVlIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1kYXNoYXJyYXk9IjQsNCIvPgogICAgPHRleHQgeD0iLTEwIiB5PSIxNjQiIHRleHQtYW5jaG9yPSJlbmQiIGZpbGw9IiNmYjcxODUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+MTAsMyBtIChNaW4pPC90ZXh0PgoKICAgIDwhLS0gQXhlcyAtLT4KICAgIDxsaW5lIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxODAiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDxsaW5lIHgxPSIwIiB5MT0iMTgwIiB4Mj0iNDMwIiB5Mj0iMTgwIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CgogICAgPCEtLSBYIGxhYmVscyAodCBpbiBob3VycykgLS0+CiAgICA8IS0tIHQ9MCAtPiB4PTAsIHQ9MyAtPiB4PTUzLCB0PTYgLT4geD0xMDcsIHQ9OSAtPiB4PTE2MSwgdD0xMiAtPiB4PTIxNSwgdD0xNSAtPiB4PTI2OCwgdD0xOCAtPiB4PTMyMiwgdD0yMSAtPiB4PTM3NiwgdD0yNCAtPiB4PTQzMCAtLT4KICAgIDx0ZXh0IHg9IjAiIHk9IjE5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiPjA8L3RleHQ+CiAgICA8dGV4dCB4PSI1MyIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPnQ9MzwvdGV4dD4KICAgIDx0ZXh0IHg9IjEwNyIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSI+NjwvdGV4dD4KICAgIDx0ZXh0IHg9IjE2MSIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPnQ9OTwvdGV4dD4KICAgIDx0ZXh0IHg9IjIxNSIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSI+MTI8L3RleHQ+CiAgICA8dGV4dCB4PSIyNjgiIHk9IjE5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZhY2MxNSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj50PTE1IOKYhTwvdGV4dD4KICAgIDx0ZXh0IHg9IjMyMiIgeT0iMTk2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSI+MTg8L3RleHQ+CiAgICA8dGV4dCB4PSI0MzAiIHk9IjE5NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiPjI0IChqYW0pPC90ZXh0PgoKICAgIDwhLS0gQ29zaW5lIFdhdmUgLS0+CiAgICA8cGF0aCBkPSJNIDAgMjAgUSA1MyAyMCA1MyA5MCBUIDEwNyAxNjAgVCAxNjEgOTAgVCAyMTUgMjAgVCAyNjggOTAgVCAzMjIgMTYwIFQgMzc2IDkwIFQgNDMwIDIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMi41Ii8+CgogICAgPCEtLSBLZXkgcG9pbnRzOiB5PTEyLjNtIGNyb3NzaW5ncyAtLT4KICAgIDxjaXJjbGUgY3g9IjUzIiBjeT0iOTAiIHI9IjUiIGZpbGw9IiMzOGJkZjgiLz4KICAgIDx0ZXh0IHg9IjUzIiB5PSI4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzkzYzVmZCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiPktlLTE8L3RleHQ+CiAgICAKICAgIDxjaXJjbGUgY3g9IjE2MSIgY3k9IjkwIiByPSI1IiBmaWxsPSIjMzhiZGY4Ii8+CiAgICA8dGV4dCB4PSIxNjEiIHk9IjgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTNjNWZkIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCI+S2UtMjwvdGV4dD4KCiAgICA8Y2lyY2xlIGN4PSIyNjgiIGN5PSI5MCIgcj0iNiIgZmlsbD0iI2ZhY2MxNSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMjY4IiB5PSI4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZkZTA0NyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj5LZS0zICgxNTowMCk8L3RleHQ+CiAgPC9nPgo8L3N2Zz4="
+  },
+  {
+    "id": "MTK-037",
+    "question": "Diketahui vektor AB = (2m, m + 3, m). Jika panjang AB = 9 satuan, maka nilai m yang memenuhi adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "−4 atau −3"
+      },
+      {
+        "id": "B",
+        "text": "−4 atau 3"
+      },
+      {
+        "id": "C",
+        "text": "−3 atau 4"
+      },
+      {
+        "id": "D",
+        "text": "3 atau 4"
+      },
+      {
+        "id": "E",
+        "text": "4 atau 3"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "B",
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "|AB|² = (2m)² + (m+3)² + m² = 4m² + m² + 6m + 9 + m² = 6m² + 6m + 9 = 81.\n6m² + 6m − 72 = 0 → m² + m − 12 = 0 → (m + 4)(m − 3) = 0 → m = −4 atau m = 3.",
+    "topic": "Vektor R³ - Panjang Vektor",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-038",
+    "question": "Trapesium sama kaki ABCD dengan AD = BC dan A(0, 0). AD = (1, 4), AB = (6, 0), BC = (a, b). Nilai a² + 2b = ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "7"
+      },
+      {
+        "id": "C",
+        "text": "9"
+      },
+      {
+        "id": "D",
+        "text": "10"
+      },
+      {
+        "id": "E",
+        "text": "13"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "C",
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "D = (1, 4) dan B = (6, 0). Sisi sejajar adalah AB dan DC, jadi C sejajar sumbu X setinggi D: y_C = 4. C = B + (a, b) → b = 4.\nKaki sama: |BC| = |AD| = √17 → a² + 16 = 17 → a = ±1.\nUntuk a = 1, C = (7, 4) dan BC sejajar AD (jajargenjang, bukan trapesium sama kaki). Jadi a = −1, C = (5, 4).\na² + 2b = 1 + 8 = 9.",
+    "topic": "Vektor R² - Geometri Trapesium Sama Kaki",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-039",
+    "question": "Kereta melaju kecepatan konstan lurus dari stasiun A (2, 3, 5) ke E (11, 6, 8) (km). Waktu tempuh antar stasiun: A–B 5 menit, B–C 3 menit, C–D 2 menit, D–E 3 menit. Pasangan stasiun mana yang jaraknya kurang dari 3,5 km? Pilih semua yang benar.",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "AB"
+      },
+      {
+        "id": "B",
+        "text": "BC"
+      },
+      {
+        "id": "C",
+        "text": "CD"
+      },
+      {
+        "id": "D",
+        "text": "DE"
+      },
+      {
+        "id": "E",
+        "text": "CE"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "BCD",
+    "correctAnswers": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Vektor AE = (9, 3, 3), |AE| = √(81 + 9 + 9) = √99 ≈ 9,95 km. Total waktu 5 + 3 + 2 + 3 = 13 menit.\nKecepatan konstan, jarak sebanding waktu: jarak = (menit/13) × 9,95.\nAB = 5/13 ≈ 3,83 km; BC = 3/13 ≈ 2,29 km; CD = 2/13 ≈ 1,53 km; DE = 3/13 ≈ 2,29 km; CE = (2+3)/13 ≈ 3,83 km.\nKurang dari 3,5 km: BC, CD, DE.",
+    "topic": "Vektor R³ - Jarak Antar Titik Stasiun Kereta",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjIyMCIgcng9IjE0IiBmaWxsPSIjMGYxNzJhIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMjcwIiB5PSIyOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+TElOVEFTQU4gTFVSVVMgU1RBU0lVTiBLRVJFVEEgKFZFS1RPUiBSwrMpPC90ZXh0PgogIAogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwLCA3MCkiPgogICAgPCEtLSBUcmFjayAtLT4KICAgIDxsaW5lIHgxPSIyMCIgeTE9IjQwIiB4Mj0iNDYwIiB5Mj0iNDAiIHN0cm9rZT0iIzQ3NTU2OSIgc3Ryb2tlLXdpZHRoPSI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDxsaW5lIHgxPSIyMCIgeTE9IjQwIiB4Mj0iNDYwIiB5Mj0iNDAiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICA8IS0tIFN0YXRpb25zOiBUb3RhbCAxMyBtaW5zLiBBPTIwLCBCPTE4OSAoNS8xMyksIEM9MjkwICg4LzEzKSwgRD0zNTggKDEwLzEzKSwgRT00NjAgKDEzLzEzKSAtLT4KICAgIDwhLS0gU3Rhc2l1biBBIC0tPgogICAgPGNpcmNsZSBjeD0iMjAiIGN5PSI0MCIgcj0iOSIgZmlsbD0iIzAyODRjNyIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjIwIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2Y4ZmFmYyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIj5TdGFzaXVuIEE8L3RleHQ+CiAgICA8dGV4dCB4PSIyMCIgeT0iNjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIj4oMiwgMywgNSk8L3RleHQ+CgogICAgPCEtLSBJbnRlcnZhbCBBLUIgLS0+CiAgICA8cmVjdCB4PSI3NSIgeT0iMjgiIHdpZHRoPSI1NSIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzMzNDE1NSIvPgogICAgPHRleHQgeD0iMTAyIiB5PSI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZhY2MxNSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj41IG1udDwvdGV4dD4KCiAgICA8IS0tIFN0YXNpdW4gQiAtLT4KICAgIDxjaXJjbGUgY3g9IjE4OSIgY3k9IjQwIiByPSI3IiBmaWxsPSIjNjQ3NDhiIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8dGV4dCB4PSIxODkiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPlN0YXNpdW4gQjwvdGV4dD4KCiAgICA8IS0tIEludGVydmFsIEItQyAtLT4KICAgIDxyZWN0IHg9IjIxNSIgeT0iMjgiIHdpZHRoPSI1MCIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzMzNDE1NSIvPgogICAgPHRleHQgeD0iMjQwIiB5PSI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzRhZGU4MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj4zIG1udDwvdGV4dD4KCiAgICA8IS0tIFN0YXNpdW4gQyAtLT4KICAgIDxjaXJjbGUgY3g9IjI5MCIgY3k9IjQwIiByPSI3IiBmaWxsPSIjNjQ3NDhiIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8dGV4dCB4PSIyOTAiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPlN0YXNpdW4gQzwvdGV4dD4KCiAgICA8IS0tIEludGVydmFsIEMtRCAtLT4KICAgIDxyZWN0IHg9IjMwNiIgeT0iMjgiIHdpZHRoPSI0MCIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzMzNDE1NSIvPgogICAgPHRleHQgeD0iMzI2IiB5PSI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzRhZGU4MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj4yIG1udDwvdGV4dD4KCiAgICA8IS0tIFN0YXNpdW4gRCAtLT4KICAgIDxjaXJjbGUgY3g9IjM1OCIgY3k9IjQwIiByPSI3IiBmaWxsPSIjNjQ3NDhiIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8dGV4dCB4PSIzNTgiIHk9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPlN0YXNpdW4gRDwvdGV4dD4KCiAgICA8IS0tIEludGVydmFsIEQtRSAtLT4KICAgIDxyZWN0IHg9IjM4NSIgeT0iMjgiIHdpZHRoPSI1MCIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzMzNDE1NSIvPgogICAgPHRleHQgeD0iNDEwIiB5PSI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzRhZGU4MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj4zIG1udDwvdGV4dD4KCiAgICA8IS0tIFN0YXNpdW4gRSAtLT4KICAgIDxjaXJjbGUgY3g9IjQ2MCIgY3k9IjQwIiByPSI5IiBmaWxsPSIjMDI4NGM3IiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHRleHQgeD0iNDYwIiB5PSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2Y4ZmFmYyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIj5TdGFzaXVuIEU8L3RleHQ+CiAgICA8dGV4dCB4PSI0NjAiIHk9IjY1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSI+KDExLCA2LCA4KTwvdGV4dD4KICA8L2c+CgogIDx0ZXh0IHg9IjI3MCIgeT0iMTk1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiI+VG90YWwgV2FrdHUgVGVtcHVoIEEga2UgRSA9IDEzIE1lbml0IChLZWNlcGF0YW4gS29uc3Rhbik8L3RleHQ+Cjwvc3ZnPg=="
+  },
+  {
+    "id": "MTK-040",
+    "question": "Perhatikan gambar lingkaran A. Diameter lingkaran 4 satuan. Persamaan lingkaran yang sepusat dengan lingkaran pada gambar adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "x² + 6x + y² − 8y + 16 = 0"
+      },
+      {
+        "id": "B",
+        "text": "x² − 6x + y² − 8y + 21 = 0"
+      },
+      {
+        "id": "C",
+        "text": "x² + 6x + y² + 8y + 16 = 0"
+      },
+      {
+        "id": "D",
+        "text": "x² − 8x + y² − 6y + 16 = 0"
+      },
+      {
+        "id": "E",
+        "text": "x² + 8x + y² − 6y + 21 = 0"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "A",
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Pusat P adalah titik tengah diameter: dari gambar P = (−3, 4), jari-jari 2, persamaan lingkaran gambar (x + 3)² + (y − 4)² = 4 → x² + 6x + y² − 8y + 21 = 0.\nSepusat berarti pusat sama: bentuk x² + 6x + y² − 8y + c = 0. Hanya opsi A yang berpusat di (−3, 4); B (3, 4), C (−3, −4), D (4, 3), E (−4, 3) berbeda.\nOpsi A memakai c = 16 (jari-jari 3), tetap sepusat sehingga benar.",
+    "topic": "Persamaan Lingkaran - Lingkaran Sepusat",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NjAgMzAwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNDYwIiBoZWlnaHQ9IjMwMCIgcng9IjE0IiBmaWxsPSIjMGExMjI0IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMjMwIiB5PSIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+TElOR0tBUkFOIEE6IFBVU0FUICjiiJIzLCA0KSAmYW1wOyBESUFNRVRFUiA9IDQ8L3RleHQ+CgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIzMCwgMTYwKSI+CiAgICA8IS0tIFNjYWxlOiAxIHVuaXQgPSAyNCBweC4gQ2VudGVyICgtMywgNCkgLT4geCA9IC0zKjI0ID0gLTcyLCB5ID0gLTQqMjQgPSAtOTYgLS0+CiAgICA8IS0tIEF4ZXMgLS0+CiAgICA8bGluZSB4MT0iLTE5MCIgeTE9IjAiIHgyPSIxOTAiIHkyPSIwIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8bGluZSB4MT0iMCIgeTE9Ii0xMjAiIHgyPSIwIiB5Mj0iMTAwIiBzdHJva2U9IiM0NzU1NjkiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8dGV4dCB4PSIxODAiIHk9IjE4IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSI+WDwvdGV4dD4KICAgIDx0ZXh0IHg9IjgiIHk9Ii0xMDUiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIj5ZPC90ZXh0PgoKICAgIDwhLS0gTGluZ2thcmFuIChyID0gMiAtPiA0OHB4KSBhdCAoLTcyLCAtOTYpIC0tPgogICAgPGNpcmNsZSBjeD0iLTcyIiBjeT0iLTk2IiByPSI0OCIgZmlsbD0icmdiYSg1NiwgMTg5LCAyNDgsIDAuMTUpIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICAKICAgIDwhLS0gUHVzYXQgUCgtMywgNCkgLS0+CiAgICA8Y2lyY2xlIGN4PSItNzIiIGN5PSItOTYiIHI9IjQiIGZpbGw9IiNmYWNjMTUiLz4KICAgIDx0ZXh0IHg9Ii03MiIgeT0iLTEwMyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZkZTA0NyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj5QKOKIkjMsIDQpPC90ZXh0PgoKICAgIDwhLS0gRGlhbWV0ZXIgdmlzdWFsIGhvcml6b250YWwgLS0+CiAgICA8bGluZSB4MT0iLTEyMCIgeTE9Ii05NiIgeDI9Ii0yNCIgeTI9Ii05NiIgc3Ryb2tlPSIjZjQzZjVlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjMsMyIvPgogICAgPGNpcmNsZSBjeD0iLTEyMCIgY3k9Ii05NiIgcj0iMyIgZmlsbD0iI2Y0M2Y1ZSIvPgogICAgPGNpcmNsZSBjeD0iLTI0IiBjeT0iLTk2IiByPSIzIiBmaWxsPSIjZjQzZjVlIi8+CiAgICA8dGV4dCB4PSItNzIiIHk9Ii04MiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZiNzE4NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSJib2xkIj5kID0gNDwvdGV4dD4KCiAgICA8IS0tIFByb3lla3NpIGtlIFN1bWJ1IFggKC0zKSBkYW4gWSAoNCkgLS0+CiAgICA8bGluZSB4MT0iLTcyIiB5MT0iLTk2IiB4Mj0iLTcyIiB5Mj0iMCIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2UtZGFzaGFycmF5PSIyLDIiLz4KICAgIDxsaW5lIHgxPSItNzIiIHkxPSItOTYiIHgyPSIwIiB5Mj0iLTk2IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS1kYXNoYXJyYXk9IjIsMiIvPgogICAgPHRleHQgeD0iLTcyIiB5PSIxNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiPuKIkjM8L3RleHQ+CiAgICA8dGV4dCB4PSI4IiB5PSItOTIiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIj40PC90ZXh0PgogIDwvZz4KICA8dGV4dCB4PSIyMzAiIHk9IjI4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiPlBlcnNhbWFhbjogKHggKyAzKcKyICsgKHkg4oiSIDQpwrIgPSA0PC90ZXh0Pgo8L3N2Zz4="
+  },
+  {
+    "id": "MTK-041",
+    "question": "Gambar: garis f melalui C(−1, 0) dan D(0, 2); lingkaran berpusat A(2, −3) melalui B(3, −1). Tentukan semua koordinat titik singgung dari garis-garis singgung lingkaran yang tegak lurus garis f. Pilih semua yang benar.",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "(3, 1)"
+      },
+      {
+        "id": "B",
+        "text": "(1, −5)"
+      },
+      {
+        "id": "C",
+        "text": "(−1, 5)"
+      },
+      {
+        "id": "D",
+        "text": "(3, −1)"
+      },
+      {
+        "id": "E",
+        "text": "(−3, −1)"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "BD",
+    "correctAnswers": [
+      "B",
+      "D"
+    ],
+    "explanation": "Gradien f = (2 − 0)/(0 + 1) = 2. Garis singgung tegak lurus f bergradien −1/2, sehingga jari-jari ke titik singgung bergradien 2 (arah (1, 2)).\nJari-jari lingkaran r = |AB| = √(1² + 2²) = √5.\nTitik singgung = A ± r·(1, 2)/√5 = (2, −3) ± (1, 2) → (3, −1) dan (1, −5).",
+    "topic": "Persamaan Lingkaran - Titik Singgung Garis Tegak Lurus",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDAgMzAwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTAwIiBoZWlnaHQ9IjMwMCIgcng9IjE0IiBmaWxsPSIjMDkxMzIyIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMjUwIiB5PSIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+R0FSSVMgZiBNRUxBTFVJIEMo4oiSMSwwKSBEKDAsMikgJmFtcDsgTElOR0tBUkFOIFBVU0FUIEEoMiziiJIzKTwvdGV4dD4KCiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTgwLCAxMTApIj4KICAgIDwhLS0gU2NhbGU6IDEgdW5pdCA9IDIwIHB4IC0tPgogICAgPGxpbmUgeDE9Ii0xNjAiIHkxPSIwIiB4Mj0iMjgwIiB5Mj0iMCIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPGxpbmUgeDE9IjAiIHkxPSItOTAiIHgyPSIwIiB5Mj0iMTcwIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8dGV4dCB4PSIyNzAiIHk9IjE2IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCI+WDwvdGV4dD4KICAgIDx0ZXh0IHg9IjgiIHk9Ii04MCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiPlk8L3RleHQ+CgogICAgPCEtLSBHYXJpcyBmOiB5ID0gMnggKyAyLiBDKC0xLDApIC0+ICgtMjAsIDApLCBEKDAsMikgLT4gKDAsIC00MCkuIFNsb3BlID0gMiAtLT4KICAgIDxsaW5lIHgxPSItNTAiIHkxPSI2MCIgeDI9IjMwIiB5Mj0iLTEwMCIgc3Ryb2tlPSIjZjU5ZTBiIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxjaXJjbGUgY3g9Ii0yMCIgY3k9IjAiIHI9IjMuNSIgZmlsbD0iI2Y1OWUwYiIvPgogICAgPHRleHQgeD0iLTM1IiB5PSItNiIgZmlsbD0iI2ZjZDM0ZCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSJib2xkIj5DKOKIkjEsMCk8L3RleHQ+CiAgICA8Y2lyY2xlIGN4PSIwIiBjeT0iLTQwIiByPSIzLjUiIGZpbGw9IiNmNTllMGIiLz4KICAgIDx0ZXh0IHg9IjgiIHk9Ii00MCIgZmlsbD0iI2ZjZDM0ZCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSJib2xkIj5EKDAsMik8L3RleHQ+CiAgICA8dGV4dCB4PSIzMiIgeT0iLTg1IiBmaWxsPSIjZjU5ZTBiIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPkdhcmlzIGY8L3RleHQ+CgogICAgPCEtLSBMaW5na2FyYW4gcHVzYXQgQSgyLCAtMykgLT4gKDQwLCA2MCksIHIgPSBzcXJ0KDUpIH4gMi4yMyAtPiA0NC43cHggLS0+CiAgICA8Y2lyY2xlIGN4PSI0MCIgY3k9IjYwIiByPSI0NSIgZmlsbD0icmdiYSg1NiwgMTg5LCAyNDgsIDAuMTIpIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGNpcmNsZSBjeD0iNDAiIGN5PSI2MCIgcj0iNCIgZmlsbD0iIzM4YmRmOCIvPgogICAgPHRleHQgeD0iNTAiIHk9IjY1IiBmaWxsPSIjN2RkM2ZjIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9ImJvbGQiPkEoMiziiJIzKTwvdGV4dD4KCiAgICA8IS0tIFRpdGlrIHNpbmdndW5nIEIoMywgLTEpIC0+ICg2MCwgMjApIGRhbiAoMSwgLTUpIC0+ICgyMCwgMTAwKSAtLT4KICAgIDxjaXJjbGUgY3g9IjYwIiBjeT0iMjAiIHI9IjQiIGZpbGw9IiM0YWRlODAiLz4KICAgIDx0ZXh0IHg9IjcwIiB5PSIyNCIgZmlsbD0iIzg2ZWZhYyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiIGZvbnQtd2VpZ2h0PSJib2xkIj5CKDMs4oiSMSk8L3RleHQ+CgogICAgPGNpcmNsZSBjeD0iMjAiIGN5PSIxMDAiIHI9IjQiIGZpbGw9IiM0YWRlODAiLz4KICAgIDx0ZXh0IHg9IjI1IiB5PSIxMTUiIGZpbGw9IiM4NmVmYWMiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iYm9sZCI+KDEs4oiSNSk8L3RleHQ+CgogICAgPCEtLSBHYXJpcyBzaW5nZ3VuZyB0ZWdhayBsdXJ1cyBmIChncmFkaWVuIC0xLzIpIC0tPgogICAgPGxpbmUgeDE9IjAiIHkxPSItMTAiIHgyPSIxMjAiIHkyPSI1MCIgc3Ryb2tlPSIjNGFkZTgwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgICA8bGluZSB4MT0iLTQwIiB5MT0iNzAiIHgyPSI4MCIgeTI9IjEzMCIgc3Ryb2tlPSIjNGFkZTgwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iMywzIi8+CiAgPC9nPgogIDx0ZXh0IHg9IjI1MCIgeT0iMjgyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiI+R2FyaXMgc2luZ2d1bmcgdGVnYWsgbHVydXMgZ2FyaXMgZiBtZW55ZW50dWggZGkgKDMsIOKIkjEpIGRhbiAoMSwg4oiSNSk8L3RleHQ+Cjwvc3ZnPg=="
+  },
+  {
+    "id": "MTK-042",
+    "question": "Rambu P3K di sebuah rumah makan berukuran seperti gambar (persegi 40 cm). Pemilik membuat rambu dalam jumlah banyak dengan cat ukuran sama. Cat warna apa yang lebih banyak digunakan dibanding cat warna hitam? Pilih semua yang benar.",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Setengah hitam dan biru."
+      },
+      {
+        "id": "B",
+        "text": "Setengah hitam dan merah."
+      },
+      {
+        "id": "C",
+        "text": "Setengah hitam dan putih."
+      },
+      {
+        "id": "D",
+        "text": "Biru dan putih."
+      },
+      {
+        "id": "E",
+        "text": "Biru dan merah."
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "ABE",
+    "correctAnswers": [
+      "A",
+      "B",
+      "E"
+    ],
+    "explanation": "Ukuran dari gambar: persegi biru 40×40; cincin hitam diameter luar 40 (r = 20), jari-jari dalam 14 (garis putus 14 cm); lebar lengan salib merah = 28 − 10 − 10 = 8 cm dan ujung salib sampai tepi lingkaran dalam.\nBiru = 1600 − 400π ≈ 343,4 cm². Hitam = π(20² − 14²) = 204π ≈ 640,9 cm².\nLingkaran dalam = 196π ≈ 615,8. Merah = 2(jalur selebar 8 di dalam lingkaran ≈ 220,9) − 8×8 ≈ 377,8. Putih ≈ 615,8 − 377,8 = 237,9 cm².\nOpsi dibaca sebagai gabungan dua cat dibanding hitam (640,9): ½ hitam + biru ≈ 663,8 ✔; ½ hitam + merah ≈ 698,2 ✔; biru + merah ≈ 721,2 ✔; ½ hitam + putih ≈ 558,3 ✘; biru + putih ≈ 581,3 ✘.\nCatatan: angka 10/14 cm saya baca dari gambar dan opsi bisa ditafsirkan lain, cek dengan kunci resmi bila ada.",
+    "topic": "Geometri Lingkaran & Luas Bangun Gabungan",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MjAgMzIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNDIwIiBoZWlnaHQ9IjMyMCIgcng9IjE0IiBmaWxsPSIjMGIxMzI5IiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMjEwIiB5PSIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+UkFNQlUgUDNLIChQRVJTRUdJIDQwIGNtIMOXIDQwIGNtKTwvdGV4dD4KCiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwLCA0NSkiPgogICAgPCEtLSBQZXJzZWdpIEJpcnUgMjIweDIyMCAoc2thbGEgNDAgY20pIC0tPgogICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjIyMCIgaGVpZ2h0PSIyMjAiIHJ4PSI4IiBmaWxsPSIjMWQ0ZWQ4IiBzdHJva2U9IiM2MGE1ZmEiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgCiAgICA8IS0tIExpbmdrYXJhbiBMdWFyIENpbmNpbiBIaXRhbSAoZCA9IDIyMCwgciA9IDExMCkgLS0+CiAgICA8Y2lyY2xlIGN4PSIxMTAiIGN5PSIxMTAiIHI9IjEwOCIgZmlsbD0iIzBmMTcyYSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KCiAgICA8IS0tIExpbmdrYXJhbiBEYWxhbSBDaW5jaW4gSGl0YW0gLyBMYXRhciBQdXRpaCAociA9IDE0LzIwICogMTEwID0gNzcpIC0tPgogICAgPGNpcmNsZSBjeD0iMTEwIiBjeT0iMTEwIiByPSI3NyIgZmlsbD0iI2ZmZmZmZiIgc3Ryb2tlPSIjY2JkNWUxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgoKICAgIDwhLS0gUGFsYW5nIE1lcmFoIFAzSzogTGVuZ2FuIHBhbmphbmcgMTU0ICgyKjc3KSwgbGViYXIgNDQgKDgvNDAgKiAyMjApIC0tPgogICAgPHJlY3QgeD0iODgiIHk9IjMzIiB3aWR0aD0iNDQiIGhlaWdodD0iMTU0IiBmaWxsPSIjZGMyNjI2Ii8+CiAgICA8cmVjdCB4PSIzMyIgeT0iODgiIHdpZHRoPSIxNTQiIGhlaWdodD0iNDQiIGZpbGw9IiNkYzI2MjYiLz4KCiAgICA8IS0tIEFubm90YXRpb25zIC0tPgogICAgPHRleHQgeD0iMTEwIiB5PSItOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzkzYzVmZCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj5MZWJhciBQZXJzZWdpID0gNDAgY208L3RleHQ+CiAgPC9nPgoKICA8IS0tIExhYmVscyAtLT4KICA8dGV4dCB4PSIyMTAiIHk9IjI4NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiPuKWoCBCaXJ1IChTdWR1dCkgfCDilqAgQ2luY2luIEhpdGFtIChyX2x1YXI9MjAsIHJfZGFsYW09MTQpIHwg4pagIFBhbGFuZyBNZXJhaDwvdGV4dD4KPC9zdmc+"
+  },
+  {
+    "id": "MTK-043",
+    "question": "Pak Baskara membuat kerangka logam ornamen kaca patri (lingkaran + persegi di dalamnya + 2 diagonal), 1 potong kaca merah = 456 cm², π = 3,14. Pilihan logam disebut pas jika cukup dan sisanya tidak lebih dari 1 meter. Logam A 4 m, B 5 m, C 6,5 m. Tentukan Pas/Tidak Pas: membeli 2 logam A; 1 logam B; 1 logam C. (Di soal tertulis √3 ≈ 1,4.)",
+    "type": "category_choice",
+    "options": [],
+    "statements": [
+      {
+        "id": 0,
+        "text": "Membeli 2 buah logam A",
+        "choices": [
+          "Pas",
+          "Tidak Pas"
+        ],
+        "correct": "Tidak Pas"
+      },
+      {
+        "id": 1,
+        "text": "Membeli 1 buah logam B",
+        "choices": [
+          "Pas",
+          "Tidak Pas"
+        ],
+        "correct": "Tidak Pas"
+      },
+      {
+        "id": 2,
+        "text": "Membeli 1 buah logam C",
+        "choices": [
+          "Pas",
+          "Tidak Pas"
+        ],
+        "correct": "Pas"
+      }
+    ],
+    "correctAnswer": "Tidak Pas | Tidak Pas | Pas",
+    "correctAnswers": [],
+    "explanation": "Kaca merah = 4 segmen di luar persegi. Luas satu segmen = (πr² − 2r²)/4 = (π − 2)r²/4 = 456 → 1,14r² = 1824 → r² = 1600 → r = 40 cm.\nKerangka: keliling lingkaran 2πr = 2(3,14)(40) = 251,2 cm; 4 sisi persegi, sisi = r√2 = 40(1,4) = 56 cm → 224 cm; 2 diagonal = 2 × 2r = 160 cm.\nTotal = 251,2 + 224 + 160 = 635,2 cm = 6,352 m.\n2 logam A = 8 m, sisa 1,648 m (lebih dari 1 m) → tidak pas. Logam B 5 m → kurang. Logam C 6,5 m → sisa 0,148 m → pas.\nCatatan: di PDF tertulis √3, tetapi sisi persegi dalam lingkaran memakai √2, jadi saya pakai √2 ≈ 1,4 (kemungkinan salah ketik).",
+    "topic": "Geometri Lingkaran - Luas Tembereng Kaca Patri",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MjAgMzIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNDIwIiBoZWlnaHQ9IjMyMCIgcng9IjE0IiBmaWxsPSIjMDkxMzIyIiBzdHJva2U9IiMxZTI5M2IiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMjEwIiB5PSIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmb250LXdlaWdodD0iYm9sZCI+T1JOQU1FTiBLQUNBIFBBVFJJIChyID0gNDAgY20pPC90ZXh0PgoKICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMTAsIDE2MCkiPgogICAgPCEtLSBSYWRpdXMgPSA5NSBweCAocmVwcmVzZW50aW5nIDQwIGNtKSAtLT4KICAgIDwhLS0gVGVtYmVyZW5nIEthY2EgTWVyYWggKExpbmdrYXJhbiBQZW51aCBNZXJhaCwgbGFsdSBkaXRpbXBhIHBlcnNlZ2kgYWJ1KSAtLT4KICAgIDxjaXJjbGUgY3g9IjAiIGN5PSIwIiByPSI5NSIgZmlsbD0iI2I5MWMxYyIgc3Ryb2tlPSIjZjg3MTcxIiBzdHJva2Utd2lkdGg9IjIiLz4KCiAgICA8IS0tIFBlcnNlZ2kgZGFsYW06IHNpc2kgPSByKnNxcnQoMikgfiA5NSAqIDEuNDE0ID0gMTM0IHB4LiBSb3RhdGVkIDQ1IGRlZyBvciBzdGFuZGFyZCBzcXVhcmUgd2l0aCB2ZXJ0aWNlcyBhdCAoKy05NSwgMCkgYW5kICgwLCArLTk1KSAtLT4KICAgIDxwb2x5Z29uIHBvaW50cz0iMCwtOTUgOTUsMCAwLDk1IC05NSwwIiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiNjYmQ1ZTEiIHN0cm9rZS13aWR0aD0iMiIvPgoKICAgIDwhLS0gMiBHYXJpcyBEaWFnb25hbCBLZXJhbmdrYSBMb2dhbSAtLT4KICAgIDxsaW5lIHgxPSItOTUiIHkxPSIwIiB4Mj0iOTUiIHkyPSIwIiBzdHJva2U9IiNmYWNjMTUiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGxpbmUgeDE9IjAiIHkxPSItOTUiIHgyPSIwIiB5Mj0iOTUiIHN0cm9rZT0iI2ZhY2MxNSIgc3Ryb2tlLXdpZHRoPSIyIi8+CgogICAgPCEtLSBUZW1iZXJlbmcgbGFiZWxzIC0tPgogICAgPHRleHQgeD0iNTgiIHk9Ii01OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZlY2FjYSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ1NiBjbcKyPC90ZXh0PgogICAgPHRleHQgeD0iLTU4IiB5PSItNTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNmZWNhY2EiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjkiIGZvbnQtd2VpZ2h0PSJib2xkIj40NTYgY23CsjwvdGV4dD4KICAgIDx0ZXh0IHg9IjU4IiB5PSI2NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZlY2FjYSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ1NiBjbcKyPC90ZXh0PgogICAgPHRleHQgeD0iLTU4IiB5PSI2NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZlY2FjYSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iOSIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ1NiBjbcKyPC90ZXh0PgoKICAgIDwhLS0gQ2VudGVyIHBvaW50IC0tPgogICAgPGNpcmNsZSBjeD0iMCIgY3k9IjAiIHI9IjMiIGZpbGw9IiNmYWNjMTUiLz4KICA8L2c+CgogIDx0ZXh0IHg9IjIxMCIgeT0iMjg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiI+S2VyYW5na2E6IEtlbGlsaW5nIExpbmdrYXJhbiArIDQgU2lzaSBQZXJzZWdpICsgMiBEaWFnb25hbDwvdGV4dD4KICA8dGV4dCB4PSIyMTAiIHk9IjMwNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2Y4NzE3MSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiPjQgVGVtYmVyZW5nIEthY2EgTWVyYWggKE1hc2luZy1tYXNpbmcgTHVhcyA9IDQ1NiBjbcKyKTwvdGV4dD4KPC9zdmc+"
+  },
+  {
+    "id": "MTK-044",
+    "question": "Garis ax + y − 9 = 0 dan x + by + 6 = 0 dicerminkan terhadap y = x, kemudian ditranslasi T(1, −1), menghasilkan x + 2y − 8 = 0 dan 2x − y − 9 = 0. Nilai 2a − b = ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "−6"
+      },
+      {
+        "id": "B",
+        "text": "−2"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      },
+      {
+        "id": "E",
+        "text": "6"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "E",
+    "correctAnswers": [
+      "E"
+    ],
+    "explanation": "Pencerminan y = x: (x, y) → (y, x), jadi x dan y bertukar: garis 1 → x + ay − 9 = 0, garis 2 → bx + y + 6 = 0.\nTranslasi (1, −1): x′ = x + 1, y′ = y − 1, jadi x = x′ − 1 dan y = y′ + 1.\nGaris 1: (x′ − 1) + a(y′ + 1) − 9 = 0 → x′ + ay′ + (a − 10) = 0. Samakan dengan x + 2y − 8 = 0 → a = 2 (cek: 2 − 10 = −8 ✔).\nGaris 2: b(x′ − 1) + (y′ + 1) + 6 = 0 → bx′ + y′ + (7 − b) = 0. Samakan dengan 2x − y − 9 = 0 (kalikan −1: −2x + y + 9 = 0) → b = −2 dan 7 − b = 9 ✔.\n2a − b = 4 + 2 = 6.",
+    "topic": "Transformasi Geometri - Komposisi Refleksi & Translasi",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-045",
+    "question": "Lingkaran L berpusat (−5, 3) berjari-jari 2. L′ adalah bayangan L oleh translasi T. L″: (x + 4)² + (y − 4)² = 16 adalah bayangan L′ oleh dilatasi berpusat O(0, 0) dengan faktor skala tertentu. Pernyataan yang benar tentang T dan faktor skala adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "T = (3, −1), faktor 8"
+      },
+      {
+        "id": "B",
+        "text": "T = (3, −1), faktor 4"
+      },
+      {
+        "id": "C",
+        "text": "T = (3, −1), faktor 2"
+      },
+      {
+        "id": "D",
+        "text": "T = (1, 1), faktor 2"
+      },
+      {
+        "id": "E",
+        "text": "T = (1, 1), faktor 8"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "C",
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "L″ berpusat (−4, 4) dan berjari-jari 4. Dilatasi faktor k mengubah jari-jari: 2k = 4 → k = 2.\nPusat L′ dikali 2 menghasilkan (−4, 4), jadi pusat L′ = (−2, 2).\nTranslasi T = (−2 − (−5), 2 − 3) = (3, −1).",
+    "topic": "Transformasi Geometri - Komposisi Translasi & Dilatasi",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-046",
+    "question": "Garis l adalah bayangan garis 3x + 2y = 6 setelah dirotasi 90° berlawanan arah jarum jam dengan pusat (2, 0). Titik mana yang terletak pada garis l? Pilih semua yang benar.",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "(−3, −2)"
+      },
+      {
+        "id": "B",
+        "text": "(−2, −1)"
+      },
+      {
+        "id": "C",
+        "text": "(1, 2)"
+      },
+      {
+        "id": "D",
+        "text": "(2, 0)"
+      },
+      {
+        "id": "E",
+        "text": "(5, 2)"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "DE",
+    "correctAnswers": [
+      "D",
+      "E"
+    ],
+    "explanation": "Rotasi +90° pusat (2, 0): x′ = 2 − y, y′ = x − 2, sehingga x = y′ + 2 dan y = 2 − x′.\nSubstitusi ke 3x + 2y = 6: 3(y′ + 2) + 2(2 − x′) = 6 → −2x′ + 3y′ + 4 = 0 → garis l: 2x − 3y − 4 = 0.\nUji: (2, 0) → 4 − 0 − 4 = 0 ✔; (5, 2) → 10 − 6 − 4 = 0 ✔; (−3, −2) → −4; (−2, −1) → −5; (1, 2) → −8 (bukan 0).",
+    "topic": "Transformasi Geometri - Rotasi Garis 90 Derajat",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-047",
+    "question": "lim x→3 (x³ − 3x² + 2x + 1) / (5 + 3x − 9x²) = ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "−7/67"
+      },
+      {
+        "id": "B",
+        "text": "−6/67"
+      },
+      {
+        "id": "C",
+        "text": "6/76"
+      },
+      {
+        "id": "D",
+        "text": "7/67"
+      },
+      {
+        "id": "E",
+        "text": "7/76"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "A",
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Penyebut tidak nol di x = 3, jadi substitusi langsung.\nPembilang: 27 − 27 + 6 + 1 = 7. Penyebut: 5 + 9 − 81 = −67.\nLimit = 7/(−67) = −7/67.",
+    "topic": "Limit Fungsi Aljabar - Substitusi Rasional",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-048",
+    "question": "Keuntungan Roni (jutaan rupiah) dari menjual p porsi: K(p) = (9p² + 2p + 10)/(3p² + 3p + 2). Keuntungan jika porsi sangat banyak adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rp2.000.000,00"
+      },
+      {
+        "id": "B",
+        "text": "Rp3.000.000,00"
+      },
+      {
+        "id": "C",
+        "text": "Rp5.000.000,00"
+      },
+      {
+        "id": "D",
+        "text": "Rp9.000.000,00"
+      },
+      {
+        "id": "E",
+        "text": "Rp10.000.000,00"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "B",
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "\"Sangat banyak\" berarti p → ∞. Pangkat tertinggi pembilang dan penyebut sama (p²), sehingga limit = perbandingan koefisien: 9/3 = 3.\nK dalam jutaan rupiah, jadi keuntungannya Rp3.000.000,00.",
+    "topic": "Limit Tak Hingga - Model Keuntungan Produksi",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-049",
+    "question": "Setengah lingkaran berdiameter AB menempel pada segitiga sama kaki ABC (sudut puncak θ di C), seperti kerucut es krim. Luas segitiga = X dan luas setengah lingkaran = Y. Manakah pernyataan benar tentang lim θ→a X/Y? Pilih semua yang benar.",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Besar jari-jari mempengaruhi nilai limit."
+      },
+      {
+        "id": "B",
+        "text": "Besar sudut tidak mempengaruhi nilai limit."
+      },
+      {
+        "id": "C",
+        "text": "Nilai X/Y selalu sama untuk berapa pun θ."
+      },
+      {
+        "id": "D",
+        "text": "lim θ→π/6 X/Y = 2/π"
+      },
+      {
+        "id": "E",
+        "text": "Jika θ = π, maka X/Y = 0."
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "E",
+    "correctAnswers": [
+      "E"
+    ],
+    "explanation": "Misal jari-jari r, AB = 2r. Tinggi segitiga dari C = r / tan(θ/2). X = ½(2r)(r cot(θ/2)) = r² cot(θ/2). Y = ½πr².\nX/Y = (2/π) cot(θ/2). Jari-jari r habis terbagi, jadi pernyataan 1 salah. Nilainya bergantung pada θ, jadi pernyataan 2 dan 3 salah.\nθ → π/6: (2/π)cot(15°) = 2(2 + √3)/π ≠ 2/π, jadi pernyataan 4 salah (2/π baru terjadi saat θ = π/2).\nθ = π: cot(π/2) = 0 sehingga X/Y = 0, pernyataan 5 benar.",
+    "topic": "Limit Fungsi Geometri Trigonometri Kerucut Es Krim",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-050",
+    "question": "lim x→3 [1 − cos(6x − 18)] / [(x − 9/x) sin(6x − 18)] = ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "−3/2"
+      },
+      {
+        "id": "B",
+        "text": "−2/3"
+      },
+      {
+        "id": "C",
+        "text": "0"
+      },
+      {
+        "id": "D",
+        "text": "2/3"
+      },
+      {
+        "id": "E",
+        "text": "3/2"
+      }
+    ],
+    "statements": null,
+    "correctAnswer": "E",
+    "correctAnswers": [
+      "E"
+    ],
+    "explanation": "Misal u = 6(x − 3). Pakai 1 − cos u = 2sin²(u/2) = 2sin²(3(x − 3)) dan sin u = 2 sin(3(x − 3)) cos(3(x − 3)).\nBentuk sin-cos menjadi tan(3(x − 3)). Dan x − 9/x = (x − 3)(x + 3)/x.\nLimit = lim tan(3(x − 3)) · x / [(x − 3)(x + 3)] = 3 · x/(x + 3) → 3 · 3/6 = 3/2.",
+    "topic": "Limit Trigonometri - Bentuk Tak Tentu Standar",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025 - m4th-lab.net",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-051",
+    "question": "Perusahaan transportasi online \"G-Ride\" menetapkan tarif dasar untuk 2 km pertama dan biaya tambahan per kilometer berikutnya secara konstan. Roni menempuh jarak 7 km dan membayar Rp24.000,00. Pada perjalanan lain dengan rute berbeda berjarak 12 km, ia membayar Rp39.000,00. Jika Bayu memesan layanan ojek online tersebut untuk menempuh perjalanan sejauh 18 km dan membayar dengan uang Rp60.000,00, berapa uang kembalian yang diterima Bayu?",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rp2.000,00"
+      },
+      {
+        "id": "B",
+        "text": "Rp3.000,00"
+      },
+      {
+        "id": "C",
+        "text": "Rp4.000,00"
+      },
+      {
+        "id": "D",
+        "text": "Rp5.000,00"
+      },
+      {
+        "id": "E",
+        "text": "Rp6.000,00"
+      }
+    ],
+    "correctAnswer": "B",
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Biaya tambahan per km = (39.000 - 24.000) / (12 - 7) = 15.000 / 5 = Rp3.000,00/km.\nTarif dasar (2 km pertama): 24.000 - (7 - 2) × 3.000 = 24.000 - 15.000 = Rp9.000,00.\nBiaya 18 km: 9.000 + (18 - 2) × 3.000 = 9.000 + 48.000 = Rp57.000,00.\nUang kembalian Bayu = 60.000 - 57.000 = Rp3.000,00.",
+    "topic": "Sistem Persamaan Linear Dua Variabel - Aplikasi Tarif Ojek Online",
+    "difficulty": "medium",
+    "source": "TKA Matematika SNBT 2025/2026",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjgwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI4MCIgZmlsbD0iIzBkMTQxZCIgcng9IjEyIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyOCIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxNCIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5HUkFGSUsgVEFSSUYgTEFZQU5BTiBPSkVLIE9OTElORSAoRy1SSURFKTwvdGV4dD4KICA8IS0tIEF4ZXMgLS0+CiAgPGxpbmUgeDE9IjcwIiB5MT0iMjMwIiB4Mj0iNTAwIiB5Mj0iMjMwIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSI3MCIgeTE9IjIzMCIgeDI9IjcwIiB5Mj0iNTAiIHN0cm9rZT0iIzU4YTZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHRleHQgeD0iNTAwIiB5PSIyNDUiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5KYXJhayBkIChrbSk8L3RleHQ+CiAgPHRleHQgeD0iNDAiIHk9IjU1IiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5UYXJpZiAoUmlidSBScCk8L3RleHQ+CiAgPCEtLSBHcmlkIC0tPgogIDxsaW5lIHgxPSI3MCIgeTE9IjE4MCIgeDI9IjQ4MCIgeTI9IjE4MCIgc3Ryb2tlPSIjMWYyYzNhIiBzdHJva2UtZGFzaGFycmF5PSI0Ii8+CiAgPGxpbmUgeDE9IjcwIiB5MT0iMTMwIiB4Mj0iNDgwIiB5Mj0iMTMwIiBzdHJva2U9IiMxZjJjM2EiIHN0cm9rZS1kYXNoYXJyYXk9IjQiLz4KICA8bGluZSB4MT0iNzAiIHkxPSI4MCIgeDI9IjQ4MCIgeTI9IjgwIiBzdHJva2U9IiMxZjJjM2EiIHN0cm9rZS1kYXNoYXJyYXk9IjQiLz4KICA8dGV4dCB4PSI2MCIgeT0iMjM0IiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0iZW5kIj4wPC90ZXh0PgogIDx0ZXh0IHg9IjYwIiB5PSIxODQiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJlbmQiPjE1PC90ZXh0PgogIDx0ZXh0IHg9IjYwIiB5PSIxMzQiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJlbmQiPjMwPC90ZXh0PgogIDx0ZXh0IHg9IjYwIiB5PSI4NCIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9ImVuZCI+NDU8L3RleHQ+CiAgPCEtLSBQb2ludHMgJiBMaW5lIC0tPgogIDwhLS0gZD0yOiA5ayAtPiB4PTExNSwgeT0yMDAgLS0+CiAgPCEtLSBkPTc6IDI0ayAtPiB4PTIyNSwgeT0xNTAgLS0+CiAgPCEtLSBkPTEyOiAzOWsgLT4geD0zMzUsIHk9MTAwIC0tPgogIDwhLS0gZD0xODogNTdrIC0+IHg9NDY1LCB5PTQwIC0tPgogIDxsaW5lIHgxPSI3MCIgeTE9IjIwMCIgeDI9IjExNSIgeTI9IjIwMCIgc3Ryb2tlPSIjZjg3MTcxIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8bGluZSB4MT0iMTE1IiB5MT0iMjAwIiB4Mj0iNDY1IiB5Mj0iNDAiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgPCEtLSBQb2ludCAoNywgMjQpIC0tPgogIDxjaXJjbGUgY3g9IjIyNSIgY3k9IjE1MCIgcj0iNSIgZmlsbD0iI2ZmZDE2NiIvPgogIDxsaW5lIHgxPSIyMjUiIHkxPSIyMzAiIHgyPSIyMjUiIHkyPSIxNTAiIHN0cm9rZT0iIzNjNTU3MCIgc3Ryb2tlLWRhc2hhcnJheT0iMiIvPgogIDx0ZXh0IHg9IjIyNSIgeT0iMjQ1IiBmaWxsPSIjZmZkMTY2IiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj43IGttPC90ZXh0PgogIDx0ZXh0IHg9IjIzNSIgeT0iMTQ1IiBmaWxsPSIjZmZkMTY2IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+KDcga20sIFJwMjQgcmIpPC90ZXh0PgogIDwhLS0gUG9pbnQgKDEyLCAzOSkgLS0+CiAgPGNpcmNsZSBjeD0iMzM1IiBjeT0iMTAwIiByPSI1IiBmaWxsPSIjNThhNmZmIi8+CiAgPGxpbmUgeDE9IjMzNSIgeTE9IjIzMCIgeDI9IjMzNSIgeTI9IjEwMCIgc3Ryb2tlPSIjM2M1NTcwIiBzdHJva2UtZGFzaGFycmF5PSIyIi8+CiAgPHRleHQgeD0iMzM1IiB5PSIyNDUiIGZpbGw9IiM1OGE2ZmYiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjEyIGttPC90ZXh0PgogIDx0ZXh0IHg9IjM0NSIgeT0iOTUiIGZpbGw9IiM1OGE2ZmYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj4oMTIga20sIFJwMzkgcmIpPC90ZXh0PgogIDx0ZXh0IHg9IjExNSIgeT0iMjE1IiBmaWxsPSIjZjg3MTcxIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yIGttIChUYXJpZiBCdWthIFBpbnR1KTwvdGV4dD4KPC9zdmc+"
+  },
+  {
+    "id": "MTK-052",
+    "question": "Pak Hendra menabung modal sebesar Rp50.000.000,00 di sebuah bank syariah dengan sistem bagi hasil setara bunga majemuk 6% per tahun yang dihitung dan dikapitalisasi setiap semester (6 bulan sekali). Nilai saldo akhir tabungan Pak Hendra setelah 2 tahun adalah .... (Petunjuk hitung: 1,03⁴ = 1,1255; 1,06² = 1,1236; 1,03² = 1,0609)",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rp53.045.000,00"
+      },
+      {
+        "id": "B",
+        "text": "Rp56.180.000,00"
+      },
+      {
+        "id": "C",
+        "text": "Rp56.275.000,00"
+      },
+      {
+        "id": "D",
+        "text": "Rp56.320.000,00"
+      },
+      {
+        "id": "E",
+        "text": "Rp57.500.000,00"
+      }
+    ],
+    "correctAnswer": "C",
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Periode kapitalisasi n = 2 tahun × 2 semester/tahun = 4 periode.\nBunga per semester i = 6% / 2 = 3% = 0,03.\nSaldo akhir M = M₀ × (1 + i)ⁿ = 50.000.000 × (1,03)⁴.\nBerdasarkan petunjuk, (1,03)⁴ = 1,1255.\nM = 50.000.000 × 1,1255 = Rp56.275.000,00.",
+    "topic": "Barisan & Deret - Bunga Majemuk Perbankan",
+    "difficulty": "medium",
+    "source": "TKA Matematika SNBT 2025/2026",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-053",
+    "question": "Diketahui fungsi f(x) = (2x + 5)/(3x - 4) untuk x ≠ 4/3 dan fungsi g(x) = 3x - 1. Jika (f ∘ g)⁻¹(k) = 2, maka nilai k adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "15/11"
+      },
+      {
+        "id": "B",
+        "text": "9/5"
+      },
+      {
+        "id": "C",
+        "text": "13/11"
+      },
+      {
+        "id": "D",
+        "text": "7/5"
+      },
+      {
+        "id": "E",
+        "text": "11/7"
+      }
+    ],
+    "correctAnswer": "A",
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Sifat fungsi invers: (f ∘ g)⁻¹(k) = 2 ⟺ (f ∘ g)(2) = k.\nHitung g(2): g(2) = 3(2) - 1 = 5.\nHitung f(g(2)) = f(5): f(5) = (2(5) + 5) / (3(5) - 4) = (10 + 5) / (15 - 4) = 15/11.\nJadi, nilai k = 15/11.",
+    "topic": "Fungsi Komposisi & Invers",
+    "difficulty": "medium",
+    "source": "TKA Matematika SNBT 2025/2026",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-054",
+    "question": "Diberikan sebuah kubus ABCD.EFGH dengan panjang rusuk 8 cm. Titik P adalah titik tengah rusuk FG. Jarak titik P ke diagonal ruang AG adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "(4√3)/3 cm"
+      },
+      {
+        "id": "B",
+        "text": "(4√6)/3 cm"
+      },
+      {
+        "id": "C",
+        "text": "4√2 cm"
+      },
+      {
+        "id": "D",
+        "text": "(8√6)/3 cm"
+      },
+      {
+        "id": "E",
+        "text": "2√6 cm"
+      }
+    ],
+    "correctAnswer": "B",
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Gunakan geometri analitik dengan titik A(0, 0, 0), G(8, 8, 8), dan P(8, 4, 8).\nVektor AG = (8, 8, 8) dengan panjang |AG| = 8√3.\nVektor AP = (8, 4, 8) dengan panjang |AP|² = 64 + 16 + 64 = 144.\nProyeksi skalar AP pada AG: (AP · AG)/|AG| = (64 + 32 + 64)/(8√3) = 160/(8√3) = 20/√3.\nJarak d = √(|AP|² - (20/√3)²) = √(144 - 400/3) = √(432/3 - 400/3) = √(32/3) = (4√2)/√3 = (4√6)/3 cm.",
+    "topic": "Dimensi Tiga Kubus - Jarak Titik ke Diagonal Ruang",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025/2026",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjgwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI4MCIgZmlsbD0iIzBkMTQxZCIgcng9IjEyIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyNiIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5LVUJVUyBBQkNELkVGR0ggKFJVU1VLID0gOCBDTSkgJmFtcDsgSkFSQUsgUCBLRSBBRzwvdGV4dD4KICA8IS0tIEN1YmUgQmFjayAtLT4KICA8bGluZSB4MT0iMTYwIiB5MT0iMTEwIiB4Mj0iMzAwIiB5Mj0iMTEwIiBzdHJva2U9IiMzYzU1NzAiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSI0Ii8+CiAgPGxpbmUgeDE9IjE2MCIgeTE9IjExMCIgeDI9IjE2MCIgeTI9IjIzMCIgc3Ryb2tlPSIjM2M1NTcwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCIvPgogIDxsaW5lIHgxPSIxNjAiIHkxPSIxMTAiIHgyPSIyMjAiIHkyPSI3MCIgc3Ryb2tlPSIjM2M1NTcwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCIvPgogIDwhLS0gRGlhZ29uYWwgQUcgLS0+CiAgPGxpbmUgeDE9IjIyMCIgeTE9IjE5MCIgeDI9IjM2MCIgeTI9IjcwIiBzdHJva2U9IiNmZmQxNjYiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPCEtLSBQb2ludCBQIG9uIEZHIC0tPgogIDwhLS0gRj0oMzAwLDcwKSwgRz0oMzYwLDcwKSAtPiBQPSgzMzAsNzApIC0tPgogIDxjaXJjbGUgY3g9IjMzMCIgY3k9IjcwIiByPSI1IiBmaWxsPSIjZjg3MTcxIi8+CiAgPHRleHQgeD0iMzMwIiB5PSI2MCIgZmlsbD0iI2Y4NzE3MSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlAgKFRlbmdhaCBGRyk8L3RleHQ+CiAgPCEtLSBQZXJwZW5kaWN1bGFyIGZyb20gUCB0byBBRyAtLT4KICA8bGluZSB4MT0iMzMwIiB5MT0iNzAiIHgyPSIzMTAiIHkyPSIxMTMiIHN0cm9rZT0iI2Y4NzE3MSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSIzIi8+CiAgPHRleHQgeD0iMzI1IiB5PSIxMDUiIGZpbGw9IiNmODcxNzEiIGZvbnQtc2l6ZT0iMTAiPmQg4oqlIEFHPC90ZXh0PgogIDwhLS0gQ3ViZSBGcm9udCAmIEVkZ2VzIC0tPgogIDxyZWN0IHg9IjIyMCIgeT0iNzAiIHdpZHRoPSIxNDAiIGhlaWdodD0iMTIwIiBmaWxsPSJub25lIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gRnJvbnQgQUJDRCAtLT4KICA8IS0tIEE9KDIyMCwxOTApLCBCPSgzNjAsMTkwKSwgQz0oMzAwLDIzMCksIEQ9KDE2MCwyMzApIC0tPgogIDxwb2x5Z29uIHBvaW50cz0iMjIwLDE5MCAzNjAsMTkwIDMwMCwyMzAgMTYwLDIzMCIgZmlsbD0icmdiYSg4OCwxNjYsMjU1LDAuMDYpIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gVG9wIEVGR0ggLS0+CiAgPHBvbHlnb24gcG9pbnRzPSIyMjAsNzAgMzYwLDcwIDMwMCwxMTAgMTYwLDExMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNThhNmZmIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDwhLS0gVmVydGljYWwgZWRnZXMgLS0+CiAgPGxpbmUgeDE9IjIyMCIgeTE9IjE5MCIgeDI9IjIyMCIgeTI9IjcwIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxsaW5lIHgxPSIzNjAiIHkxPSIxOTAiIHgyPSIzNjAiIHkyPSI3MCIgc3Ryb2tlPSIjNThhNmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8bGluZSB4MT0iMzAwIiB5MT0iMjMwIiB4Mj0iMzAwIiB5Mj0iMTEwIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDwhLS0gTGFiZWxzIC0tPgogIDx0ZXh0IHg9IjIxMCIgeT0iMTk1IiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjExIj5BPC90ZXh0PgogIDx0ZXh0IHg9IjM2OCIgeT0iMTk1IiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjExIj5CPC90ZXh0PgogIDx0ZXh0IHg9IjMwNSIgeT0iMjQyIiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjExIj5DPC90ZXh0PgogIDx0ZXh0IHg9IjE1MCIgeT0iMjM1IiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjExIj5EPC90ZXh0PgogIDx0ZXh0IHg9IjIxMCIgeT0iNjgiIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMTEiPkU8L3RleHQ+CiAgPHRleHQgeD0iMjk1IiB5PSI2NSIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIxMSI+RjwvdGV4dD4KICA8dGV4dCB4PSIzNjgiIHk9IjY4IiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjExIj5HPC90ZXh0PgogIDx0ZXh0IHg9IjE1MCIgeT0iMTA1IiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjExIj5IPC90ZXh0PgogIDx0ZXh0IHg9IjQxMCIgeT0iMTMwIiBmaWxsPSIjMzRkMzk5IiBmb250LXNpemU9IjExIj5SdXN1ayA9IDggY208L3RleHQ+CiAgPHRleHQgeD0iNDEwIiB5PSIxNDgiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTEiPkFHID0gOOKImjMgY208L3RleHQ+CiAgPHRleHQgeD0iNDEwIiB5PSIxNjYiIGZpbGw9IiNmODcxNzEiIGZvbnQtc2l6ZT0iMTEiPmQgPSAoNOKImjYpLzMgY208L3RleHQ+Cjwvc3ZnPg=="
+  },
+  {
+    "id": "MTK-055",
+    "question": "Diketahui kubus ABCD.EFGH dengan panjang rusuk 6 cm. Tentukan manakah pernyataan yang BENAR mengenai kedudukan dan jarak pada kubus tersebut! (Pilih semua jawaban benar)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jarak titik C ke bidang diagonal BDHF adalah 3√2 cm."
+      },
+      {
+        "id": "B",
+        "text": "Jarak titik E ke bidang BDG adalah 4√3 cm."
+      },
+      {
+        "id": "C",
+        "text": "Jarak titik C ke bidang BDG adalah 2√3 cm."
+      },
+      {
+        "id": "D",
+        "text": "Sudut antara garis AH dan bidang diagonal BDHF adalah 45°."
+      },
+      {
+        "id": "E",
+        "text": "Jarak garis AE ke bidang BDHF adalah 3√2 cm."
+      }
+    ],
+    "correctAnswer": "ABCE",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "explanation": "Panjang diagonal ruang EC = 6√3 cm.\nBidang BDG membagi diagonal ruang EC menjadi rasio 1:2 dari C:\nJarak C ke BDG = (1/3) × 6√3 = 2√3 cm (C benar).\nJarak E ke BDG = (2/3) × 6√3 = 4√3 cm (B benar).\nJarak C ke BDHF = setengah diagonal AC = (1/2) × 6√2 = 3√2 cm (A benar).\nJarak AE ke BDHF = setengah diagonal alas = 3√2 cm (E benar).\nSudut AH ke BDHF adalah 30°, bukan 45° (D salah).",
+    "topic": "Dimensi Tiga Kubus - Jarak Titik ke Bidang Diagonal",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025/2026",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-056",
+    "question": "Sebuah kotak tertutup berbentuk balok ABCD.EFGH memiliki ukuran panjang AB = 8 cm, lebar BC = 6 cm, dan tinggi CG = 5 cm. Tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+    "type": "category_choice",
+    "statements": [
+      {
+        "id": 0,
+        "text": "Panjang diagonal ruang balok AG adalah 5√5 cm.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 1,
+        "text": "Luas bidang diagonal ACGE adalah 50 cm².",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 2,
+        "text": "Jarak titik B ke diagonal bidang alas AC adalah 4,8 cm.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "correctAnswer": "Benar | Benar | Benar",
+    "explanation": "1. Diagonal ruang AG = √(8² + 6² + 5²) = √(64 + 36 + 25) = √125 = 5√5 cm (Benar).\n2. Diagonal AC = √(8² + 6²) = 10 cm. Luas ACGE = AC × AE = 10 × 5 = 50 cm² (Benar).\n3. Jarak B ke AC pada segitiga siku-siku ABC: d = (AB × BC) / AC = (8 × 6) / 10 = 4,8 cm (Benar).",
+    "topic": "Dimensi Tiga Balok - Diagonal Ruang & Bidang",
+    "difficulty": "medium",
+    "source": "TKA Matematika Wajib & Lanjut",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-057",
+    "question": "Pada segitiga siku-siku ABC dengan siku-siku di B, dibuat garis tinggi BD ke hipotenusa AC. Jika panjang AD = 9 cm dan CD = 16 cm, manakah pernyataan berikut yang BENAR? (Pilih semua jawaban benar)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Panjang garis tinggi BD adalah 12 cm."
+      },
+      {
+        "id": "B",
+        "text": "Panjang sisi tegak AB adalah 15 cm."
+      },
+      {
+        "id": "C",
+        "text": "Panjang sisi tegak BC adalah 20 cm."
+      },
+      {
+        "id": "D",
+        "text": "Luas segitiga ABC adalah 150 cm²."
+      },
+      {
+        "id": "E",
+        "text": "Keliling segitiga ABC adalah 60 cm."
+      }
+    ],
+    "correctAnswer": "ABCDE",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "Sifat kesebangunan segitiga siku-siku:\nBD² = AD × CD = 9 × 16 = 144 ⟹ BD = 12 cm (A benar).\nHipotenusa AC = AD + CD = 9 + 16 = 25 cm.\nAB² = AD × AC = 9 × 25 = 225 ⟹ AB = 15 cm (B benar).\nBC² = CD × AC = 16 × 25 = 400 ⟹ BC = 20 cm (C benar).\nLuas = (1/2) × AB × BC = (1/2) × 15 × 20 = 150 cm² (D benar).\nKeliling = 15 + 20 + 25 = 60 cm (E benar).",
+    "topic": "Teorema Pythagoras & Kesebangunan Segitiga",
+    "difficulty": "medium",
+    "source": "TKA Matematika Wajib 2025",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjYwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI2MCIgZmlsbD0iIzBkMTQxZCIgcng9IjEyIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyNiIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5TRUdJVElHQSBTSUtVLVNJS1UgQUJDICZhbXA7IEdBUklTIFRJTkdHSSBCRDwvdGV4dD4KICA8IS0tIFRyaWFuZ2xlIEFCQzogQiBpcyByaWdodCBhbmdsZSBhdCB0b3AsIEFDIGlzIGh5cG90ZW51c2UgYXQgYm90dG9tIC0tPgogIDwhLS0gQT0oODAsIDIxMCksIEM9KDQ2MCwgMjEwKSwgRD0oMjE2LCAyMTApIFtzaW5jZSBBRD05LCBDRD0xNiwgcmF0aW8gOToxNl0gLS0+CiAgPCEtLSBIZWlnaHQgQkQgPSAxMiAtPiBCPSgyMTYsIDkwKSAtLT4KICA8cG9seWdvbiBwb2ludHM9IjgwLDIxMCAyMTYsOTAgNDYwLDIxMCIgZmlsbD0icmdiYSg4OCwxNjYsMjU1LDAuMDgpIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPGxpbmUgeDE9IjIxNiIgeTE9IjkwIiB4Mj0iMjE2IiB5Mj0iMjEwIiBzdHJva2U9IiNmODcxNzEiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPCEtLSBSaWdodCBhbmdsZSBzeW1ib2xzIC0tPgogIDxwYXRoIGQ9Ik0gMjA2LDk5IEwgMjE0LDEwOCBMIDIyNCw5OSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZkMTY2IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxyZWN0IHg9IjIxNiIgeT0iMTk2IiB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y4NzE3MSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8IS0tIExhYmVscyAtLT4KICA8dGV4dCB4PSI3MCIgeT0iMjIyIiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCI+QTwvdGV4dD4KICA8dGV4dCB4PSIyMTYiIHk9Ijc4IiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iYm9sZCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QiAoU2lrdS1zaWt1KTwvdGV4dD4KICA8dGV4dCB4PSI0NzAiIHk9IjIyMiIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiPkM8L3RleHQ+CiAgPHRleHQgeD0iMjE2IiB5PSIyMzIiIGZpbGw9IiNmODcxNzEiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5EPC90ZXh0PgogIDwhLS0gRGltZW5zaW9uIGxhYmVscyAtLT4KICA8dGV4dCB4PSIxNDUiIHk9IjIyNiIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QUQgPSA5IGNtPC90ZXh0PgogIDx0ZXh0IHg9IjMzOCIgeT0iMjI2IiBmaWxsPSIjZmZkMTY2IiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DRCA9IDE2IGNtPC90ZXh0PgogIDx0ZXh0IHg9IjEzNSIgeT0iMTQ1IiBmaWxsPSIjMzRkMzk5IiBmb250LXNpemU9IjExIj5BQiA9IDE1IGNtPC90ZXh0PgogIDx0ZXh0IHg9IjM1MCIgeT0iMTQ1IiBmaWxsPSIjMzRkMzk5IiBmb250LXNpemU9IjExIj5CQyA9IDIwIGNtPC90ZXh0PgogIDx0ZXh0IHg9IjIyNiIgeT0iMTUwIiBmaWxsPSIjZjg3MTcxIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+QkQgPSAxMiBjbTwvdGV4dD4KPC9zdmc+"
+  },
+  {
+    "id": "MTK-058",
+    "question": "Kapal nelayan berlayar dari pelabuhan O ke arah timur laut membentuk sudut 60° dengan arah timur sejauh 40 mil ke titik P. Dari titik P, kapal berbelok ke arah tenggara membentuk sudut 30° dengan arah timur menuju titik Q sejauh 60 mil. Jarak lurus pelabuhan O ke titik Q adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "20√13 mil"
+      },
+      {
+        "id": "B",
+        "text": "10√37 mil"
+      },
+      {
+        "id": "C",
+        "text": "50√2 mil"
+      },
+      {
+        "id": "D",
+        "text": "20√15 mil"
+      },
+      {
+        "id": "E",
+        "text": "75 mil"
+      }
+    ],
+    "correctAnswer": "A",
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Analisis arah sudut pada titik P:\nArah OP adalah 60° di atas sumbu timur (kuadran I).\nArah PQ adalah 30° di bawah sumbu timur (kuadran IV).\nSudut dalam antara perpanjangan garis OP dan garis PQ adalah 60° + 30° = 90°.\nKarena segitiga OPQ siku-siku di P, jarak OQ dapat langsung dihitung dengan Pythagoras:\nOQ = √(OP² + PQ²) = √(40² + 60²) = √(1600 + 3600) = √5200 = 20√13 mil.",
+    "topic": "Trigonometri Dasar - Aturan Sinus & Cosinus Navigasi",
+    "difficulty": "hard",
+    "source": "TKA Matematika Wajib & Lanjut",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjYwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI2MCIgZmlsbD0iIzBkMTQxZCIgcng9IjEyIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyNiIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5OQVZJR0FTSSBLQVBBTCAmYW1wOyBWRUtUT1IgUEVSUElOREFIQU48L3RleHQ+CiAgPCEtLSBPPSgxMDAsIDE2MCksIFA9KDI2MCwgNjApLCBRPSg0NDAsIDIwMCkgLS0+CiAgPCEtLSBDb21wYXNzIGF0IE8gLS0+CiAgPGxpbmUgeDE9IjUwIiB5MT0iMTYwIiB4Mj0iMTUwIiB5Mj0iMTYwIiBzdHJva2U9IiMzYzU1NzAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDxsaW5lIHgxPSIxMDAiIHkxPSIxMTAiIHgyPSIxMDAiIHkyPSIyMTAiIHN0cm9rZT0iIzNjNTU3MCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPHRleHQgeD0iMTU1IiB5PSIxNjQiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iMTAiPlRpbXVyPC90ZXh0PgogIDx0ZXh0IHg9Ijk2IiB5PSIxMDUiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iMTAiPlV0YXJhPC90ZXh0PgogIDwhLS0gVmVjdG9yIE9QOiA0MCBtaWwsIDYwIGRlZyBhYm92ZSBlYXN0IC0tPgogIDxsaW5lIHgxPSIxMDAiIHkxPSIxNjAiIHgyPSIyNjAiIHkyPSI2MCIgc3Ryb2tlPSIjNThhNmZmIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjE2MCIgcj0iNCIgZmlsbD0iIzU4YTZmZiIvPgogIDxjaXJjbGUgY3g9IjI2MCIgY3k9IjYwIiByPSI0IiBmaWxsPSIjZmZkMTY2Ii8+CiAgPCEtLSBBbmdsZSBhdCBPIC0tPgogIDxwYXRoIGQ9Ik0gMTMwLDE2MCBBIDMwIDMwIDAgMCAwIDEyMCwxNDUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZDE2NiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSIxMzUiIHk9IjE0NSIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMCI+NjDCsDwvdGV4dD4KICA8IS0tIENvbXBhc3MgYXQgUCAtLT4KICA8bGluZSB4MT0iMjEwIiB5MT0iNjAiIHgyPSIzMTAiIHkyPSI2MCIgc3Ryb2tlPSIjM2M1NTcwIiBzdHJva2Utd2lkdGg9IjEiLz4KICA8dGV4dCB4PSIzMTUiIHk9IjY0IiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjEwIj5UaW11cjwvdGV4dD4KICA8IS0tIFZlY3RvciBQUTogNjAgbWlsLCAzMCBkZWcgYmVsb3cgZWFzdCAtLT4KICA8bGluZSB4MT0iMjYwIiB5MT0iNjAiIHgyPSI0NDAiIHkyPSIyMDAiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8Y2lyY2xlIGN4PSI0NDAiIGN5PSIyMDAiIHI9IjQiIGZpbGw9IiMzNGQzOTkiLz4KICA8IS0tIEFuZ2xlIGF0IFAgLS0+CiAgPHBhdGggZD0iTSAyOTAsNjAgQSAzMCAzMCAwIDAgMSAyODUsODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSIyOTUiIHk9IjgwIiBmaWxsPSIjMzRkMzk5IiBmb250LXNpemU9IjEwIj4zMMKwPC90ZXh0PgogIDwhLS0gQW5nbGUgT1BRID0gOTAgZGVnIC0tPgogIDx0ZXh0IHg9IjI0MCIgeT0iOTAiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj7iiKBPUFEgPSA5MMKwPC90ZXh0PgogIDwhLS0gUmVzdWx0YW50IE9RIC0tPgogIDxsaW5lIHgxPSIxMDAiIHkxPSIxNjAiIHgyPSI0NDAiIHkyPSIyMDAiIHN0cm9rZT0iI2Y4NzE3MSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI0Ii8+CiAgPCEtLSBMYWJlbHMgLS0+CiAgPHRleHQgeD0iODUiIHk9IjE3NSIgZmlsbD0iIzU4YTZmZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPlBlbGFidWhhbiBPPC90ZXh0PgogIDx0ZXh0IHg9IjI1MCIgeT0iNDgiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj5UaXRpayBQICg0MCBtaWwpPC90ZXh0PgogIDx0ZXh0IHg9IjQ0NSIgeT0iMjE1IiBmaWxsPSIjMzRkMzk5IiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+VGl0aWsgUSAoNjAgbWlsKTwvdGV4dD4KICA8dGV4dCB4PSIyNjAiIHk9IjE5NSIgZmlsbD0iI2Y4NzE3MSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPkphcmFrIE9RID0gMjDiiJoxMyBtaWw8L3RleHQ+Cjwvc3ZnPg=="
+  },
+  {
+    "id": "MTK-059",
+    "question": "Perhatikan histogram distribusi frekuensi nilai ujian matematika 80 siswa berikut. Manakah pernyataan yang BENAR mengenai data pada histogram tersebut? (Pilih semua jawaban benar)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Modus data berada pada interval kelas 71 - 80."
+      },
+      {
+        "id": "B",
+        "text": "Median data berada pada interval kelas 71 - 80."
+      },
+      {
+        "id": "C",
+        "text": "Kuartil atas (Q3) berada pada interval kelas 81 - 90."
+      },
+      {
+        "id": "D",
+        "text": "Sebanyak 28 siswa memperoleh nilai di atas 80."
+      },
+      {
+        "id": "E",
+        "text": "Persentase siswa yang memperoleh nilai di bawah 71 adalah 30%."
+      }
+    ],
+    "correctAnswer": "ABCDE",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "Frekuensi: 51-60 (8), 61-70 (16), 71-80 (28), 81-90 (20), 91-100 (8). Total N = 80.\nA. Frekuensi tertinggi = 28 pada kelas 71-80 (Benar).\nB. Posisi Median = data ke-40. Frekuensi kumulatif kelas 1-2 = 24. Kelas ke-3 (71-80) memuat data ke-25 s.d. 52, jadi Median di 71-80 (Benar).\nC. Posisi Q3 = data ke-60. Frekuensi kumulatif kelas 1-3 = 52. Kelas ke-4 (81-90) memuat data ke-53 s.d. 72, jadi Q3 di 81-90 (Benar).\nD. Nilai di atas 80 = f(81-90) + f(91-100) = 20 + 8 = 28 siswa (Benar).\nE. Nilai di bawah 71 = 8 + 16 = 24 siswa. Persentase = (24/80) × 100% = 30% (Benar).",
+    "topic": "Statistika Deskriptif - Histogram, Median & Kuartil",
+    "difficulty": "medium",
+    "source": "TKA Matematika Wajib 2025",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjYwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI2MCIgZmlsbD0iIzBkMTQxZCIgcng9IjEyIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyNiIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5ISVNUT0dSQU0gRElTVFJJQlVTSSBGUkVLVUVOU0kgVUpJQU4gKE4gPSA4MCk8L3RleHQ+CiAgPCEtLSBBeGVzIC0tPgogIDxsaW5lIHgxPSI2MCIgeTE9IjIxMCIgeDI9IjUwMCIgeTI9IjIxMCIgc3Ryb2tlPSIjMzM0NjVhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxsaW5lIHgxPSI2MCIgeTE9IjIxMCIgeDI9IjYwIiB5Mj0iNTAiIHN0cm9rZT0iIzMzNDY1YSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8IS0tIFkgbGFiZWxzIC0tPgogIDx0ZXh0IHg9IjUwIiB5PSIyMTQiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iOSIgdGV4dC1hbmNob3I9ImVuZCI+MDwvdGV4dD4KICA8dGV4dCB4PSI1MCIgeT0iMTcwIiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjkiIHRleHQtYW5jaG9yPSJlbmQiPjg8L3RleHQ+CiAgPHRleHQgeD0iNTAiIHk9IjEzMCIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSI5IiB0ZXh0LWFuY2hvcj0iZW5kIj4xNjwvdGV4dD4KICA8dGV4dCB4PSI1MCIgeT0iOTAiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iOSIgdGV4dC1hbmNob3I9ImVuZCI+MjQ8L3RleHQ+CiAgPHRleHQgeD0iNTAiIHk9IjYwIiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjkiIHRleHQtYW5jaG9yPSJlbmQiPjMwPC90ZXh0PgogIDwhLS0gQmFycyAtLT4KICA8IS0tIDUxLTYwOiBmPTgsIGhlaWdodD00MCAtLT4KICA8cmVjdCB4PSI4MCIgeT0iMTcwIiB3aWR0aD0iNzUiIGhlaWdodD0iNDAiIGZpbGw9IiMyMDNhNDMiIHN0cm9rZT0iIzU4YTZmZiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSIxMTciIHk9IjE2MiIgZmlsbD0iIzU4YTZmZiIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+ODwvdGV4dD4KICA8dGV4dCB4PSIxMTciIHk9IjIyNSIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj41MSAtIDYwPC90ZXh0PgogIDwhLS0gNjEtNzA6IGY9MTYsIGhlaWdodD04MCAtLT4KICA8cmVjdCB4PSIxNTUiIHk9IjEzMCIgd2lkdGg9Ijc1IiBoZWlnaHQ9IjgwIiBmaWxsPSIjMjAzYTQzIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iMTkyIiB5PSIxMjIiIGZpbGw9IiM1OGE2ZmYiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjE2PC90ZXh0PgogIDx0ZXh0IHg9IjE5MiIgeT0iMjI1IiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjYxIC0gNzA8L3RleHQ+CiAgPCEtLSA3MS04MDogZj0yOCwgaGVpZ2h0PTE0MCAtLT4KICA8cmVjdCB4PSIyMzAiIHk9IjcwIiB3aWR0aD0iNzUiIGhlaWdodD0iMTQwIiBmaWxsPSIjMWI0ZDNlIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMiIvPgogIDx0ZXh0IHg9IjI2NyIgeT0iNjIiIGZpbGw9IiMzNGQzOTkiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yOCAoTW9kdXMpPC90ZXh0PgogIDx0ZXh0IHg9IjI2NyIgeT0iMjI1IiBmaWxsPSIjMzRkMzk5IiBmb250LXNpemU9IjkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjcxIC0gODA8L3RleHQ+CiAgPCEtLSA4MS05MDogZj0yMCwgaGVpZ2h0PTEwMCAtLT4KICA8cmVjdCB4PSIzMDUiIHk9IjExMCIgd2lkdGg9Ijc1IiBoZWlnaHQ9IjEwMCIgZmlsbD0iIzIwM2E0MyIgc3Ryb2tlPSIjNThhNmZmIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDx0ZXh0IHg9IjM0MiIgeT0iMTAyIiBmaWxsPSIjNThhNmZmIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yMDwvdGV4dD4KICA8dGV4dCB4PSIzNDIiIHk9IjIyNSIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSI5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj44MSAtIDkwPC90ZXh0PgogIDwhLS0gOTEtMTAwOiBmPTgsIGhlaWdodD00MCAtLT4KICA8cmVjdCB4PSIzODAiIHk9IjE3MCIgd2lkdGg9Ijc1IiBoZWlnaHQ9IjQwIiBmaWxsPSIjMjAzYTQzIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNDE3IiB5PSIxNjIiIGZpbGw9IiM1OGE2ZmYiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjg8L3RleHQ+CiAgPHRleHQgeD0iNDE3IiB5PSIyMjUiIGZpbGw9IiM5M2EyYjgiIGZvbnQtc2l6ZT0iOSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+OTEgLSAxMDA8L3RleHQ+CiAgPHRleHQgeD0iMjcwIiB5PSIyNDgiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlRvdGFsIERhdGEgTiA9IDgwIHwgTWVkaWFuICZhbXA7IE1vZHVzIEtlbGFzIDcxLTgwPC90ZXh0Pgo8L3N2Zz4="
+  },
+  {
+    "id": "MTK-060",
+    "question": "Dalam sebuah kotak terdapat 5 bola merah, 4 bola biru, dan 3 bola hijau (total 12 bola). Diambil 2 bola satu per satu secara acak tanpa pengembalian. Tentukan Benar atau Salah untuk setiap pernyataan peluang berikut!",
+    "type": "category_choice",
+    "statements": [
+      {
+        "id": 0,
+        "text": "Peluang terambilnya kedua bola berwarna merah adalah 5/33.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 1,
+        "text": "Peluang terambilnya bola pertama biru dan bola kedua hijau adalah 1/11.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 2,
+        "text": "Peluang terambilnya kedua bola berwarna berbeda adalah 47/66.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "correctAnswer": "Benar | Benar | Benar",
+    "explanation": "1. P(M1 dan M2) = (5/12) × (4/11) = 20/132 = 5/33 (Benar).\n2. P(B1 dan H2) = (4/12) × (3/11) = 12/132 = 1/11 (Benar).\n3. P(warna sama) = P(MM) + P(BB) + P(HH) = (20 + 12 + 6)/132 = 38/132 = 19/66.\nP(warna berbeda) = 1 - 19/66 = 47/66 (Benar).",
+    "topic": "Peluang Bersyarat & Kaidah Pencacahan",
+    "difficulty": "medium",
+    "source": "TKA Matematika Wajib 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-061",
+    "question": "Diketahui matriks A = [[2, -1], [3, 4]] dan matriks B = [[1, 2], [-1, 3]]. Jika matriks X berordo 2×2 memenuhi persamaan AX = B + Aᵀ, maka nilai determinan matriks X adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "29/11"
+      },
+      {
+        "id": "B",
+        "text": "31/11"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "35/11"
+      },
+      {
+        "id": "E",
+        "text": "4"
+      }
+    ],
+    "correctAnswer": "B",
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "det(A) = 2(4) - (-1)(3) = 8 + 3 = 11.\nAᵀ = [[2, 3], [-1, 4]].\nB + Aᵀ = [[1+2, 2+3], [-1-1, 3+4]] = [[3, 5], [-2, 7]].\ndet(B + Aᵀ) = 3(7) - 5(-2) = 21 + 10 = 31.\nDari persamaan AX = B + Aᵀ, gunakan sifat determinan:\ndet(A) · det(X) = det(B + Aᵀ)\n11 · det(X) = 31 ⟹ det(X) = 31/11.",
+    "topic": "Matriks - Determinan & Persamaan Matriks",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-062",
+    "question": "Diberikan matriks M berordo 3×3 sebagai berikut: M = [[2, 1, -1], [3, 0, 2], [1, -2, 4]]. Manakah pernyataan berikut yang BENAR terkait matriks M? (Pilih semua jawaban benar)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Determinan matriks M bernilai 4."
+      },
+      {
+        "id": "B",
+        "text": "Matriks M merupakan matriks non-singular."
+      },
+      {
+        "id": "C",
+        "text": "Minor entri baris ke-2 kolom ke-2 adalah 9."
+      },
+      {
+        "id": "D",
+        "text": "Trace (jumlah elemen diagonal utama) matriks M adalah 6."
+      },
+      {
+        "id": "E",
+        "text": "Matriks M tidak memiliki invers."
+      }
+    ],
+    "correctAnswer": "ABCD",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Hitung determinan dengan aturan Sarrus:\ndet(M) = [2(0)(4) + 1(2)(1) + (-1)(3)(-2)] - [(-1)(0)(1) + 2(2)(-2) + 1(3)(4)]\n= [0 + 2 + 6] - [0 - 8 + 12] = 8 - 4 = 4 (A benar).\nKarena det(M) = 4 ≠ 0, matriks M non-singular dan memiliki invers (B benar, E salah).\nMinor M₂₂ = det([[2, -1], [1, 4]]) = 2(4) - (-1)(1) = 8 + 1 = 9 (C benar).\nTrace = 2 + 0 + 4 = 6 (D benar).",
+    "topic": "Matriks Ordo 3x3 - Determinan Sarrus & Minor",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-063",
+    "question": "Suku banyak P(x) berderajat 3 jika dibagi (x² - x - 2) bersisa (3x + 1), dan jika dibagi (x² + 2x - 3) bersisa (2x - 4). Nilai sisa pembagian P(x) oleh (x - 2) adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "6"
+      },
+      {
+        "id": "C",
+        "text": "7"
+      },
+      {
+        "id": "D",
+        "text": "8"
+      },
+      {
+        "id": "E",
+        "text": "9"
+      }
+    ],
+    "correctAnswer": "C",
+    "correctAnswers": [
+      "C"
+    ],
+    "explanation": "Berdasarkan Teorema Sisa:\nP(x) = (x² - x - 2)·H₁(x) + (3x + 1) = (x - 2)(x + 1)·H₁(x) + (3x + 1).\nSisa pembagian P(x) oleh (x - 2) adalah nilai P(2).\nSubstitusi x = 2 ke persamaan sisa:\nP(2) = (2 - 2)(2 + 1)·H₁(2) + (3(2) + 1) = 0 + 6 + 1 = 7.",
+    "topic": "Polinomial - Teorema Sisa Pembagian",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-064",
+    "question": "Persamaan polinomial x⁴ - 4x³ - 7x² + 22x + 24 = 0 memiliki akar-akar x₁, x₂, x₃, x₄. Tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+    "type": "category_choice",
+    "statements": [
+      {
+        "id": 0,
+        "text": "Jumlah semua akar-akarnya (x₁ + x₂ + x₃ + x₄) adalah 4.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 1,
+        "text": "Hasil kali semua akar-akarnya (x₁ · x₂ · x₃ · x₄) adalah 24.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 2,
+        "text": "Salah satu akar rasional dari persamaan tersebut adalah x = 3.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "correctAnswer": "Benar | Benar | Benar",
+    "explanation": "Persamaan: x⁴ - 4x³ - 7x² + 22x + 24 = 0.\n1. Rumus Vieta: x₁ + x₂ + x₃ + x₄ = -b/a = -(-4)/1 = 4 (Benar).\n2. Rumus Vieta: x₁ · x₂ · x₃ · x₄ = e/a = 24/1 = 24 (Benar).\n3. Substitusi x = 3: 3⁴ - 4(3)³ - 7(3)² + 22(3) + 24 = 81 - 108 - 63 + 66 + 24 = 0 (Benar).",
+    "topic": "Polinomial Derajat 4 - Teorema Vieta & Akar Rasional",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-065",
+    "question": "Diberikan fungsi rasional f(x) = (3x² - 5x - 2)/(x² - 4). Manakah pernyataan berikut yang BENAR mengenai grafik fungsi f(x)? (Pilih semua jawaban benar)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Garis y = 3 adalah asimtot datar."
+      },
+      {
+        "id": "B",
+        "text": "Garis x = -2 adalah asimtot tegak."
+      },
+      {
+        "id": "C",
+        "text": "Grafik memiliki titik lubang (removable discontinuity) pada koordinat (2; 1,75)."
+      },
+      {
+        "id": "D",
+        "text": "Garis x = 2 adalah asimtot tegak."
+      },
+      {
+        "id": "E",
+        "text": "Titik potong grafik dengan sumbu Y adalah (0; 0,5)."
+      }
+    ],
+    "correctAnswer": "ABCE",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "explanation": "Faktorkan pembilang dan penyebut:\n3x² - 5x - 2 = (3x + 1)(x - 2).\nx² - 4 = (x + 2)(x - 2).\nUntuk x ≠ 2: f(x) = (3x + 1)/(x + 2).\nA. Asimtot datar: lim(x→∞) f(x) = 3/1 = 3 (Benar).\nB. Asimtot tegak pembuat nol penyebut tersisa: x + 2 = 0 ⟹ x = -2 (Benar).\nC. Faktor (x - 2) tereliminasi, sehingga x = 2 adalah lubang diskontinuitas: y = (3(2)+1)/(2+2) = 7/4 = 1,75 ⟹ (2; 1,75) (Benar).\nD. x = 2 adalah lubang, bukan asimtot tegak (Salah).\nE. Titik potong sumbu Y: f(0) = (0 - 0 - 2)/(0 - 4) = -2/-4 = 0,5 ⟹ (0; 0,5) (Benar).",
+    "topic": "Fungsi Rasional - Asimtot Datar, Tegak & Diskontinuitas",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjYwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI2MCIgZmlsbD0iIzBkMTQxZCIgcng9IjEyIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyNCIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5HUkFGSUsgRlVOR1NJIFJBU0lPTkFMIGYoeCkgPSAoM3jCsiAtIDV4IC0gMikgLyAoeMKyIC0gNCk8L3RleHQ+CiAgPCEtLSBBeGVzOiBDZW50ZXIgYXQgKDIyMCwgMTQwKSAtLT4KICA8bGluZSB4MT0iNDAiIHkxPSIxNDAiIHgyPSI0ODAiIHkyPSIxNDAiIHN0cm9rZT0iIzNjNTU3MCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8bGluZSB4MT0iMjIwIiB5MT0iMzUiIHgyPSIyMjAiIHkyPSIyNDUiIHN0cm9rZT0iIzNjNTU3MCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8dGV4dCB4PSI0ODAiIHk9IjE1NSIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSIxMCI+WDwvdGV4dD4KICA8dGV4dCB4PSIyMjUiIHk9IjQ1IiBmaWxsPSIjOTNhMmI4IiBmb250LXNpemU9IjEwIj5ZPC90ZXh0PgogIDwhLS0gQXN5bXB0b3RlIHkgPSAzICgzIHVuaXRzIGFib3ZlIHgtYXhpcyAtPiB5ID0gMTQwIC0gMyoxOCA9IDg2KSAtLT4KICA8bGluZSB4MT0iNDAiIHkxPSI4NiIgeDI9IjQ4MCIgeTI9Ijg2IiBzdHJva2U9IiNmODcxNzEiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSI0Ii8+CiAgPHRleHQgeD0iNDg1IiB5PSI5MCIgZmlsbD0iI2Y4NzE3MSIgZm9udC1zaXplPSIxMCI+eSA9IDM8L3RleHQ+CiAgPCEtLSBBc3ltcHRvdGUgeCA9IC0yICgyIHVuaXRzIGxlZnQgb2Ygb3JpZ2luIC0+IHggPSAyMjAgLSAyKjMwID0gMTYwKSAtLT4KICA8bGluZSB4MT0iMTYwIiB5MT0iMzUiIHgyPSIxNjAiIHkyPSIyNDUiIHN0cm9rZT0iI2Y4NzE3MSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjQiLz4KICA8dGV4dCB4PSIxNTUiIHk9IjI0MCIgZmlsbD0iI2Y4NzE3MSIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9ImVuZCI+eCA9IC0yPC90ZXh0PgogIDwhLS0gSHlwZXJib2xhIGJyYW5jaGVzIGYoeCkgPSAoM3grMSkvKHgrMikgPSAzIC0gNS8oeCsyKSAtLT4KICA8IS0tIExlZnQgYnJhbmNoOiB4IDwgLTIgLS0+CiAgPHBhdGggZD0iTSA2MCw3OCBRIDEyMCw3MCAxNTAsNDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU4YTZmZiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8IS0tIFJpZ2h0IGJyYW5jaDogeCA+IC0yIC0tPgogIDxwYXRoIGQ9Ik0gMTcwLDI0MCBRIDE4NSwxNTAgMjgwLDEwNSBUIDQ2MCw5MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNThhNmZmIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDwhLS0gUmVtb3ZhYmxlIEhvbGUgYXQgeCA9IDIgKHggPSAyMjAgKyAyKjMwID0gMjgwLCB5ID0gMTQwIC0gMS43NSoxOCA9IDEwOC41KSAtLT4KICA8Y2lyY2xlIGN4PSIyODAiIGN5PSIxMDguNSIgcj0iNCIgZmlsbD0iIzBkMTQxZCIgc3Ryb2tlPSIjZmZkMTY2IiBzdHJva2Utd2lkdGg9IjIiLz4KICA8dGV4dCB4PSIyOTAiIHk9IjExOCIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMCI+THViYW5nICgyOyAxLDc1KTwvdGV4dD4KICA8IS0tIExlZ2VuZCAtLT4KICA8dGV4dCB4PSIzNTAiIHk9IjU1IiBmaWxsPSIjZjg3MTcxIiBmb250LXNpemU9IjEwIj4tIC0gQXNpbXRvdCBEYXRhciB5ID0gMzwvdGV4dD4KICA8dGV4dCB4PSIzNTAiIHk9IjcwIiBmaWxsPSIjZjg3MTcxIiBmb250LXNpemU9IjEwIj4tIC0gQXNpbXRvdCBUZWdhayB4ID0gLTI8L3RleHQ+Cjwvc3ZnPg=="
+  },
+  {
+    "id": "MTK-066",
+    "question": "Diketahui vektor u = 2i - j + 2k dan vektor v = i + 2j - 2k. Nilai cosinus sudut antara vektor u dan vektor v adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "-4/9"
+      },
+      {
+        "id": "B",
+        "text": "-2/9"
+      },
+      {
+        "id": "C",
+        "text": "1/9"
+      },
+      {
+        "id": "D",
+        "text": "2/9"
+      },
+      {
+        "id": "E",
+        "text": "4/9"
+      }
+    ],
+    "correctAnswer": "A",
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Dot product u · v = (2)(1) + (-1)(2) + (2)(-2) = 2 - 2 - 4 = -4.\nPanjang vektor |u| = √(2² + (-1)² + 2²) = √(4 + 1 + 4) = √9 = 3.\nPanjang vektor |v| = √(1² + 2² + (-2)²) = √(1 + 4 + 4) = √9 = 3.\ncos θ = (u · v) / (|u| · |v|) = -4 / (3 × 3) = -4/9.",
+    "topic": "Vektor R³ - Perkalian Skalar & Sudut Antar Vektor",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-067",
+    "question": "Diketahui vektor a = 3i - 2j + 4k dan b = -i + 2j + 2k. Manakah pernyataan berikut yang BENAR? (Pilih semua jawaban benar)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Panjang proyeksi ortogonal vektor a pada b adalah 1/3 satuan panjang."
+      },
+      {
+        "id": "B",
+        "text": "Nilai perkalian skalar a · b adalah 1."
+      },
+      {
+        "id": "C",
+        "text": "Vektor proyeksi ortogonal a pada b adalah (-1/9 i + 2/9 j + 2/9 k)."
+      },
+      {
+        "id": "D",
+        "text": "Sudut antara vektor a dan b merupakan sudut lancip."
+      },
+      {
+        "id": "E",
+        "text": "Panjang vektor b adalah 3 satuan panjang."
+      }
+    ],
+    "correctAnswer": "ABCDE",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "Perkalian skalar: a · b = 3(-1) + (-2)(2) + 4(2) = -3 - 4 + 8 = 1 (B benar).\nPanjang b: |b| = √((-1)² + 2² + 2²) = √(1 + 4 + 4) = 3 (E benar).\nPanjang proyeksi skalar a pada b: |c| = (a · b)/|b| = 1/3 (A benar).\nVektor proyeksi ortogonal: c = ((a · b)/|b|²) b = (1/9)(-i + 2j + 2k) = -1/9 i + 2/9 j + 2/9 k (C benar).\nKarena a · b = 1 > 0, maka cos θ > 0, sudut lancip (D benar).",
+    "topic": "Vektor R³ - Proyeksi Ortogonal Skalar & Vektor",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjQwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI0MCIgZmlsbD0iIzBkMTQxZCIgcng9IjEyIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyNSIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5QUk9ZRUtTSSBWRUtUT1IgT1JUT0dPTkFMIGEgUEFEQSBiPC90ZXh0PgogIDwhLS0gT3JpZ2luIE89KDgwLCAxODApIC0tPgogIDxjaXJjbGUgY3g9IjgwIiBjeT0iMTgwIiByPSI0IiBmaWxsPSIjZmZmIi8+CiAgPHRleHQgeD0iNzAiIHk9IjE5NSIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIxMSI+TzwvdGV4dD4KICA8IS0tIFZlY3RvciBiIGFsb25nIGxpbmU6IE8oODAsIDE4MCkgdG8gQig0NDAsIDE4MCkgLS0+CiAgPGxpbmUgeDE9IjgwIiB5MT0iMTgwIiB4Mj0iNDQwIiB5Mj0iMTgwIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPgogIDxwb2x5Z29uIHBvaW50cz0iNDQwLDE4MCA0MzAsMTc1IDQzMCwxODUiIGZpbGw9IiMzNGQzOTkiLz4KICA8dGV4dCB4PSI0NDUiIHk9IjE4NSIgZmlsbD0iIzM0ZDM5OSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPlZla3RvciBiPC90ZXh0PgogIDwhLS0gVmVjdG9yIGE6IE8oODAsIDE4MCkgdG8gQSgyNDAsIDcwKSAtLT4KICA8bGluZSB4MT0iODAiIHkxPSIxODAiIHgyPSIyNDAiIHkyPSI3MCIgc3Ryb2tlPSIjNThhNmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KICA8cG9seWdvbiBwb2ludHM9IjI0MCw3MCAyMzAsNzYgMjM2LDg0IiBmaWxsPSIjNThhNmZmIi8+CiAgPHRleHQgeD0iMjQ1IiB5PSI3MCIgZmlsbD0iIzU4YTZmZiIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPlZla3RvciBhPC90ZXh0PgogIDwhLS0gUHJvamVjdGlvbiBwZXJwZW5kaWN1bGFyIGZyb20gQSB0byBsaW5lIG9mIGI6ICgyNDAsIDcwKSBkb3duIHRvIEMoMjQwLCAxODApIC0tPgogIDxsaW5lIHgxPSIyNDAiIHkxPSI3MCIgeDI9IjI0MCIgeTI9IjE4MCIgc3Ryb2tlPSIjZjg3MTcxIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCIvPgogIDxyZWN0IHg9IjIyOCIgeT0iMTY4IiB3aWR0aD0iMTIiIGhlaWdodD0iMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y4NzE3MSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8IS0tIFZlY3RvciBQcm9qZWN0aW9uIGM6IE8oODAsIDE4MCkgdG8gQygyNDAsIDE4MCkgLS0+CiAgPGxpbmUgeDE9IjgwIiB5MT0iMTgwIiB4Mj0iMjQwIiB5Mj0iMTgwIiBzdHJva2U9IiNmZmQxNjYiIHN0cm9rZS13aWR0aD0iNCIvPgogIDxwb2x5Z29uIHBvaW50cz0iMjQwLDE4MCAyMzAsMTc1IDIzMCwxODUiIGZpbGw9IiNmZmQxNjYiLz4KICA8dGV4dCB4PSIxNjAiIHk9IjIwMiIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlByb3lla3NpIGMgPSBjX3ZlYzwvdGV4dD4KICA8dGV4dCB4PSIxNjAiIHk9IjEyNSIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSIxMCI+U3VkdXQgzrg8L3RleHQ+Cjwvc3ZnPg=="
+  },
+  {
+    "id": "MTK-068",
+    "question": "Persamaan lingkaran yang berpusat di titik P(2, -1) dan menyinggung garis lurus 3x - 4y + 5 = 0 adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "x² + y² - 4x + 2y - 4 = 0"
+      },
+      {
+        "id": "B",
+        "text": "x² + y² - 4x + 2y + 4 = 0"
+      },
+      {
+        "id": "C",
+        "text": "x² + y² + 4x - 2y - 4 = 0"
+      },
+      {
+        "id": "D",
+        "text": "x² + y² - 2x + 4y - 4 = 0"
+      },
+      {
+        "id": "E",
+        "text": "x² + y² - 4x - 2y - 9 = 0"
+      }
+    ],
+    "correctAnswer": "A",
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Jarak titik pusat P(x₁, y₁) = (2, -1) ke garis Ax + By + C = 0 adalah jari-jari lingkaran r:\nr = |Ax₁ + By₁ + C| / √(A² + B²)\nr = |3(2) - 4(-1) + 5| / √(3² + (-4)²)\nr = |6 + 4 + 5| / 5 = 15/5 = 3.\nPersamaan lingkaran dengan pusat (2, -1) dan r = 3:\n(x - 2)² + (y + 1)² = 3²\nx² - 4x + 4 + y² + 2y + 1 = 9\nx² + y² - 4x + 2y - 4 = 0.",
+    "topic": "Persamaan Lingkaran - Pusat (a, b) & Garis Singgung",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjYwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI2MCIgZmlsbD0iIzBkMTQxZCIgcng9IjEyIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyNCIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5MSU5HS0FSQU4gUFVTQVQgUCgyLCAtMSkgJmFtcDsgR0FSSVMgU0lOR0dVTkcgM3ggLSA0eSArIDUgPSAwPC90ZXh0PgogIDwhLS0gQ2VudGVyIFA9KDIwMCwgMTIwKSwgUmFkaXVzIHI9NjBweCAocmVwcmVzZW50aW5nIHI9MykgLS0+CiAgPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTIwIiByPSI2MCIgZmlsbD0icmdiYSg4OCwxNjYsMjU1LDAuMDgpIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTIwIiByPSI0IiBmaWxsPSIjZmZkMTY2Ii8+CiAgPHRleHQgeD0iMjEwIiB5PSIxMTUiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj5QKDIsIC0xKTwvdGV4dD4KICA8IS0tIFRhbmdlbnQgbGluZSBzbG9wZSA9IDMvNC4gUGVycGVuZGljdWxhciByYWRpdXMgc2xvcGUgPSAtNC8zIC0tPgogIDwhLS0gVGFuZ2VudCBwb2ludCBUID0gUCArIHIqKDMvNSwgLTQvNSkgLT4gKDIwMCArIDM2LCAxMjAgLSA0OCkgPSAoMjM2LCA3MikgLS0+CiAgPGxpbmUgeDE9IjgwIiB5MT0iMjEwIiB4Mj0iMzgwIiB5Mj0iLTE1IiBzdHJva2U9IiNmODcxNzEiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgPHRleHQgeD0iMzUwIiB5PSI0NSIgZmlsbD0iI2Y4NzE3MSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjN4IC0gNHkgKyA1ID0gMDwvdGV4dD4KICA8IS0tIFJhZGl1cyBmcm9tIFAgdG8gdGFuZ2VudCBwb2ludCAtLT4KICA8bGluZSB4MT0iMjAwIiB5MT0iMTIwIiB4Mj0iMjM2IiB5Mj0iNzIiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGNpcmNsZSBjeD0iMjM2IiBjeT0iNzIiIHI9IjQiIGZpbGw9IiNmODcxNzEiLz4KICA8dGV4dCB4PSIxODUiIHk9Ijg1IiBmaWxsPSIjMzRkMzk5IiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+ciA9IDM8L3RleHQ+CiAgPCEtLSBSaWdodCBhbmdsZSBib3ggYXQgKDIzNiwgNzIpIC0tPgogIDxwYXRoIGQ9Ik0gMjMwLDgwIEwgMjM4LDg2IEwgMjQ0LDc4IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmQxNjYiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPHRleHQgeD0iNDAiIHk9IjI0MCIgZmlsbD0iIzkzYTJiOCIgZm9udC1zaXplPSIxMCI+SmFyaS1qYXJpIHIgdGVnYWsgbHVydXMgZ2FyaXMgc2luZ2d1bmc6IHIgPSB8MygyKSAtIDQoLTEpICsgNXwgLyA1ID0gMzwvdGV4dD4KPC9zdmc+"
+  },
+  {
+    "id": "MTK-069",
+    "question": "Diberikan persamaan lingkaran x² + y² = 25. Dari titik T(7, 1) di luar lingkaran ditarik dua garis singgung yang menyentuh lingkaran di titik A dan titik B. Manakah pernyataan berikut yang BENAR? (Pilih semua jawaban benar)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Panjang segmen garis singgung TA adalah 5 satuan panjang."
+      },
+      {
+        "id": "B",
+        "text": "Persamaan garis polar (tali busur singgung AB) adalah 7x + y = 25."
+      },
+      {
+        "id": "C",
+        "text": "Luas layang-layang garis singgung OATB adalah 25 satuan luas."
+      },
+      {
+        "id": "D",
+        "text": "Koordinat titik singgung lingkaran adalah (3, 4) dan (4, -3)."
+      },
+      {
+        "id": "E",
+        "text": "Jarak titik T ke pusat lingkaran O adalah 5√2 satuan panjang."
+      }
+    ],
+    "correctAnswer": "ABCDE",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "Jari-jari r = 5. Pusat O(0, 0). Titik T(7, 1).\nE. Jarak OT = √(7² + 1²) = √50 = 5√2 (Benar).\nA. Panjang garis singgung TA = √(OT² - r²) = √(50 - 25) = √25 = 5 (Benar).\nB. Garis polar dari T(x₁, y₁) terhadap x² + y² = r² adalah x₁x + y₁y = r² ⟹ 7x + y = 25 (Benar).\nC. Luas layang-layang OATB = 2 × (1/2 × r × TA) = r × TA = 5 × 5 = 25 (Benar).\nD. Substitusi y = 25 - 7x ke x² + y² = 25:\nx² + (25 - 7x)² = 25 ⟹ 50x² - 350x + 600 = 0 ⟹ x² - 7x + 12 = 0 ⟹ (x - 3)(x - 4) = 0.\nUntuk x = 3, y = 4 ⟹ (3, 4). Untuk x = 4, y = -3 ⟹ (4, -3) (Benar).",
+    "topic": "Lingkaran - Garis Singgung Titik Luar & Tali Busur",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-070",
+    "question": "Dua lingkaran L₁ dan L₂ masing-masing memiliki jari-jari R = 11 cm dan r = 3 cm. Jika jarak kedua pusat lingkaran adalah 17 cm, tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+    "type": "category_choice",
+    "statements": [
+      {
+        "id": 0,
+        "text": "Panjang garis singgung persekutuan luar kedua lingkaran adalah 15 cm.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 1,
+        "text": "Panjang garis singgung persekutuan dalam kedua lingkaran adalah √93 cm.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 2,
+        "text": "Kedua lingkaran tersebut saling berpotongan di dua titik.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "correctAnswer": "Benar | Benar | Salah",
+    "explanation": "1. Garis singgung persekutuan luar = √(d² - (R - r)²) = √(17² - (11 - 3)²) = √(289 - 64) = √225 = 15 cm (Benar).\n2. Garis singgung persekutuan dalam = √(d² - (R + r)²) = √(17² - (11 + 3)²) = √(289 - 196) = √93 cm (Benar).\n3. Jarak pusat d = 17 cm, sedangkan R + r = 14 cm. Karena d > R + r, kedua lingkaran saling lepas di luar (tidak berpotongan) (Salah).",
+    "topic": "Geometri Lingkaran - Garis Singgung Persekutuan Luar & Dalam",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjQwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI0MCIgZmlsbD0iIzBkMTQxZCIgcng9IjEyIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyNCIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5HQVJJUyBTSU5HR1VORyBQRVJTRUtVVFVBTiBEVUEgTElOR0tBUkFOIChSID0gMTEsIHIgPSAzLCBkID0gMTcpPC90ZXh0PgogIDwhLS0gQ2lyY2xlIDE6IFAxPSgxNDAsIDEzMCksIFI9NjZweCAtLT4KICA8Y2lyY2xlIGN4PSIxNDAiIGN5PSIxMzAiIHI9IjY2IiBmaWxsPSJyZ2JhKDg4LDE2NiwyNTUsMC4wOCkiIHN0cm9rZT0iIzU4YTZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPGNpcmNsZSBjeD0iMTQwIiBjeT0iMTMwIiByPSIzIiBmaWxsPSIjZmZmIi8+CiAgPHRleHQgeD0iMTQwIiB5PSIxNDUiIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlAxIChSPTExKTwvdGV4dD4KICA8IS0tIENpcmNsZSAyOiBQMj0oMzkwLCAxMzApLCByPTE4cHggLS0+CiAgPGNpcmNsZSBjeD0iMzkwIiBjeT0iMTMwIiByPSIxOCIgZmlsbD0icmdiYSg4OCwxNjYsMjU1LDAuMDgpIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMiIvPgogIDxjaXJjbGUgY3g9IjM5MCIgY3k9IjEzMCIgcj0iMyIgZmlsbD0iI2ZmZiIvPgogIDx0ZXh0IHg9IjM5MCIgeT0iMTYwIiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5QMiAocj0zKTwvdGV4dD4KICA8IS0tIENlbnRlciBsaW5lIGQ9MTcgLS0+CiAgPGxpbmUgeDE9IjE0MCIgeTE9IjEzMCIgeDI9IjM5MCIgeTI9IjEzMCIgc3Ryb2tlPSIjM2M1NTcwIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNCIvPgogIDx0ZXh0IHg9IjI2NSIgeT0iMTI1IiBmaWxsPSIjZmZkMTY2IiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5KYXJhayBwdXNhdCA9IDE3IGNtPC90ZXh0PgogIDwhLS0gRXh0ZXJuYWwgdGFuZ2VudCBsaW5lICh0b3ApIC0tPgogIDxsaW5lIHgxPSIxMjAiIHkxPSI2NSIgeDI9IjQyMCIgeTI9IjExNCIgc3Ryb2tlPSIjZjg3MTcxIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogIDx0ZXh0IHg9IjI4MCIgeT0iNzgiIGZpbGw9IiNmODcxNzEiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj5HYXJpcyBTaW5nZ3VuZyBMdWFyID0gMTUgY208L3RleHQ+CiAgPCEtLSBJbnRlcm5hbCB0YW5nZW50IGxpbmUgKGNyb3NzKSAtLT4KICA8bGluZSB4MT0iMTAwIiB5MT0iMTc1IiB4Mj0iNDEwIiB5Mj0iMTEwIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iMyIvPgogIDx0ZXh0IHg9IjI4MCIgeT0iMTgwIiBmaWxsPSIjMzRkMzk5IiBmb250LXNpemU9IjEwIj5HYXJpcyBTaW5nZ3VuZyBEYWxhbSA9IOKImjkzIGNtPC90ZXh0Pgo8L3N2Zz4="
+  },
+  {
+    "id": "MTK-071",
+    "question": "Titik P(4, -2) ditransformasikan oleh matriks M₁ = [[0, -1], [1, 0]] (rotasi 90° berlawanan arah jarum jam terhadap titik asal) kemudian dilanjutkan oleh transformasi matriks M₂ = [[2, 1], [-1, 3]]. Bayangan akhir titik P adalah ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "(8, 10)"
+      },
+      {
+        "id": "B",
+        "text": "(6, 8)"
+      },
+      {
+        "id": "C",
+        "text": "(4, 12)"
+      },
+      {
+        "id": "D",
+        "text": "(-8, 10)"
+      },
+      {
+        "id": "E",
+        "text": "(10, 8)"
+      }
+    ],
+    "correctAnswer": "A",
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Matriks komposisi M = M₂ × M₁:\nM = [[2, 1], [-1, 3]] × [[0, -1], [1, 0]]\nM = [[2(0)+1(1), 2(-1)+1(0)], [-1(0)+3(1), -1(-1)+3(0)]] = [[1, -2], [3, 1]].\nKoordinat bayangan P':\n[x'; y'] = [[1, -2], [3, 1]] [4; -2] = [1(4) + (-2)(-2); 3(4) + 1(-2)] = [4 + 4; 12 - 2] = [8; 10].\nJadi, bayangan akhir adalah P'(8, 10).",
+    "topic": "Transformasi Geometri - Komposisi Matriks",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-072",
+    "question": "Segitiga KLM memiliki titik sudut K(1, 1), L(5, 1), dan M(3, 4). Segitiga tersebut didilatasi dengan pusat O(0, 0) dan faktor skala k = -3. Manakah pernyataan berikut yang BENAR? (Pilih semua jawaban benar)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "Luas bayangan segitiga K'L'M' adalah 54 satuan luas."
+      },
+      {
+        "id": "B",
+        "text": "Koordinat bayangan titik M adalah M'(-9, -12)."
+      },
+      {
+        "id": "C",
+        "text": "Luas awal segitiga KLM adalah 6 satuan luas."
+      },
+      {
+        "id": "D",
+        "text": "Bayangan segitiga terletak berlawanan arah terhadap pusat dilatasi."
+      },
+      {
+        "id": "E",
+        "text": "Panjang alas bayangan K'L' adalah 12 satuan panjang."
+      }
+    ],
+    "correctAnswer": "ABCDE",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "C. Luas awal segitiga KLM: alas KL = 5 - 1 = 4 satuan, tinggi = 4 - 1 = 3 satuan. Luas = (1/2) × 4 × 3 = 6 satuan luas (Benar).\nA. Luas bayangan setelah dilatasi faktor k = -3 adalah |k|² × Luas awal = (-3)² × 6 = 9 × 6 = 54 satuan luas (Benar).\nB. Bayangan titik M(3, 4) adalah M'(k·x, k·y) = (-3·3, -3·4) = M'(-9, -12) (Benar).\nD. Karena k = -3 negatif, posisi bayangan terbalik dan berada pada arah berlawanan terhadap titik pusat (Benar).\nE. Panjang alas bayangan = |k| × panjang alas awal = 3 × 4 = 12 satuan panjang (Benar).",
+    "topic": "Transformasi Geometri - Dilatasi Skala Negatif & Luas",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-073",
+    "question": "Tentukan nilai dari limit fungsi aljabar berikut menggunakan penyelesaian rasionalisasi standar: lim(x→4) (x - 4) / (√(5x + 5) - 5) = ....",
+    "type": "single_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "5/2"
+      },
+      {
+        "id": "D",
+        "text": "5"
+      },
+      {
+        "id": "E",
+        "text": "10"
+      }
+    ],
+    "correctAnswer": "B",
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Kalikan pembilang dan penyebut dengan bentuk sekawan (√(5x + 5) + 5):\n= lim(x→4) [(x - 4)(√(5x + 5) + 5)] / [(5x + 5) - 25]\n= lim(x→4) [(x - 4)(√(5x + 5) + 5)] / [5x - 20]\n= lim(x→4) [(x - 4)(√(5x + 5) + 5)] / [5(x - 4)]\nCoret faktor (x - 4):\n= lim(x→4) [√(5x + 5) + 5] / 5\nSubstitusi x = 4:\n= [√(5(4) + 5) + 5] / 5 = [√25 + 5] / 5 = (5 + 5) / 5 = 10 / 5 = 2.",
+    "topic": "Kalkulus Limit Aljabar - Rasionalisasi Bentuk Akar Standar",
+    "difficulty": "medium",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-074",
+    "question": "Tentukan manakah pernyataan nilai limit fungsi trigonometri berikut yang BENAR menggunakan sifat dasar trigonometri! (Pilih semua jawaban benar)",
+    "type": "complex_choice",
+    "options": [
+      {
+        "id": "A",
+        "text": "lim(x→0) [sin(4x) / tan(2x)] = 2"
+      },
+      {
+        "id": "B",
+        "text": "lim(x→0) [(1 - cos(4x)) / (x · sin(2x))] = 4"
+      },
+      {
+        "id": "C",
+        "text": "lim(x→0) [tan(3x) / (2x)] = 3/2"
+      },
+      {
+        "id": "D",
+        "text": "lim(x→0) [sin²(3x) / (x · tan(2x))] = 9/2"
+      },
+      {
+        "id": "E",
+        "text": "lim(x→0) [(cos(x) - 1) / x²] = 1/2"
+      }
+    ],
+    "correctAnswer": "ABCD",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "A. lim [sin(4x) / tan(2x)] = 4/2 = 2 (Benar).\nB. Gunakan identitas 1 - cos(4x) = 2 sin²(2x):\nlim [2 sin²(2x) / (x · sin(2x))] = lim [2 sin(2x) / x] = 2 × 2 = 4 (Benar).\nC. lim [tan(3x) / 2x] = 3/2 (Benar).\nD. lim [sin(3x) · sin(3x) / (x · tan(2x))] = (3) · (3/2) = 9/2 (Benar).\nE. 1 - cos(x) = 2 sin²(x/2) ⟹ cos(x) - 1 = -2 sin²(x/2).\nlim [(cos(x) - 1) / x²] = -2(1/2)² = -2/4 = -1/2, bukan +1/2 (Salah).",
+    "topic": "Kalkulus Limit Trigonometri - Bentuk Standar Tanpa L'Hopital",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": ""
+  },
+  {
+    "id": "MTK-075",
+    "question": "Selembar karton berbentuk persegi panjang dengan ukuran 24 cm × 15 cm akan dibuat sebuah kotak terbuka tanpa tutup dengan cara memotong persegi identik bersisi x cm pada keempat sudutnya lalu melipat sisi-sisinya ke atas. Tentukan Benar atau Salah untuk setiap pernyataan berikut!",
+    "type": "category_choice",
+    "statements": [
+      {
+        "id": 0,
+        "text": "Kotak akan memiliki volume maksimum jika panjang sisi potongan sudut x = 3 cm.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 1,
+        "text": "Volume maksimum kotak yang dapat dibuat adalah 486 cm³.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": 2,
+        "text": "Luas alas kotak saat volume maksimum tercapai adalah 162 cm².",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "correctAnswer": "Benar | Benar | Benar",
+    "explanation": "Panjang kotak = 24 - 2x, lebar = 15 - 2x, tinggi = x.\nFungsi Volume V(x) = x(24 - 2x)(15 - 2x) = x(360 - 78x + 4x²) = 4x³ - 78x² + 360x.\nTurunan pertama V'(x) = 12x² - 156x + 360 = 0.\nBagi kedua ruas dengan 12: x² - 13x + 30 = 0 ⟹ (x - 3)(x - 10) = 0.\nKarena lebar karton 15 cm, nilai x harus memenuhi 0 < x < 7,5 cm, sehingga x = 3 cm.\n1. x = 3 cm menghasilkan volume maksimum (Benar).\n2. V(3) = 3 × (24 - 6) × (15 - 6) = 3 × 18 × 9 = 486 cm³ (Benar).\n3. Luas alas saat volume maksimum = panjang × lebar = 18 × 9 = 162 cm² (Benar).",
+    "topic": "Aplikasi Turunan Kalkulus - Optimasi Volume Kotak Terbuka",
+    "difficulty": "hard",
+    "source": "TKA Matematika Lanjut 2025",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NDAgMjYwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTQwIiBoZWlnaHQ9IjI2MCIgZmlsbD0iIzBkMTQxZCIgcng9IjEyIi8+CiAgPHRleHQgeD0iMjcwIiB5PSIyNCIgZmlsbD0iI2ZmZDE2NiIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIj5PUFRJTUFTSSBWT0xVTUUgS09UQUsgVEVSQlVLQSBEQVJJIEtBUlRPTiAyNCDDlyAxNSBDTTwvdGV4dD4KICA8IS0tIEZsYXQgU2hlZXQ6ICg2MCwgNTApIHRvICgyNjAsIDIxMCkgW3dpZHRoIDIwMCByZXByZXNlbnRzIDI0LCBoZWlnaHQgMTI1IHJlcHJlc2VudHMgMTVdIC0tPgogIDxyZWN0IHg9IjYwIiB5PSI2MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU4YTZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPCEtLSA0IENvcm5lciBDdXRzIHg9MyAocmVwcmVzZW50aW5nIDI1cHgpIC0tPgogIDxyZWN0IHg9IjYwIiB5PSI2MCIgd2lkdGg9IjI1IiBoZWlnaHQ9IjI1IiBmaWxsPSIjZjg3MTcxIiBvcGFjaXR5PSIwLjciLz4KICA8dGV4dCB4PSI3MiIgeT0iNzYiIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iOSI+eDwvdGV4dD4KICA8cmVjdCB4PSIyMzUiIHk9IjYwIiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIGZpbGw9IiNmODcxNzEiIG9wYWNpdHk9IjAuNyIvPgogIDx0ZXh0IHg9IjI0NyIgeT0iNzYiIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iOSI+eDwvdGV4dD4KICA8cmVjdCB4PSI2MCIgeT0iMTY1IiB3aWR0aD0iMjUiIGhlaWdodD0iMjUiIGZpbGw9IiNmODcxNzEiIG9wYWNpdHk9IjAuNyIvPgogIDx0ZXh0IHg9IjcyIiB5PSIxODEiIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iOSI+eDwvdGV4dD4KICA8cmVjdCB4PSIyMzUiIHk9IjE2NSIgd2lkdGg9IjI1IiBoZWlnaHQ9IjI1IiBmaWxsPSIjZjg3MTcxIiBvcGFjaXR5PSIwLjciLz4KICA8dGV4dCB4PSIyNDciIHk9IjE4MSIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSI5Ij54PC90ZXh0PgogIDwhLS0gRm9sZCBkYXNoZWQgbGluZXMgLS0+CiAgPHJlY3QgeD0iODUiIHk9Ijg1IiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjgwIiBmaWxsPSJyZ2JhKDUyLDIxMSwxNTMsMC4xKSIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2UtZGFzaGFycmF5PSI0Ii8+CiAgPHRleHQgeD0iMTYwIiB5PSIxMzAiIGZpbGw9IiMzNGQzOTkiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkFsYXMgS290YWsgKDI0LTJ4KSgxNS0yeCk8L3RleHQ+CiAgPCEtLSBEaW1lbnNpb25zIC0tPgogIDx0ZXh0IHg9IjE2MCIgeT0iNTIiIGZpbGw9IiM1OGE2ZmYiIGZvbnQtc2l6ZT0iMTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBhbmphbmcgPSAyNCBjbTwvdGV4dD4KICA8dGV4dCB4PSI0NSIgeT0iMTMwIiBmaWxsPSIjNThhNmZmIiBmb250LXNpemU9IjEwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiB0cmFuc2Zvcm09InJvdGF0ZSgtOTAgNDUsMTMwKSI+TGViYXIgPSAxNSBjbTwvdGV4dD4KICA8IS0tIDNEIEJveCBmb2xkZWQ6IGF0ICgzNTAsIDEwMCkgLS0+CiAgPCEtLSBCYXNlIC0tPgogIDxwb2x5Z29uIHBvaW50cz0iMzQwLDE2MCA0NDAsMTYwIDQ4MCwxMzAgMzgwLDEzMCIgZmlsbD0icmdiYSg4OCwxNjYsMjU1LDAuMikiIHN0cm9rZT0iIzU4YTZmZiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8IS0tIFdhbGxzIC0tPgogIDxwb2x5Z29uIHBvaW50cz0iMzQwLDE2MCAzNDAsMTM1IDQ0MCwxMzUgNDQwLDE2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNThhNmZmIiBzdHJva2Utd2lkdGg9IjIiLz4KICA8cG9seWdvbiBwb2ludHM9IjQ0MCwxNjAgNDQwLDEzNSA0ODAsMTA1IDQ4MCwxMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU4YTZmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgPHBvbHlnb24gcG9pbnRzPSIzODAsMTMwIDM4MCwxMDUgNDgwLDEwNSA0ODAsMTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSIzIi8+CiAgPHBvbHlnb24gcG9pbnRzPSIzNDAsMTYwIDM0MCwxMzUgMzgwLDEwNSAzODAsMTMwIiBmaWxsPSJub25lIiBzdHJva2U9IiM1OGE2ZmYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSIzIi8+CiAgPHRleHQgeD0iNDEwIiB5PSIyMTAiIGZpbGw9IiNmZmQxNjYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Wb2x1bWUgTWFrc2ltdW0gPSA0ODYgY23CszwvdGV4dD4KICA8dGV4dCB4PSI0MTAiIHk9IjIyOCIgZmlsbD0iIzM0ZDM5OSIgZm9udC1zaXplPSIxMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RGlwZXJvbGVoIHNhYXQgeCA9IDMgY208L3RleHQ+Cjwvc3ZnPg=="
+  }
+]

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri SMPN · Perjalanan</title>
+  <meta name="description" content="Galeri foto kenangan SMPN — momen & kegiatan dari 2021 hingga 2024" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <button class="btn-back" onclick="history.back()" title="Kembali ke Portfolio">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 12H5M12 5l-7 7 7 7" />
+      </svg>
+      Kembali
+    </button>
+    <div class="header-title">
+      <span class="label-tag">My Story</span>
+      <h1>Galeri SMPN</h1>
+      <p class="header-sub">Kenangan & Momen Selama di Sekolah Menengah Pertama · 2021 – 2024</p>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main id="gallery-root"></main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <button class="lb-close" id="lb-close" title="Tutup (Esc)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18" />
+        <line x1="6" y1="6" x2="18" y2="18" />
+      </svg>
+    </button>
+    <button class="lb-arrow lb-prev" id="lb-prev" title="Sebelumnya (←)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 18l-6-6 6-6" />
+      </svg>
+    </button>
+    <div class="lb-img-wrap" id="lb-img-wrap">
+      <div class="lb-caption" id="lb-caption"></div>
+    </div>
+    <button class="lb-arrow lb-next" id="lb-next" title="Berikutnya (→)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18l6-6-6-6" />
+      </svg>
+    </button>
+    <div class="lb-counter" id="lb-counter"></div>
+    <div class="lb-thumbs" id="lb-thumbs"></div>
+  </div>
+
+  <script>
+    /* ═══════════════════════════════════════════════════════
+       DATA GALERI — diurutkan dari paling lama ke terbaru
+       Setiap grup = satu kegiatan/bulan
+    ═══════════════════════════════════════════════════════ */
+    const galleryData = [
+
+      /* ── 2021 ─────────────────────────────────────────── */
+      {
+        year: "2021",
+        month: "November",
+        label: "Lomba LT3 Pramuka",
+        folder: "LOMBA_LT3_pramuka2021",
+        photos: [
+          "2021 november 20 (1).jpg",
+          "2021 november 20 (2).jpg",
+          "2021 november 20 (3).jpg",
+          "2021 november 20 (4).jpg",
+          "2021 november 20 (5).jpg",
+          "2021 november 20 (6).jpg",
+          "2021 november 20 (7).jpg",
+          "2021 november 20 (8).jpg",
+          "2021 november 20 (9).jpg",
+          "2021 november 20 (10).jpg",
+          "2021 november 20 (11).jpg",
+          "2021 november 20 (12).jpg",
+        ],
+      },
+
+      /* ── 2022 ─────────────────────────────────────────── */
+      {
+        year: "2022",
+        month: "Agustus",
+        label: "Hari Pramuka",
+        folder: "Hari_pramuka ke2022",
+        photos: [
+          "AGUSTUS_19_2022 (1).jpg",
+          "AGUSTUS_19_2022 (2).jpg",
+          "AGUSTUS_19_2022 (3).jpg",
+          "AGUSTUS_19_2022 (4).jpg",
+          "AGUSTUS_19_2022 (5).jpg",
+          "AGUSTUS_19_2022 (6).jpg",
+          "AGUSTUS_19_2022 (7).jpg",
+          "AGUSTUS_19_2022 (1).mp4",
+        ],
+      },
+      {
+        year: "2022",
+        month: "September",
+        label: "Latihan Gabungan PMR",
+        folder: "latihan_gabungan_pmr2022",
+        photos: [
+          "sep -24 2022 (1).jpg",
+          "sep -24 2022 (2).jpg",
+          "sep -24 2022 (3).jpg",
+          "sep -24 2022 (4).jpg",
+          "sep -24 2022 (5).jpg",
+          "sep -24 2022 (6).jpg",
+          "sep -24 2022 (7).jpg",
+          "sep -24 2022 (8).jpg",
+          "sep -24 2022 (9).jpg",
+          "sep -24 2022 (10).jpg",
+          "sep -24 2022 (11).jpg",
+          "sep -24 2022 (12).jpg",
+        ],
+      },
+
+      /* ── 2023 ─────────────────────────────────────────── */
+      {
+        year: "2023",
+        month: "Juli",
+        label: "Demo Pramuka",
+        folder: "demos_pramuka2023",
+        photos: Array.from({ length: 20 }, (_, i) => `jul 10 2023 (${i + 1}).jpg`),
+      },
+      {
+        year: "2023",
+        month: "September",
+        label: "Ujian PMR",
+        folder: "Ujian_pmr2023",
+        photos: [
+          "Sep 30 2023 (1).jpg",
+          "Sep 30 2023 (2).jpg",
+          "Sep 30 2023 (3).jpg",
+          "Sep 30 2023 (4).jpg",
+        ],
+      },
+      {
+        year: "2023",
+        month: "November",
+        label: "Perjusa PMR",
+        folder: "perjusa_pmr2023",
+        photos: [
+          "Nov 25 2023 (1).jpg",
+          "Nov 25 2023 (2).jpg",
+          "Nov 25 2023 (3).jpg",
+          "Nov 25 2023 (4).jpg",
+          "Nov 25 2023 (5).jpg",
+        ],
+      },
+
+      /* ── 2024 ─────────────────────────────────────────── */
+      {
+        year: "2024",
+        month: "Maret",
+        label: "Kegiatan Ujian praktek",
+        folder: "2024-03",
+        photos: [
+          ...Array.from({ length: 34 }, (_, i) => `photo_34_2024-03 (${i + 1}).jpg`),
+          "photo_34_2024-03 (1).mp4",
+          "photo_34_2024-03 (2).mp4"
+        ],
+      },
+      {
+        year: "2024",
+        month: "Mei",
+        label: "Kegiatan ambil fotbar",
+        folder: "2024-05",
+        photos: [
+          "video_2026-06-30_13-59-16.mp4",
+          "photo_1_2026-06-30_13-59-16.jpg",
+          "photo_2_2026-06-30_13-59-16.jpg",
+          "photo_3_2026-06-30_13-59-16.jpg",
+          "photo_4_2026-06-30_13-59-16.jpg",
+          "photo_5_2026-06-30_13-59-16.jpg",
+          "photo_6_2026-06-30_13-59-16.jpg",
+          "photo_7_2026-06-30_13-59-16.jpg",
+          "photo_8_2026-06-30_13-59-16.jpg",
+          "photo_9_2026-06-30_13-59-16.jpg",
+          "photo_10_2026-06-30_13-59-16.jpg",
+          "photo_11_2026-06-30_13-59-16.jpg",
+          "photo_12_2026-06-30_13-59-16.jpg",
+          "photo_13_2026-06-30_13-59-16.jpg",
+          "photo_14_2026-06-30_13-59-16.jpg",
+          "photo_15_2026-06-30_13-59-16.jpg",
+          "photo_16_2026-06-30_13-59-17.jpg",
+          "photo_17_2026-06-30_13-59-17.jpg",
+          "photo_18_2026-06-30_13-59-17.jpg",
+          "photo_19_2026-06-30_13-59-17.jpg",
+          "photo_20_2026-06-30_13-59-17.jpg",
+        ],
+      },
+      {
+        year: "2024",
+        month: "Juni",
+        label: "Kegiatan Juni",
+        folder: "2024-06",
+        photos: Array.from({ length: 12 }, (_, i) => `photo_3_2024-06 (${i + 1}).jpg`),
+      },
+
+    ];
+
+    /* ═══════════════════════════════════════════════════════
+       RENDER
+    ═══════════════════════════════════════════════════════ */
+    const root = document.getElementById("gallery-root");
+    let allPhotos = []; // flat list for lightbox
+
+    // URL Parameter filtering
+    const params = new URLSearchParams(window.location.search);
+    const targetYear = params.get("year");
+
+    let filteredData = galleryData;
+    if (targetYear) {
+      filteredData = galleryData.filter(grp => grp.year === targetYear);
+      const headerSub = document.querySelector(".header-sub");
+      if (headerSub) {
+        headerSub.innerHTML = `Kenangan & Momen Selama di Sekolah Menengah Pertama · Tahun ${targetYear}`;
+      }
+    }
+
+    // Group by year
+    const byYear = {};
+    filteredData.forEach(grp => {
+      if (!byYear[grp.year]) byYear[grp.year] = [];
+      byYear[grp.year].push(grp);
+    });
+
+    Object.keys(byYear).sort((a, b) => Number(a) - Number(b)).forEach(year => {
+      const sec = document.createElement("section");
+      sec.className = "year-section";
+
+      const yh = document.createElement("div");
+      yh.className = "year-heading";
+      yh.innerHTML = `<span class="year-line"></span><h2 class="year-title">${year}</h2><span class="year-line"></span>`;
+      sec.appendChild(yh);
+
+      byYear[year].forEach(grp => {
+        const block = document.createElement("div");
+        block.className = "month-block";
+
+        const mh = document.createElement("div");
+        mh.className = "month-header";
+        mh.innerHTML = `
+          <span class="month-dot"></span>
+          <h3 class="month-name">${grp.month} ${year}</h3>
+          <span class="month-badge">${grp.label}</span>
+          <span class="month-count">${grp.photos.length} foto</span>
+        `;
+        block.appendChild(mh);
+
+        const grid = document.createElement("div");
+        grid.className = "photo-grid";
+
+        grp.photos.forEach(filename => {
+          const globalIdx = allPhotos.length;
+          const src = `${grp.folder}/${filename}`;
+          allPhotos.push({ src, caption: `${grp.label} · ${grp.month} ${year}` });
+
+          const card = document.createElement("div");
+          card.className = "photo-card";
+          card.setAttribute("tabindex", "0");
+          card.setAttribute("role", "button");
+          card.setAttribute("aria-label", `${grp.label} foto ${globalIdx + 1}`);
+          const isVideo = src.endsWith(".mp4");
+          const mediaHtml = isVideo
+            ? `<video src="${src}" class="photo-media" muted loop playsinline onmouseover="this.play()" onmouseout="this.pause()"></video>
+               <div class="video-badge">▶ Video</div>`
+            : `<img src="${src}" alt="${grp.label}" class="photo-media" loading="lazy" onerror="this.closest('.photo-card').classList.add('img-error'); this.style.display='none';" />`;
+
+          card.innerHTML = `
+            <div class="photo-inner">
+              ${mediaHtml}
+              <div class="photo-overlay">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+              </div>
+            </div>
+          `;
+          card.addEventListener("click", () => openLightbox(globalIdx));
+          card.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") openLightbox(globalIdx); });
+          grid.appendChild(card);
+        });
+
+        block.appendChild(grid);
+        sec.appendChild(block);
+      });
+
+      root.appendChild(sec);
+    });
+
+    /* ═══════════════════════════════════════════════════════
+       LIGHTBOX
+    ═══════════════════════════════════════════════════════ */
+    const lb = document.getElementById("lightbox");
+    const lbWrap = document.getElementById("lb-img-wrap");
+    const lbCap = document.getElementById("lb-caption");
+    const lbCnt = document.getElementById("lb-counter");
+    const lbThumbs = document.getElementById("lb-thumbs");
+    let currentIdx = 0;
+
+    function openLightbox(idx) {
+      currentIdx = idx;
+      lb.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+      render();
+    }
+    function closeLightbox() {
+      lb.classList.add("hidden");
+      document.body.style.overflow = "";
+      const oldMedia = lbWrap.querySelector(".lb-media");
+      if (oldMedia && oldMedia.tagName === "VIDEO") {
+        oldMedia.pause();
+      }
+    }
+    function render() {
+      const p = allPhotos[currentIdx];
+      const isVideo = p.src.endsWith(".mp4");
+
+      const oldMedia = lbWrap.querySelector(".lb-media");
+      if (oldMedia) oldMedia.remove();
+
+      let mediaEl;
+      if (isVideo) {
+        mediaEl = document.createElement("video");
+        mediaEl.src = p.src;
+        mediaEl.controls = true;
+        mediaEl.autoplay = true;
+        mediaEl.setAttribute("playsinline", "");
+      } else {
+        mediaEl = document.createElement("img");
+        mediaEl.src = p.src;
+        mediaEl.alt = p.caption || "";
+      }
+      mediaEl.className = "lb-media";
+      lbWrap.insertBefore(mediaEl, lbCap);
+
+      lbCap.textContent = p.caption || "";
+      lbCnt.textContent = `${currentIdx + 1} / ${allPhotos.length}`;
+
+      lbThumbs.innerHTML = "";
+      const start = Math.max(0, currentIdx - 3);
+      const end = Math.min(allPhotos.length - 1, currentIdx + 3);
+      for (let i = start; i <= end; i++) {
+        const btn = document.createElement("button");
+        btn.className = "lb-thumb" + (i === currentIdx ? " active" : "");
+        const thumbIsVideo = allPhotos[i].src.endsWith(".mp4");
+        btn.innerHTML = thumbIsVideo 
+          ? `<video src="${allPhotos[i].src}" muted></video>` 
+          : `<img src="${allPhotos[i].src}" alt="" />`;
+        btn.addEventListener("click", () => { currentIdx = i; render(); });
+        lbThumbs.appendChild(btn);
+      }
+    }
+
+    function prevPhoto() { currentIdx = (currentIdx - 1 + allPhotos.length) % allPhotos.length; render(); }
+    function nextPhoto() { currentIdx = (currentIdx + 1) % allPhotos.length; render(); }
+
+    document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    document.getElementById("lb-prev").addEventListener("click", prevPhoto);
+    document.getElementById("lb-next").addEventListener("click", nextPhoto);
+    lb.addEventListener("click", e => { if (e.target === lb) closeLightbox(); });
+
+    // Swipe
+    let tx = 0;
+    lb.addEventListener("touchstart", e => { tx = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener("touchend", e => {
+      const d = tx - e.changedTouches[0].clientX;
+      if (Math.abs(d) > 50) d > 0 ? nextPhoto() : prevPhoto();
+    });
+
+    // Keyboard
+    document.addEventListener("keydown", e => {
+      if (lb.classList.contains("hidden")) return;
+      if (e.key === "ArrowLeft") prevPhoto();
+      if (e.key === "ArrowRight") nextPhoto();
+      if (e.key === "Escape") closeLightbox();
+    });
+  </script>
+</body>
+
+</html>

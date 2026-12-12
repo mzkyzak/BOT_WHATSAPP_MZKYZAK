@@ -1,0 +1,39 @@
+
+
+import { games } from '../../src/lib/mzkyzak-games.js'
+
+// 1. REGISTRASI GAME KE ENGINE
+games.register('tebakprovinsi', {
+    // === METADATA ===
+    alias: ['tprovinsi', 'provinsi', 'tebakprov', 'guessprovince'],
+    emoji: '🗺️',
+    title: 'TEBAK PROVINSI',
+    description: 'Tebak nama provinsi di Indonesia berdasarkan ibu kota, ciri khas, suku, kuliner, atau letak geografisnya',
+
+    // === BEHAVIOR & TIMING ===
+    timeout: 60000,                       // 60 detik waktu jawab
+    cooldown: 5,                          // Jeda 5 detik antar command
+
+    // === REWARDS (Hadiah Game) ===
+    rewards: {
+        energi: 3,
+        koin: 500,
+        exp: 1000
+    },
+
+    // === DATA CONFIGURATION ===
+    dataFile: 'tebakprovinsi.json',
+    questionField: 'soal',
+    answerField: 'jawaban',
+
+    // === IMAGE CONFIGURATION ===
+    hasImage: false,                      // Murni teks
+
+    // === EKSTRA ===
+    hintCount: 3
+})
+
+// 2. EXPORT INSTANCE HANDLER (WAJIB STANDAR V2)
+const { config: pluginConfig, handler, answerHandler } = games.createPlugin('tebakprovinsi')
+export { pluginConfig as config, handler, answerHandler }
+

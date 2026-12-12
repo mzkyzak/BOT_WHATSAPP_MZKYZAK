@@ -1,0 +1,252 @@
+[
+  {
+    "index": 0,
+    "soal": "Bahasa web populer yang berjalan di browser dan Node.js, dibuat oleh Brendan Eich dalam 10 hari pada tahun 1995.",
+    "jawaban": "JavaScript"
+  },
+  {
+    "index": 1,
+    "soal": "Bahasa dengan sintaks bersih, menggunakan indentasi sebagai penentu blok kode, dan diciptakan oleh Guido van Rossum.",
+    "jawaban": "Python"
+  },
+  {
+    "index": 2,
+    "soal": "Bahasa berorientasi objek murni buatan Sun Microsystems dengan slogan legendaris 'Write Once, Run Anywhere' (WORA).",
+    "jawaban": "Java"
+  },
+  {
+    "index": 3,
+    "soal": "Bahasa backend web berlambang gajah yang paling banyak mentenagai CMS seperti WordPress, file berekstensi .php.",
+    "jawaban": "PHP"
+  },
+  {
+    "index": 4,
+    "soal": "Bahasa superset dari JavaScript yang menambahkan static typing (tipe data statis), dikembangkan oleh Microsoft.",
+    "jawaban": "TypeScript"
+  },
+  {
+    "index": 5,
+    "soal": "Bahasa systems programming buatan Mozilla yang mengusung memory safety tanpa garbage collector melalui sistem ownership.",
+    "jawaban": "Rust"
+  },
+  {
+    "index": 6,
+    "soal": "Bahasa compiled berperforma tinggi besutan Google yang terkenal dengan fitur Goroutines dan Channels untuk concurrency.",
+    "jawaban": "Go"
+  },
+  {
+    "index": 7,
+    "soal": "Bahasa resmi modern untuk pengembangan aplikasi Android yang menggantikan Java, berjalan di atas JVM buatan JetBrains.",
+    "jawaban": "Kotlin"
+  },
+  {
+    "index": 8,
+    "soal": "Bahasa modern buatan Apple untuk membangun aplikasi iOS, iPadOS, dan macOS yang menggantikan Objective-C.",
+    "jawaban": "Swift"
+  },
+  {
+    "index": 9,
+    "soal": "Bahasa pemrograman buatan Google yang menjadi bahasa utama framework UI lintas platform Flutter.",
+    "jawaban": "Dart"
+  },
+  {
+    "index": 10,
+    "soal": "Bahasa OOP buatan Microsoft yang berjalan di atas platform .NET framework, sering dipakai untuk game engine Unity.",
+    "jawaban": "C#"
+  },
+  {
+    "index": 11,
+    "soal": "Bahasa legendaris tingkat menengah turunan bahasa B yang dibuat oleh Dennis Ritchie di Bell Labs pada tahun 1972.",
+    "jawaban": "C"
+  },
+  {
+    "index": 12,
+    "soal": "Bahasa ekstensi dari bahasa C yang menambahkan paradigma OOP (Class), template, dan fungsi kompleks buatan Bjarne Stroustrup.",
+    "jawaban": "C++"
+  },
+  {
+    "index": 13,
+    "soal": "Bahasa dinamis buatan Yukihiro Matsumoto (Matz) dengan filosofi mengutamakan kebahagiaan programmer, terkenal lewat Rails.",
+    "jawaban": "Ruby"
+  },
+  {
+    "index": 14,
+    "soal": "Bahasa query standar deklaratif yang digunakan untuk mengelola, membuat, dan memanipulasi basis data relasional (RDBMS).",
+    "jawaban": "SQL"
+  },
+  {
+    "index": 15,
+    "soal": "Bahasa markup standar yang digunakan untuk menyusun kerangka dan struktur halaman web di seluruh dunia.",
+    "jawaban": "HTML"
+  },
+  {
+    "index": 16,
+    "soal": "Bahasa style sheet yang digunakan untuk mendesain tata letak, warna, font, dan tampilan visual dokumen HTML.",
+    "jawaban": "CSS"
+  },
+  {
+    "index": 17,
+    "soal": "Bahasa scripting ringan, cepat, dan mudah disematkan (embeddable) yang sangat populer di game engine seperti Roblox.",
+    "jawaban": "Lua"
+  },
+  {
+    "index": 18,
+    "soal": "Bahasa fungsional murni (purely functional) dengan evaluasi malas (lazy evaluation) dan pengetikan statis yang kuat.",
+    "jawaban": "Haskell"
+  },
+  {
+    "index": 19,
+    "soal": "Bahasa pemrograman dan lingkungan perangkat lunak yang dirancang khusus untuk komputasi statistik dan analisis data grafis.",
+    "jawaban": "R"
+  },
+  {
+    "index": 20,
+    "soal": "Bahasa tingkat rendah yang menggunakan kode mnemonik (seperti MOV, ADD, JMP) untuk merepresentasikan instruksi mesin.",
+    "jawaban": "Assembly"
+  },
+  {
+    "index": 21,
+    "soal": "Bahasa fungsional yang berjalan di atas mesin virtual Erlang (BEAM), terkenal lewat framework web Phoenix yang super cepat.",
+    "jawaban": "Elixir"
+  },
+  {
+    "index": 22,
+    "soal": "Bahasa yang berjalan di JVM dengan menggabungkan paradigma Object-Oriented dan Functional Programming, namanya singkatan 'Scalable Language'.",
+    "jawaban": "Scala"
+  },
+  {
+    "index": 23,
+    "soal": "Bahasa scripting legendaris buatan Larry Wall yang sangat terkenal untuk pemrosesan teks tingkat lanjut dan regular expression.",
+    "jawaban": "Perl"
+  },
+  {
+    "index": 24,
+    "soal": "Bahasa dinamis berorientasi objek untuk platform Java Virtual Machine yang sintaksnya mirip Python/Ruby dan dipakai di Gradle.",
+    "jawaban": "Groovy"
+  },
+  {
+    "index": 25,
+    "soal": "Bahasa fungsional dialek Lisp yang berjalan di JVM, dipopulerkan oleh Rich Hickey dengan konsep immutability kuat.",
+    "jawaban": "Clojure"
+  },
+  {
+    "index": 26,
+    "soal": "Bahasa komputasi numerik berkecepatan tinggi yang sintaksnya ramah seperti Python tetapi kecepatannya mendekati bahasa C.",
+    "jawaban": "Julia"
+  },
+  {
+    "index": 27,
+    "soal": "Bahasa pemrograman yang digunakan di command-line shell Unix/Linux untuk otomatisasi skrip sistem operasi (contoh: Bash, Zsh).",
+    "jawaban": "Shell"
+  },
+  {
+    "index": 28,
+    "soal": "Bahasa pemrograman tingkat tinggi tertua yang dirancang untuk komputasi ilmiah dan formula matematika oleh IBM pada 1957.",
+    "jawaban": "Fortran"
+  },
+  {
+    "index": 29,
+    "soal": "Bahasa pemrograman bisnis tertua yang dirancang oleh Grace Hopper pada tahun 1959, singkatan dari Common Business-Oriented Language.",
+    "jawaban": "COBOL"
+  },
+  {
+    "index": 30,
+    "soal": "Bahasa pemrograman smart contract yang paling populer untuk mengembangkan aplikasi terdesentralisasi (DApps) di blockchain Ethereum.",
+    "jawaban": "Solidity"
+  },
+  {
+    "index": 31,
+    "soal": "Bahasa berorientasi objek yang dikembangkan oleh Niklaus Wirth untuk mengajarkan pemrograman terstruktur pada tahun 1970.",
+    "jawaban": "Pascal"
+  },
+  {
+    "index": 32,
+    "soal": "Bahasa logika deklaratif yang sering digunakan dalam riset kecerdasan buatan dan pemrosesan bahasa alami (NLP) era awal.",
+    "jawaban": "Prolog"
+  },
+  {
+    "index": 33,
+    "soal": "Bahasa scripting yang didukung oleh Microsoft di sistem operasi Windows sebagai bagian dari .NET, sintaksnya ramah pemula.",
+    "jawaban": "Visual Basic"
+  },
+  {
+    "index": 34,
+    "soal": "Bahasa yang menggunakan kode blok visual drag-and-drop buatan MIT untuk mengajarkan logika coding kepada anak-anak.",
+    "jawaban": "Scratch"
+  },
+  {
+    "index": 35,
+    "soal": "Bahasa pemrograman berorientasi objek dinamis yang merupakan implementasi murni konsep objek dan pesan (message passing) buatan Alan Kay.",
+    "jawaban": "Smalltalk"
+  },
+  {
+    "index": 36,
+    "soal": "Bahasa fungsional dari keluarga ML yang dikembangkan oleh Microsoft Research dan menjadi bahasa kelas satu di platform .NET.",
+    "jawaban": "F#"
+  },
+  {
+    "index": 37,
+    "soal": "Bahasa sistem modern baru dengan fokus tanpa dependensi runtime tersembunyi, alokasi memori manual eksplisit, dan kompatibel dengan C.",
+    "jawaban": "Zig"
+  },
+  {
+    "index": 38,
+    "soal": "Bahasa pemrograman yang sintaksnya sangat mirip Ruby tetapi dikompilasi ke kode mesin native dengan performa setara C.",
+    "jawaban": "Crystal"
+  },
+  {
+    "index": 39,
+    "soal": "Bahasa berorientasi concurrency yang dibuat oleh Ericsson untuk sistem telekomunikasi dengan toleransi kesalahan tinggi (fault-tolerant).",
+    "jawaban": "Erlang"
+  },
+  {
+    "index": 40,
+    "soal": "Bahasa fungsional murni yang dikompilasi ke JavaScript, terkenal untuk membuat UI web tanpa runtime exception.",
+    "jawaban": "Elm"
+  },
+  {
+    "index": 41,
+    "soal": "Bahasa scripting otomatisasi dan task configuration mutakhir dari Microsoft untuk manajemen sistem Windows dan Linux.",
+    "jawaban": "PowerShell"
+  },
+  {
+    "index": 42,
+    "soal": "Dialek bahasa Lisp tertua yang terkenal dengan sintaks minimalis, kurung banyak, dan menjadi materi legendaris buku SICP.",
+    "jawaban": "Scheme"
+  },
+  {
+    "index": 43,
+    "soal": "Bahasa yang dirancang khusus untuk komputasi matriks, visualisasi data teknis, dan simulasi teknik di perguruan tinggi.",
+    "jawaban": "MATLAB"
+  },
+  {
+    "index": 44,
+    "soal": "Bahasa pemrograman tingkat tinggi untuk analisis data yang merupakan implementasi open-source gratis yang kompatibel dengan MATLAB.",
+    "jawaban": "Octave"
+  },
+  {
+    "index": 45,
+    "soal": "Bahasa scripting browser yang dieksekusi client-side dan merupakan nama resmi dari standar ECMAScript.",
+    "jawaban": "JavaScript"
+  },
+  {
+    "index": 46,
+    "soal": "Bahasa database prosedural ekstensi dari SQL yang digunakan pada sistem Oracle Database.",
+    "jawaban": "PL/SQL"
+  },
+  {
+    "index": 47,
+    "soal": "Bahasa database prosedural yang digunakan pada Microsoft SQL Server (T-SQL).",
+    "jawaban": "Transact-SQL"
+  },
+  {
+    "index": 48,
+    "soal": "Bahasa pemrograman esoterik paling terkenal yang hanya terdiri dari 8 karakter instruksi: > < + - . , [ ]",
+    "jawaban": "Brainfuck"
+  },
+  {
+    "index": 49,
+    "soal": "Bahasa pemrograman buatan JetBrains yang dirancang untuk multiplatform (Android, iOS, JVM, Native, JS).",
+    "jawaban": "Kotlin"
+  }
+]

@@ -1,0 +1,473 @@
+[
+    {
+        "kategori": "kota",
+        "soal": "Kota Gudeg",
+        "jawaban": "yogyakarta",
+        "petunjuk": "Kota pelajar dan budaya di Pulau Jawa"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Ibukota Indonesia dan Ibukota Thailand",
+        "jawaban": [
+            "jakarta",
+            "bangkok"
+        ],
+        "petunjuk": "Kedua kota ini adalah ibukota negara mereka"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota mode di Perancis",
+        "jawaban": "paris",
+        "petunjuk": "Ibukota fashion dunia dengan Menara Eiffel"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Amerika Serikat yang terkenal dengan Patung Liberty",
+        "jawaban": "new york",
+        "petunjuk": "Kota metropolitan terbesar di AS berjuluk The Big Apple"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota metropolitan terbesar di Jepang",
+        "jawaban": "tokyo",
+        "petunjuk": "Ibukota Jepang yang sangat modern dan sibuk"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota Kembang di Indonesia yang terkenal dengan Gedung Sate dan cuaca sejuknya",
+        "jawaban": "bandung",
+        "petunjuk": "Ibukota Provinsi Jawa Barat berjuluk Paris van Java"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota Pahlawan yang terkenal dengan Tugu Pahlawan dan Jembatan Suramadu",
+        "jawaban": "surabaya",
+        "petunjuk": "Kota terbesar kedua di Indonesia di Jawa Timur"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota Hujan di Jawa Barat yang memiliki Kebun Raya terkenal",
+        "jawaban": "bogor",
+        "petunjuk": "Kota dekat Jakarta yang memiliki Istana Kepresidenan"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Tengah yang terkenal dengan kuliner Lumpia dan Lawang Sewu",
+        "jawaban": "semarang",
+        "petunjuk": "Ibukota Provinsi Jawa Tengah di pesisir utara"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota yang terkenal dengan makanan khas Pempek dan Jembatan Ampera",
+        "jawaban": "palembang",
+        "petunjuk": "Kota tertua di Indonesia yang dilintasi Sungai Musi"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota terbesar di pulau Sumatera yang terkenal dengan Istana Maimun dan Danau Toba di dekatnya",
+        "jawaban": "medan",
+        "petunjuk": "Ibukota Provinsi Sumatera Utara"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota Anging Mammiri di Sulawesi Selatan yang terkenal dengan Pantai Losari dan Benteng Rotterdam",
+        "jawaban": "makassar",
+        "petunjuk": "Kota pelabuhan gerbang Indonesia timur (dahulu Ujung Pandang)"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota Apel di Jawa Timur yang berhawa dingin dan memiliki banyak tempat wisata",
+        "jawaban": "malang",
+        "petunjuk": "Kota wisata sejuk dekat Gunung Bromo"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Tengah penghasil bawang merah dan telur asin terbesar di Indonesia",
+        "jawaban": "brebes",
+        "petunjuk": "Kabupaten/kota di perbatasan Jawa Tengah dan Jawa Barat"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota yang terkenal dengan Jam Gadang dan Nasi Kapau di Sumatera Barat",
+        "jawaban": "bukittinggi",
+        "petunjuk": "Kota wisata berhawa sejuk di dataran tinggi Minangkabau"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota seribu sungai di Kalimantan Selatan yang terkenal dengan pasar terapungnya",
+        "jawaban": "banjarmasin",
+        "petunjuk": "Kota besar di tepi Sungai Barito dan Martapura"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Kalimantan Barat yang tepat dilintasi garis Khatulistiwa",
+        "jawaban": "pontianak",
+        "petunjuk": "Kota Khatulistiwa di muara Sungai Kapuas"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota batik di Jawa Tengah yang juga merupakan kampung halaman Presiden Jokowi",
+        "jawaban": "solo",
+        "petunjuk": "Nama lainnya adalah Surakarta"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota suci umat Islam tempat berdirinya Ka'bah dan Masjidil Haram",
+        "jawaban": "mekkah",
+        "petunjuk": "Kota tujuan utama ibadah Haji di Arab Saudi"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota suci tempat Masjid Nabawi dan makam Nabi Muhammad SAW",
+        "jawaban": "madinah",
+        "petunjuk": "Kota kedua paling suci bagi umat Islam di Arab Saudi"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota kanalisasi di Italia yang terkenal dengan transportasi perahu gondola di atas air",
+        "jawaban": "venesia",
+        "petunjuk": "Kota terapung di Italia (Venice)"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Ibukota Inggris yang memiliki menara jam raksasa Big Ben dan Sungai Thames",
+        "jawaban": "london",
+        "petunjuk": "Kota tempat kediaman Istana Buckingham kerajaan Inggris"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Uni Emirat Arab yang memiliki gedung tertinggi di dunia Burj Khalifa",
+        "jawaban": "dubai",
+        "petunjuk": "Kota ultramodern di padang pasir Timur Tengah"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Ibukota Korea Selatan yang menjadi pusat K-Pop dan drama Korea",
+        "jawaban": "seoul",
+        "petunjuk": "Metropolitan canggih yang dilintasi Sungai Han"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Australia yang terkenal dengan gedung Opera House berbentuk layar kapal",
+        "jawaban": "sydney",
+        "petunjuk": "Kota pelabuhan terbesar di benua Australia"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Mesir tempat berdirinya Piramida Agung dan patung Sphinx",
+        "jawaban": "kairo",
+        "petunjuk": "Ibukota Mesir di tepi Sungai Nil (Cairo)"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota judi dan hiburan malam termewah di dunia yang berada di negara bagian Nevada, AS",
+        "jawaban": "las vegas",
+        "petunjuk": "Kota kasino di tengah gurun Amerika"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Brazil yang terkenal dengan Patung Yesus Raksasa (Christ the Redeemer) dan Pantai Copacabana",
+        "jawaban": "rio de janeiro",
+        "petunjuk": "Kota karnaval samba terbesar di Amerika Selatan"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Rusia yang memiliki Lapangan Merah dan Katedral Santo Basil berbentuk kubah bawang",
+        "jawaban": "moskwa",
+        "petunjuk": "Ibukota negara Rusia (Moscow)"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota pusat perfilman Hollywood di negara bagian California, Amerika Serikat",
+        "jawaban": "los angeles",
+        "petunjuk": "Kota para bintang film ternama berjuluk City of Angels"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota Minyak di Kalimantan Timur yang terkenal dengan kilang minyak Pertamina",
+        "jawaban": "balikpapan",
+        "petunjuk": "Kota pelabuhan modern dekat IKN Nusantara"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Ibukota Provinsi Papua yang terletak di Teluk Youtefa dekat perbatasan Papua Nugini",
+        "jawaban": "jayapura",
+        "petunjuk": "Kota paling timur di Indonesia"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota terujung barat pulau Sumatera di Provinsi Aceh yang berada di Pulau Weh",
+        "jawaban": "sabang",
+        "petunjuk": "Titik nol kilometer barat Indonesia"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Bali yang terkenal dengan Pantai Kuta dan Bandara Ngurah Rai",
+        "jawaban": "denpasar",
+        "petunjuk": "Ibukota Provinsi Bali"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Barat yang terkenal dengan kuliner tahu Sumedang",
+        "jawaban": "sumedang",
+        "petunjuk": "Kota penghasil tahu lezat berjarak dekat dari Bandung"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Timur yang terkenal dengan seni Reog",
+        "jawaban": "ponorogo",
+        "petunjuk": "Bumi Reog di bagian barat Jawa Timur"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jerman yang terkenal dengan tembok bersejarah yang pernah membelah barat dan timur",
+        "jawaban": "berlin",
+        "petunjuk": "Ibukota negara Jerman"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Spanyol yang memiliki klub sepak bola FC Barcelona dan gereja Sagrada Familia",
+        "jawaban": "barcelona",
+        "petunjuk": "Kota terbesar di wilayah Catalunya Spanyol"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota kanal di Belanda yang terkenal dengan kincir angin dan sepeda",
+        "jawaban": "amsterdam",
+        "petunjuk": "Ibukota negara Belanda"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota industri di Jawa Timur penghasil rokok kretek Gudang Garam dan tahu kuning",
+        "jawaban": "kediri",
+        "petunjuk": "Kota tertua di Jawa Timur di tepi Sungai Brantas"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Barat yang terkenal dengan makanan khas Dodol",
+        "jawaban": "garut",
+        "petunjuk": "Kota penghasil domba tangguh dan dodol manis"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Barat yang terkenal dengan julukan Kota Mangga",
+        "jawaban": "indramayu",
+        "petunjuk": "Kota pesisir pantura penghasil mangga gedong gincu"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Tengah yang berjuluk Kota Santri dan terkenal dengan batik pesisir",
+        "jawaban": "pekalongan",
+        "petunjuk": "Kota produsen batik terbesar di pesisir utara Jawa Tengah"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota berjuluk Kota Ukir di Jawa Tengah kelahiran pahlawan R.A. Kartini",
+        "jawaban": "jepara",
+        "petunjuk": "Kota penghasil mebel dan ukiran kayu jati kelas dunia"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Tengah yang berjuluk Kota Kretek dan memiliki makam Sunan Kudus",
+        "jawaban": "kudus",
+        "petunjuk": "Kabupaten terkecil di Jawa Tengah penghasil rokok kretek"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota terujung timur Pulau Jawa yang memiliki pelabuhan penyeberangan Ketapang menuju Bali",
+        "jawaban": "banyuwangi",
+        "petunjuk": "The Sunrise of Java tempat Kawah Ijen berada"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Timur yang terkenal dengan kuliner Tahu Campur dan Soto Lamongan",
+        "jawaban": "lamongan",
+        "petunjuk": "Kota pesisir utara Jawa Timur penghasil bandeng dan lele"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Timur tempat dimakamkannya Presiden pertama RI Ir. Soekarno",
+        "jawaban": "blitar",
+        "petunjuk": "Kota Patria penghasil telur dan cokelat"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota industri semen dan petrokimia di Jawa Timur di sebelah barat Surabaya",
+        "jawaban": "gresik",
+        "petunjuk": "Kota santri tempat makam Sunan Giri dan Syekh Maulana Malik Ibrahim"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Barat tempat ditemukannya situs purbakala Megalitikum Gunung Padang",
+        "jawaban": "cianjur",
+        "petunjuk": "Kota penghasil Beras Pandanwangi dan tauco"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Barat yang terkenal dengan kuliner Mochi dan terletak di kaki Gunung Gede",
+        "jawaban": "sukabumi",
+        "petunjuk": "Kota berhawa sejuk di selatan Jawa Barat"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Barat yang memiliki Pelabuhan Cirebon, Keraton Kasepuhan, dan kuliner Empal Gentong",
+        "jawaban": "cirebon",
+        "petunjuk": "Kota Udang di pesisir perbatasan Jawa Barat dan Jawa Tengah"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Tengah yang berada di kaki Gunung Slamet dan terkenal dengan kuliner Mendoan",
+        "jawaban": "purwokerto",
+        "petunjuk": "Pusat perekonomian dan pendidikan Kabupaten Banyumas"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Tengah yang terkenal dengan dataran tinggi Dieng dan buah Carica",
+        "jawaban": "wonosobo",
+        "petunjuk": "Kota sejuk pegunungan di tengah Pulau Jawa"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Jawa Tengah yang terkenal dengan Candi Borobudur dan gethuk trio",
+        "jawaban": "magelang",
+        "petunjuk": "Kota tempat Akademi Militer (Akmil) Indonesia"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota berjuluk Kota Susu di Jawa Tengah yang berada di lereng Gunung Merbabu",
+        "jawaban": "boyolali",
+        "petunjuk": "Penghasil susu sapi murni dan daging sapi segar"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Sumatera Utara yang terkenal dengan Danau Toba dan roti ganda",
+        "jawaban": "pematangsiantar",
+        "petunjuk": "Kota transit utama wisatawan menuju Danau Toba"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Sumatera Barat tempat kelahiran proklamator Bung Hatta dan terkenal dengan Nasi Kapau",
+        "jawaban": "bukittinggi",
+        "petunjuk": "Kota wisata berhawa sejuk di kaki Gunung Marapi"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota penghasil tambang timah terbesar di Indonesia yang berada di Pulau Bangka",
+        "jawaban": "pangkalpinang",
+        "petunjuk": "Ibukota Provinsi Kepulauan Bangka Belitung"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota pulau industri dan perdagangan bebas di dekat Singapura yang memiliki Jembatan Barelang",
+        "jawaban": "batam",
+        "petunjuk": "Kota pulau modern di Kepulauan Riau"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Sulawesi Utara yang terkenal dengan keindahan bawah laut Taman Nasional Bunaken",
+        "jawaban": "manado",
+        "petunjuk": "Ibukota Provinsi Sulawesi Utara dengan kuliner Tinutuan"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Sulawesi Tengah yang dilintasi Teluk Palu dan pernah pulih dari tsunami 2018",
+        "jawaban": "palu",
+        "petunjuk": "Ibukota Provinsi Sulawesi Tengah dengan kuliner Kaledo"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Sulawesi Tenggara yang terkenal dengan kerajinan perak dan Teluk Kendari",
+        "jawaban": "kendari",
+        "petunjuk": "Ibukota Provinsi Sulawesi Tenggara"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota Seribu Bunga di Sulawesi Utara yang berada di dataran tinggi kaki Gunung Lokon",
+        "jawaban": "tomohon",
+        "petunjuk": "Kota sejuk tempat diselenggarakannya Tomohon International Flower Festival"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota berjuluk Kota Ambon Manise yang dinobatkan UNESCO sebagai Kota Musik Dunia",
+        "jawaban": "ambon",
+        "petunjuk": "Ibukota Provinsi Maluku di Kepulauan Maluku"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota rempah-rempah bersejarah di Maluku Utara yang memiliki Gunung Gamalama dan Benteng Tolukko",
+        "jawaban": "ternate",
+        "petunjuk": "Bekas pusat Kesultanan Ternate penghasil cengkeh dunia"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Papua Barat Daya yang dikenal sebagai gerbang utama menuju surga wisata Raja Ampat",
+        "jawaban": "sorong",
+        "petunjuk": "Kota minyak dan pintu gerbang bahari Raja Ampat"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di ujung paling timur dan selatan Indonesia di Provinsi Papua Selatan berjuluk Kota Rusa",
+        "jawaban": "merauke",
+        "petunjuk": "Titik ujung timur 'Dari Sabang Sampai Merauke'"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Nusa Tenggara Barat yang terletak di Pulau Lombok dan terkenal dengan kuliner Ayam Taliwang",
+        "jawaban": "mataram",
+        "petunjuk": "Ibukota Provinsi NTB dekat Sirkuit Mandalika"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Nusa Tenggara Timur yang terletak di Teluk Kupang di Pulau Timor",
+        "jawaban": "kupang",
+        "petunjuk": "Ibukota Provinsi NTT dengan kuliner Se'i Sapi"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di NTT tempat ditemukannya peninggalan hewan purba Komodo dan gua Batu Cermin",
+        "jawaban": "labuan bajo",
+        "petunjuk": "Destinasi wisata super premium gerbang Taman Nasional Komodo"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Turki yang membelah dua benua Asia dan Eropa dengan Selat Bosphorus dan Hagia Sophia",
+        "jawaban": "istanbul",
+        "petunjuk": "Kota bersejarah megah di Turki (dahulu Konstantinopel)"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Italia tempat berdirinya amfiteater kuno Colosseum dan negara kecil Vatikan",
+        "jawaban": "roma",
+        "petunjuk": "Ibukota negara Italia (Rome)"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota di Yunani yang merupakan tempat lahirnya demokrasi dan Olimpiade kuno",
+        "jawaban": "athena",
+        "petunjuk": "Ibukota Yunani tempat berdirinya kuil Parthenon di bukit Akropolis"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota negara pulau modern di Asia Tenggara yang terkenal dengan patung Merlion dan Marina Bay Sands",
+        "jawaban": "singapura",
+        "petunjuk": "Negara kota tetangga dekat Indonesia dan Malaysia"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Ibukota Malaysia yang terkenal dengan menara kembar tertinggi Menara Petronas",
+        "jawaban": "kuala lumpur",
+        "petunjuk": "Metropolitan utama Malaysia"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Ibukota Tiongkok yang memiliki Lapangan Tiananmen dan Kota Terlarang (Forbidden City)",
+        "jawaban": "beijing",
+        "petunjuk": "Pusat pemerintahan Republik Rakyat Tiongkok"
+    },
+    {
+        "kategori": "kota",
+        "soal": "Kota pelabuhan futuristik terbesar di Tiongkok yang dilintasi Sungai Huangpu dan menara Oriental Pearl",
+        "jawaban": "shanghai",
+        "petunjuk": "Kota metropolitan terpadat dan pusat finansial Tiongkok"
+    }
+]

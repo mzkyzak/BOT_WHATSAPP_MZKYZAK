@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TKAQuestionBank",
+  "description": "Skema format resmi bank soal TKA MZKYZAK",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "question", "options", "correctAnswer"],
+    "properties": {
+      "id": {
+        "type": ["string", "number"],
+        "description": "Identifier unik untuk soal dalam bank soal"
+      },
+      "question": {
+        "type": "string",
+        "minLength": 3,
+        "description": "Teks naskah pertanyaan atau wacana"
+      },
+      "passage": {
+        "type": "string",
+        "description": "Teks bacaan panjang pendukung (opsional)"
+      },
+      "imageUrl": {
+        "type": "string",
+        "description": "URL gambar pendukung jika soal memiliki grafik/diagram (opsional)"
+      },
+      "type": {
+        "type": "string",
+        "enum": ["single_choice", "complex_choice", "true_false"],
+        "default": "single_choice",
+        "description": "Tipe soal (default: single_choice)"
+      },
+      "options": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 6,
+        "items": {
+          "type": "object",
+          "required": ["id", "text"],
+          "properties": {
+            "id": {
+              "type": "string",
+              "description": "Label opsi (contoh: A, B, C, D, E)"
+            },
+            "text": {
+              "type": "string",
+              "description": "Konten teks pilihan jawaban"
+            }
+          }
+        }
+      },
+      "correctAnswer": {
+        "type": "string",
+        "description": "ID opsi yang merupakan jawaban benar (harus cocok dengan salah satu id opsi)"
+      },
+      "explanation": {
+        "type": "string",
+        "description": "Pembahasan rinci cara penyelesaian soal (opsional)"
+      },
+      "weight": {
+        "type": "number",
+        "minimum": 0.1,
+        "default": 1.0,
+        "description": "Bobot nilai butir soal"
+      },
+      "topic": {
+        "type": "string",
+        "description": "Topik atau submateri soal"
+      },
+      "difficulty": {
+        "type": "string",
+        "enum": ["easy", "medium", "hard"],
+        "default": "medium"
+      },
+      "source": {
+        "type": "string",
+        "description": "Sumber resmi naskah soal (misal: 'Naskah TKA 2026 Dokumen Resmi')"
+      }
+    }
+  }
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "index": 0,
+    "soal": "JavaScript: Apa output dari:\nconsole.log(typeof [])",
+    "jawaban": "object"
+  },
+  {
+    "index": 1,
+    "soal": "JavaScript: Apa output dari operasi type coercion:\nconsole.log(2 + '2')",
+    "jawaban": "22"
+  },
+  {
+    "index": 2,
+    "soal": "JavaScript: Apa output dari:\nconsole.log('2' - 1)",
+    "jawaban": "1"
+  },
+  {
+    "index": 3,
+    "soal": "Python: Apa output dari pemanggilan fungsi panjang list:\nprint(len([1, 2, 3]))",
+    "jawaban": "3"
+  },
+  {
+    "index": 4,
+    "soal": "Python: Apa output dari method string:\nprint('hello'.upper())",
+    "jawaban": "HELLO"
+  },
+  {
+    "index": 5,
+    "soal": "JavaScript: Apa output boolean dari perbandingan loose equality:\nconsole.log(null == undefined)",
+    "jawaban": "true"
+  },
+  {
+    "index": 6,
+    "soal": "JavaScript: Apa output boolean dari perbandingan strict equality:\nconsole.log(null === undefined)",
+    "jawaban": "false"
+  },
+  {
+    "index": 7,
+    "soal": "JavaScript: Apa tipe data dari nilai Not-a-Number:\nconsole.log(typeof NaN)",
+    "jawaban": "number"
+  },
+  {
+    "index": 8,
+    "soal": "Python: Apa nama tipe data dari angka berkoma:\nprint(type(5.0).__name__)",
+    "jawaban": "float"
+  },
+  {
+    "index": 9,
+    "soal": "JavaScript: Apa nilai yang dikembalikan oleh method pop:\nconsole.log([1, 2, 3].pop())",
+    "jawaban": "3"
+  },
+  {
+    "index": 10,
+    "soal": "JavaScript: Apa nilai elemen pertama yang dihapus oleh method shift:\nconsole.log([10, 20, 30].shift())",
+    "jawaban": "10"
+  },
+  {
+    "index": 11,
+    "soal": "Python: Apa hasil perkalian string dengan integer:\nprint(3 * 'ab')",
+    "jawaban": "ababab"
+  },
+  {
+    "index": 12,
+    "soal": "JavaScript: Apa nilai konversi boolean dari string kosong:\nconsole.log(Boolean(''))",
+    "jawaban": "false"
+  },
+  {
+    "index": 13,
+    "soal": "JavaScript: Apa nilai konversi boolean dari string berisi kata false:\nconsole.log(Boolean('false'))",
+    "jawaban": "true"
+  },
+  {
+    "index": 14,
+    "soal": "Python: Apa nilai boolean dari list kosong:\nprint(bool([]))",
+    "jawaban": "False"
+  },
+  {
+    "index": 15,
+    "soal": "JavaScript: Apa nilai yang dikembalikan dari typeof null (salah satu bug sejarah JS):\nconsole.log(typeof null)",
+    "jawaban": "object"
+  },
+  {
+    "index": 16,
+    "soal": "Python: Apa hasil pembagian floor division (pembagian bulat ke bawah):\nprint(10 // 3)",
+    "jawaban": "3"
+  },
+  {
+    "index": 17,
+    "soal": "Python: Apa sisa hasil bagi (modulus) dari:\nprint(10 % 3)",
+    "jawaban": "1"
+  },
+  {
+    "index": 18,
+    "soal": "JavaScript: Apa hasil perpangkatan dari operator exponentiation:\nconsole.log(2 ** 3)",
+    "jawaban": "8"
+  },
+  {
+    "index": 19,
+    "soal": "Python: Apa hasil dari perpangkatan:\nprint(2 ** 4)",
+    "jawaban": "16"
+  },
+  {
+    "index": 20,
+    "soal": "JavaScript: Berapa index dari angka 2 pada array:\nconsole.log([1, 2, 3].indexOf(2))",
+    "jawaban": "1"
+  },
+  {
+    "index": 21,
+    "soal": "JavaScript: Berapa nilai kembalian jika elemen tidak ditemukan pada array:\nconsole.log([1, 2, 3].indexOf(9))",
+    "jawaban": "-1"
+  },
+  {
+    "index": 22,
+    "soal": "Python: Berapa jumlah karakter 'a' pada string berikut:\nprint('banana'.count('a'))",
+    "jawaban": "3"
+  },
+  {
+    "index": 23,
+    "soal": "JavaScript: Apa karakter pada index ke-0 string berikut:\nconsole.log('apple'.charAt(0))",
+    "jawaban": "a"
+  },
+  {
+    "index": 24,
+    "soal": "Python: Berapa nilai elemen pada indeks ke-1 list:\nprint([10, 20, 30][1])",
+    "jawaban": "20"
+  },
+  {
+    "index": 25,
+    "soal": "JavaScript: Berapa nilai elemen pada indeks ke-2 array:\nconsole.log(['a', 'b', 'c'][2])",
+    "jawaban": "c"
+  },
+  {
+    "index": 26,
+    "soal": "JavaScript: Berapa jumlah kata dari pemisahan spasi berikut:\nconsole.log('hello world'.split(' ').length)",
+    "jawaban": "2"
+  },
+  {
+    "index": 27,
+    "soal": "Python: Apa output penggabungan string dengan koma:\nprint(','.join(['a', 'b']))",
+    "jawaban": "a,b"
+  },
+  {
+    "index": 28,
+    "soal": "JavaScript: Berapa panjang total array berikut:\nconsole.log([10, 20, 30, 40].length)",
+    "jawaban": "4"
+  },
+  {
+    "index": 29,
+    "soal": "JavaScript: Apa tipe data yang dikembalikan oleh typeof function:\nconsole.log(typeof function(){})",
+    "jawaban": "function"
+  },
+  {
+    "index": 30,
+    "soal": "Python: Apa hasil pembulatan angka desimal ke bilangan terdekat:\nprint(round(3.7))",
+    "jawaban": "4"
+  },
+  {
+    "index": 31,
+    "soal": "Python: Apa nilai absolut dari angka negatif:\nprint(abs(-15))",
+    "jawaban": "15"
+  },
+  {
+    "index": 32,
+    "soal": "JavaScript: Apa hasil pembulatan ke bawah dari Math.floor:\nconsole.log(Math.floor(4.9))",
+    "jawaban": "4"
+  },
+  {
+    "index": 33,
+    "soal": "JavaScript: Apa hasil pembulatan ke atas dari Math.ceil:\nconsole.log(Math.ceil(4.1))",
+    "jawaban": "5"
+  },
+  {
+    "index": 34,
+    "soal": "JavaScript: Apa hasil pembulatan standar dari Math.round:\nconsole.log(Math.round(4.5))",
+    "jawaban": "5"
+  },
+  {
+    "index": 35,
+    "soal": "Python: Berapa nilai terkecil pada list berikut:\nprint(min([5, 2, 9, 1]))",
+    "jawaban": "1"
+  },
+  {
+    "index": 36,
+    "soal": "Python: Berapa nilai terbesar pada list berikut:\nprint(max([5, 2, 9, 1]))",
+    "jawaban": "9"
+  },
+  {
+    "index": 37,
+    "soal": "JavaScript: Apa potongan 2 huruf pertama dari method slice:\nconsole.log('code'.slice(0, 2))",
+    "jawaban": "co"
+  },
+  {
+    "index": 38,
+    "soal": "Python: Apa karakter terakhir yang diambil menggunakan negative indexing:\nprint('python'[-1])",
+    "jawaban": "n"
+  },
+  {
+    "index": 39,
+    "soal": "Python: Apa output pembalikan string menggunakan slicing:\nprint('hello'[::-1])",
+    "jawaban": "olleh"
+  },
+  {
+    "index": 40,
+    "soal": "JavaScript: Apa nilai boolean saat string mengandung substring:\nconsole.log('mzkyzak'.includes('zak'))",
+    "jawaban": "true"
+  },
+  {
+    "index": 41,
+    "soal": "JavaScript: Apa bilangan bulat hasil konversi parseInt:\nconsole.log(parseInt('42px'))",
+    "jawaban": "42"
+  },
+  {
+    "index": 42,
+    "soal": "JavaScript: Apa angka desimal hasil konversi parseFloat:\nconsole.log(parseFloat('3.14m'))",
+    "jawaban": "3.14"
+  },
+  {
+    "index": 43,
+    "soal": "JavaScript: Apakah string bukan merupakan angka menurut isNaN:\nconsole.log(isNaN('hello'))",
+    "jawaban": "true"
+  },
+  {
+    "index": 44,
+    "soal": "JavaScript: Apakah array dikenali sebagai array oleh Array.isArray:\nconsole.log(Array.isArray([1, 2]))",
+    "jawaban": "true"
+  },
+  {
+    "index": 45,
+    "soal": "Python: Berapa total penjumlahan seluruh elemen list:\nprint(sum([1, 2, 3, 4]))",
+    "jawaban": "10"
+  },
+  {
+    "index": 46,
+    "soal": "JavaScript: Berapa jumlah elemen unik di dalam Set berikut:\nconsole.log(new Set([1, 1, 2, 3]).size)",
+    "jawaban": "3"
+  },
+  {
+    "index": 47,
+    "soal": "Python: Apa nilai boolean saat mengecek keberadaan elemen dalam list:\nprint(3 in [1, 2, 3])",
+    "jawaban": "True"
+  },
+  {
+    "index": 48,
+    "soal": "JavaScript: Apa output perbandingan kesamaan NaN dengan dirinya sendiri:\nconsole.log(NaN === NaN)",
+    "jawaban": "false"
+  },
+  {
+    "index": 49,
+    "soal": "JavaScript: Apa nilai elemen terakhir setelah method push:\nconst arr = [1, 2];\narr.push(3);\nconsole.log(arr[2]);",
+    "jawaban": "3"
+  }
+]

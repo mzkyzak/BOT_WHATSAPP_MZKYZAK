@@ -1,0 +1,352 @@
+[
+  {
+    "index": 0,
+    "soal": "Versi berapa Node.js yang pertama kali memperkenalkan ES Modules secara stable (tanpa flag)?",
+    "jawaban": "12",
+    "kategori": "Runtime",
+    "hint": "Rilis tahun 2019, sebelum versi 14"
+  },
+  {
+    "index": 1,
+    "soal": "Python versi berapa yang resmi menghentikan dukungan (End of Life) pada 1 Januari 2020?",
+    "jawaban": "2.7",
+    "kategori": "Bahasa",
+    "hint": "Versi mayor ke-2 terakhir"
+  },
+  {
+    "index": 2,
+    "soal": "React versi berapa yang pertama kali memperkenalkan Hooks (useState, useEffect)?",
+    "jawaban": "16.8",
+    "kategori": "Framework",
+    "hint": "Rilis Februari 2019"
+  },
+  {
+    "index": 3,
+    "soal": "Android versi berapa yang diberi nama 'Oreo'?",
+    "jawaban": "8",
+    "kategori": "OS Mobile",
+    "hint": "Nama biskuit coklat sandwich"
+  },
+  {
+    "index": 4,
+    "soal": "PHP versi berapa yang menambahkan fitur Type Declarations (scalar type hints) untuk pertama kali?",
+    "jawaban": "7",
+    "kategori": "Bahasa",
+    "hint": "Loncat dari versi 5, tidak ada versi 6"
+  },
+  {
+    "index": 5,
+    "soal": "Java versi berapa yang memperkenalkan Lambda Expressions?",
+    "jawaban": "8",
+    "kategori": "Bahasa",
+    "hint": "Rilis tahun 2014"
+  },
+  {
+    "index": 6,
+    "soal": "TypeScript pertama kali dirilis oleh Microsoft pada versi berapa?",
+    "jawaban": "0.8",
+    "kategori": "Bahasa",
+    "hint": "Rilis Oktober 2012"
+  },
+  {
+    "index": 7,
+    "soal": "Angular versi berapa yang ditulis ulang total dari AngularJS (bukan incremental update)?",
+    "jawaban": "2",
+    "kategori": "Framework",
+    "hint": "Rewrite complete, bukan 1.x"
+  },
+  {
+    "index": 8,
+    "soal": "MySQL versi berapa yang pertama kali mendukung JSON data type secara native?",
+    "jawaban": "5.7",
+    "kategori": "Database",
+    "hint": "Sebelum versi 8"
+  },
+  {
+    "index": 9,
+    "soal": "Windows versi berapa yang memperkenalkan WSL (Windows Subsystem for Linux)?",
+    "jawaban": "10",
+    "kategori": "OS",
+    "hint": "Rilis pertama WSL tahun 2016"
+  },
+  {
+    "index": 10,
+    "soal": "Vue.js versi berapa yang memperkenalkan Composition API?",
+    "jawaban": "3",
+    "kategori": "Framework",
+    "hint": "Rilis September 2020"
+  },
+  {
+    "index": 11,
+    "soal": "CSS versi berapa yang memperkenalkan Flexbox dan Grid Layout?",
+    "jawaban": "3",
+    "kategori": "Web",
+    "hint": "Versi terakhir CSS yang ada nomornya"
+  },
+  {
+    "index": 12,
+    "soal": "Swift (bahasa Apple) pertama kali dirilis publik pada versi berapa?",
+    "jawaban": "1.0",
+    "kategori": "Bahasa",
+    "hint": "Diumumkan di WWDC 2014"
+  },
+  {
+    "index": 13,
+    "soal": "Kotlin menjadi bahasa resmi Android development sejak diumumkan Google pada versi Kotlin berapa?",
+    "jawaban": "1.0",
+    "kategori": "Bahasa",
+    "hint": "Diumumkan Google I/O 2017, Kotlin sudah 1.0 sejak Feb 2016"
+  },
+  {
+    "index": 14,
+    "soal": "Next.js versi berapa yang memperkenalkan App Router (app directory)?",
+    "jawaban": "13",
+    "kategori": "Framework",
+    "hint": "Rilis Oktober 2022"
+  },
+  {
+    "index": 15,
+    "soal": "Git pertama kali dibuat oleh Linus Torvalds pada versi berapa?",
+    "jawaban": "0.99",
+    "kategori": "Tools",
+    "hint": "Dibuat tahun 2005 untuk Linux kernel"
+  },
+  {
+    "index": 16,
+    "soal": "ECMAScript versi berapa yang memperkenalkan 'let', 'const', arrow functions, dan class?",
+    "jawaban": "6",
+    "kategori": "Bahasa",
+    "hint": "Juga dikenal sebagai ES2015"
+  },
+  {
+    "index": 17,
+    "soal": "Docker versi berapa yang pertama kali dirilis secara publik?",
+    "jawaban": "0.1",
+    "kategori": "DevOps",
+    "hint": "Rilis Maret 2013"
+  },
+  {
+    "index": 18,
+    "soal": "PostgreSQL versi berapa yang menambahkan dukungan JSONB (binary JSON)?",
+    "jawaban": "9.4",
+    "kategori": "Database",
+    "hint": "Rilis Desember 2014"
+  },
+  {
+    "index": 19,
+    "soal": "Android versi berapa yang diberi nama 'Lollipop'?",
+    "jawaban": "5",
+    "kategori": "OS Mobile",
+    "hint": "Material Design pertama kali"
+  },
+  {
+    "index": 20,
+    "soal": "Laravel versi berapa yang memperkenalkan Eloquent ORM?",
+    "jawaban": "1",
+    "kategori": "Framework",
+    "hint": "Sudah ada sejak versi pertama, rilis Juni 2011"
+  },
+  {
+    "index": 21,
+    "soal": "C++ versi standar berapa yang memperkenalkan auto keyword dan lambda?",
+    "jawaban": "11",
+    "kategori": "Bahasa",
+    "hint": "C++ modern dimulai di sini, tahun 2011"
+  },
+  {
+    "index": 22,
+    "soal": "Rust bahasa pemrograman versi stable pertama (1.0) dirilis pada tahun berapa?",
+    "jawaban": "2015",
+    "kategori": "Bahasa",
+    "hint": "15 Mei, dibuat oleh Mozilla"
+  },
+  {
+    "index": 23,
+    "soal": "Flutter versi berapa yang pertama kali mendukung Web dan Desktop secara stable?",
+    "jawaban": "2",
+    "kategori": "Framework",
+    "hint": "Flutter 2 rilis Maret 2021"
+  },
+  {
+    "index": 24,
+    "soal": "Redis versi berapa yang menambahkan Redis Streams?",
+    "jawaban": "5",
+    "kategori": "Database",
+    "hint": "Rilis 2018, fitur mirip Kafka"
+  },
+  {
+    "index": 25,
+    "soal": "Deno (runtime oleh Ryan Dahl) versi stable pertama dirilis pada versi berapa?",
+    "jawaban": "1.0",
+    "kategori": "Runtime",
+    "hint": "Rilis 13 Mei 2020"
+  },
+  {
+    "index": 26,
+    "soal": "jQuery versi berapa yang menghapus dukungan untuk IE6, IE7, dan IE8?",
+    "jawaban": "2.0",
+    "kategori": "Library",
+    "hint": "Rilis April 2013"
+  },
+  {
+    "index": 27,
+    "soal": "Go (Golang) pertama kali dirilis secara open source pada versi berapa?",
+    "jawaban": "1",
+    "kategori": "Bahasa",
+    "hint": "10 November 2009"
+  },
+  {
+    "index": 28,
+    "soal": "Bootstrap CSS framework versi berapa yang beralih dari Less ke Sass?",
+    "jawaban": "4",
+    "kategori": "Framework",
+    "hint": "Rilis Januari 2018"
+  },
+  {
+    "index": 29,
+    "soal": "MongoDB versi berapa yang pertama kali mendukung multi-document ACID transactions?",
+    "jawaban": "4.0",
+    "kategori": "Database",
+    "hint": "Rilis Juni 2018"
+  },
+  {
+    "index": 30,
+    "soal": "npm (Node Package Manager) versi berapa yang memperkenalkan package-lock.json?",
+    "jawaban": "5",
+    "kategori": "Tools",
+    "hint": "Rilis 2017"
+  },
+  {
+    "index": 31,
+    "soal": "HTTP protocol versi berapa yang memperkenalkan multiplexing dan server push?",
+    "jawaban": "2",
+    "kategori": "Protocol",
+    "hint": "Berdasarkan SPDY dari Google"
+  },
+  {
+    "index": 32,
+    "soal": "iOS versi berapa yang pertama kali memperkenalkan SwiftUI?",
+    "jawaban": "13",
+    "kategori": "OS Mobile",
+    "hint": "Diumumkan WWDC 2019"
+  },
+  {
+    "index": 33,
+    "soal": "Webpack versi berapa yang memperkenalkan zero-config (mode production/development)?",
+    "jawaban": "4",
+    "kategori": "Tools",
+    "hint": "Rilis Februari 2018"
+  },
+  {
+    "index": 34,
+    "soal": "TailwindCSS versi berapa yang memperkenalkan JIT (Just-In-Time) compiler sebagai default?",
+    "jawaban": "3",
+    "kategori": "Framework",
+    "hint": "Rilis Desember 2021"
+  },
+  {
+    "index": 35,
+    "soal": "Kubernetes versi berapa yang pertama kali dirilis sebagai open source oleh Google?",
+    "jawaban": "1.0",
+    "kategori": "DevOps",
+    "hint": "Rilis Juli 2015"
+  },
+  {
+    "index": 36,
+    "soal": "Svelte versi berapa yang melakukan perombakan besar dan memperkenalkan reactive assignments?",
+    "jawaban": "3",
+    "kategori": "Framework",
+    "hint": "Rich Harris mempresentasikan 'Rethinking Reactivity' 2019"
+  },
+  {
+    "index": 37,
+    "soal": "Python versi berapa yang memperkenalkan f-string (formatted string literals)?",
+    "jawaban": "3.6",
+    "kategori": "Bahasa",
+    "hint": "Rilis Desember 2016"
+  },
+  {
+    "index": 38,
+    "soal": "Bun (JavaScript runtime) versi stable pertama dirilis pada versi berapa?",
+    "jawaban": "1.0",
+    "kategori": "Runtime",
+    "hint": "Rilis 8 September 2023, dibuat oleh Jarred Sumner"
+  },
+  {
+    "index": 39,
+    "soal": "Android versi berapa yang diberi nama 'KitKat'?",
+    "jawaban": "4.4",
+    "kategori": "OS Mobile",
+    "hint": "Kolaborasi Google & Nestlé"
+  },
+  {
+    "index": 40,
+    "soal": "Visual Studio Code (VS Code) pertama kali dirilis secara publik pada tahun berapa?",
+    "jawaban": "2015",
+    "kategori": "Tools",
+    "hint": "Build Conference Microsoft, April"
+  },
+  {
+    "index": 41,
+    "soal": "React Native versi berapa yang memperkenalkan New Architecture (Fabric & TurboModules) secara default?",
+    "jawaban": "0.72",
+    "kategori": "Framework",
+    "hint": "Rilis 2023"
+  },
+  {
+    "index": 42,
+    "soal": "PHP versi berapa yang memperkenalkan Fibers (async/cooperative multitasking)?",
+    "jawaban": "8.1",
+    "kategori": "Bahasa",
+    "hint": "Rilis November 2021"
+  },
+  {
+    "index": 43,
+    "soal": "Linux Kernel versi berapa yang pertama kali dirilis oleh Linus Torvalds?",
+    "jawaban": "0.01",
+    "kategori": "OS",
+    "hint": "September 1991"
+  },
+  {
+    "index": 44,
+    "soal": "Vite (build tool) pertama kali dirilis pada versi berapa?",
+    "jawaban": "1.0",
+    "kategori": "Tools",
+    "hint": "Dibuat oleh Evan You (creator Vue.js)"
+  },
+  {
+    "index": 45,
+    "soal": "Java versi berapa yang memperkenalkan Records dan Sealed Classes sebagai stable?",
+    "jawaban": "17",
+    "kategori": "Bahasa",
+    "hint": "LTS release September 2021"
+  },
+  {
+    "index": 46,
+    "soal": "TLS (Transport Layer Security) versi berapa yang menggantikan SSL dan digunakan modern saat ini?",
+    "jawaban": "1.3",
+    "kategori": "Protocol",
+    "hint": "Diratifikasi Agustus 2018"
+  },
+  {
+    "index": 47,
+    "soal": "Electron (framework desktop app) versi pertama dirilis pada tahun berapa?",
+    "jawaban": "2013",
+    "kategori": "Framework",
+    "hint": "Awalnya bernama Atom Shell oleh GitHub"
+  },
+  {
+    "index": 48,
+    "soal": "Python versi berapa yang memperkenalkan match-case (structural pattern matching)?",
+    "jawaban": "3.10",
+    "kategori": "Bahasa",
+    "hint": "Rilis Oktober 2021"
+  },
+  {
+    "index": 49,
+    "soal": "USB (Universal Serial Bus) versi berapa yang memperkenalkan konektor Type-C?",
+    "jawaban": "3.1",
+    "kategori": "Hardware",
+    "hint": "Diperkenalkan tahun 2014"
+  }
+]

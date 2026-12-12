@@ -1,0 +1,2547 @@
+[
+  {
+    "id": "PPLG-001",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAyMDYxNyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmFkQ2FyZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNlZjQ0NDQyMiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzk5MWIxYjQ0Ii8+PC9saW5lYXJHcmFkaWVudD4KICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJnb29kQ2FyZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMxMGI5ODEyMiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzA0Nzg1NzQ0Ii8+PC9saW5lYXJHcmFkaWVudD4KICAgIDwvZGVmcz4KICAgIDxyZWN0IHdpZHRoPSI3NjAiIGhlaWdodD0iMjEwIiByeD0iMTIiIGZpbGw9InVybCgjYmcpIiBzdHJva2U9IiMzMzQxNTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8cmVjdCB4PSIyMCIgeT0iMTYiIHdpZHRoPSI3MjAiIGhlaWdodD0iMzAiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIi8+CiAgICA8dGV4dCB4PSIzMiIgeT0iMzYiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIj7wn5OBIEFVRElUIFRBVEEgS0VMT0xBIEFTRVQgRElHSVRBTCBHSU0gU0VKQVJBSCAoQkVGT1JFIHZzIEFGVEVSKTwvdGV4dD4KICAgIAogICAgPCEtLSBCYWQgQ29sdW1uIC0tPgogICAgPHJlY3QgeD0iMjUiIHk9IjYwIiB3aWR0aD0iMzQwIiBoZWlnaHQ9IjEzNSIgcng9IjgiIGZpbGw9InVybCgjYmFkQ2FyZCkiIHN0cm9rZT0iI2VmNDQ0NCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDx0ZXh0IHg9IjQwIiB5PSI4NSIgZmlsbD0iI2Y4NzE3MSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9ImJvbGQiPuKdjCBLT05ESVNJIEtBQ0FVIChTRUtBUkFORyk6PC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9IjEwOCIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMS41Ij7igKIgZ2FtYmFyX2JhcnUucG5nIChWZXJzaSAmYW1wOyBTdW1iZXIgPyk8L3RleHQ+CiAgICA8dGV4dCB4PSI0MCIgeT0iMTI4IiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExLjUiPuKAoiBtdXNpa19maXgud2F2IChMaXNlbnNpIENDLUJZIC8gSGFrIENpcHRhID8pPC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9IjE0OCIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMS41Ij7igKIgZGlhbG9nX2ZpbmFsMi50eHQgKEF0cmlidXNpIGxlZ2FsID8pPC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9IjE3MiIgZmlsbD0iI2VmNDQ0NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj7imqDvuI8gUmlzaWtvIEh1a3VtOiBQZWxhbmdnYXJhbiBMaXNlbnNpICZhbXA7IEtvbmZsaWsgVmVyc2k8L3RleHQ+CgogICAgPCEtLSBHb29kIENvbHVtbiAtLT4KICAgIDxyZWN0IHg9IjM5NSIgeT0iNjAiIHdpZHRoPSIzNDAiIGhlaWdodD0iMTM1IiByeD0iOCIgZmlsbD0idXJsKCNnb29kQ2FyZCkiIHN0cm9rZT0iIzEwYjk4MSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDx0ZXh0IHg9IjQxMCIgeT0iODUiIGZpbGw9IiMzNGQzOTkiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSJib2xkIj7inIUgUFJPU0VEVVIgQkFLVSAoU1RBTkRBUkQgU09QKTo8L3RleHQ+CiAgICA8dGV4dCB4PSI0MTAiIHk9IjEwOCIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMS41Ij7igKIgYXNzZXRzL3RleHR1cmVzL2JnX21hamFwYWhpdF92MS4yLnBuZzwvdGV4dD4KICAgIDx0ZXh0IHg9IjQxMCIgeT0iMTI4IiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExLjUiPuKAoiBhc3NldHMvYXVkaW8vb3N0X2JhdHRsZV92Ml9jY19ieS53YXY8L3RleHQ+CiAgICA8dGV4dCB4PSI0MTAiIHk9IjE0OCIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMS41Ij7igKIgZG9jcy9saWNlbnNlX21hbmlmZXN0Lmpzb24gKE1ldGFkYXRhIExpc2Vuc2kpPC90ZXh0PgogICAgPHRleHQgeD0iNDEwIiB5PSIxNzIiIGZpbGw9IiMzNGQzOTkiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+8J+boe+4jyBBbWFuOiBQZW5hbWFhbiBTZW1hbnRpaywgVmVyc2ksICZhbXA7IEF0cmlidXNpIExlZ2FsPC90ZXh0PgogIDwvc3ZnPg==",
+    "question": "Tim mengembangkan gim sejarah dengan ratusan aset gambar, musik, dialog, dan terjemahan. Beberapa aset dibuat sendiri, sedangkan aset lainnya diperoleh dari penyedia dengan lisensi berbeda. Berkas disimpan menggunakan nama seperti gambar_baru.png, musik_fix.wav, dan dialog_final2.txt.\nKetika gim akan dipublikasikan, tim tidak dapat memastikan versi aset yang digunakan dan tidak mengetahui aset mana yang wajib mencantumkan atribusi.\nProsedur pengelolaan yang paling tepat adalah ...",
+    "options": [
+      {
+        "id": "A",
+        "text": "mengganti seluruh nama aset menggunakan nomor urut tanpa mencatat jenis dan sumber aset"
+      },
+      {
+        "id": "B",
+        "text": "menyatukan seluruh aset ke dalam satu folder agar pemeriksaan dapat dilakukan sekaligus"
+      },
+      {
+        "id": "C",
+        "text": "menghapus aset yang berasal dari luar tanpa memeriksa ketentuan lisensi penggunaannya"
+      },
+      {
+        "id": "D",
+        "text": "mengelompokkan aset, menerapkan nama dan versi konsisten, serta mencatat sumber dan lisensinya"
+      },
+      {
+        "id": "E",
+        "text": "memberikan hak akses penuh kepada semua anggota agar perubahan aset cepat dilakukan"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Masalah utama adalah kekacauan konvensi penamaan (naming convention) dan kepastian lisensi hukum aset. Solusi terbaik dalam Game Asset Management adalah mengelompokkan aset secara rapi menurut direktori jenisnya, memberi penamaan terstruktur dan versi yang jelas, serta mencatat dokumentasi lisensi (atribusi Creative Commons/lisensi komersial) pada berkas manifes.",
+    "topic": "Asset Management & Lisensi",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-002",
+    "type": "single_choice",
+    "question": "Aplikasi pemesanan memiliki proses validasi stok, perhitungan total, penyimpanan transaksi, dan pengiriman notifikasi. Tim ingin agar setiap bagian dapat diuji secara terpisah dan perubahan layanan notifikasi tidak mempengaruhi perhitungan harga.\nRancangan arsitektur fungsi yang paling sesuai adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "beberapa fungsi tanpa parameter yang semuanya mengambil data dari variabel global yang sama"
+      },
+      {
+        "id": "B",
+        "text": "menyalin proses lengkap ke setiap jenis antarmuka agar tidak terjadi pemanggilan antarfungsi"
+      },
+      {
+        "id": "C",
+        "text": "satu fungsi prosesSemua() yang membaca dan mengubah seluruh variabel global"
+      },
+      {
+        "id": "D",
+        "text": "fungsi terpisah untuk validasi, perhitungan, penyimpanan, dan notifikasi dengan parameter serta hasil yang jelas"
+      },
+      {
+        "id": "E",
+        "text": "fungsi perhitungan yang sekaligus mengubah stok, menyimpan transaksi, dan mengirim pesan"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Menerapkan prinsip Modularitas dan Single Responsibility Principle (SRP - satu fungsi hanya melakukan satu tugas spesifik). Dengan memisahkan setiap proses menjadi fungsi terpisah berparameter murni (pure function atau low coupling), pengujian unit (unit testing) dapat dijalankan secara terisolasi tanpa efek samping ke modul lain.",
+    "topic": "Modularitas & Single Responsibility Principle",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-003",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjMwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAyMDYxNyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIzMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMjAiIHk9IjE2IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgogICAgPGNpcmNsZSBjeD0iMzgiIGN5PSIzMSIgcj0iNSIgZmlsbD0iI2VmNDQ0NCIvPjxjaXJjbGUgY3g9IjUyIiBjeT0iMzEiIHI9IjUiIGZpbGw9IiNlYWIzMDgiLz48Y2lyY2xlIGN4PSI2NiIgY3k9IjMxIiByPSI1IiBmaWxsPSIjMjJjNTVlIi8+CiAgICA8dGV4dCB4PSI4NSIgeT0iMzYiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj7wn6aIIFdJUkVTSEFSSyBQQUNLRVQgQ0FQVFVSRSBUUkFDRSAoUE9SVCA4NDQzIFRDUCBIQU5EU0hBS0UpPC90ZXh0PgogICAgCiAgICA8IS0tIFRhYmxlIEhlYWRlciAtLT4KICAgIDxyZWN0IHg9IjI1IiB5PSI1NSIgd2lkdGg9IjcxMCIgaGVpZ2h0PSIyNCIgZmlsbD0iIzMzNDE1NSIvPgogICAgPHRleHQgeD0iMzUiIHk9IjcxIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+Tm8uPC90ZXh0PgogICAgPHRleHQgeD0iNzUiIHk9IjcxIiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+U291cmNlPC90ZXh0PgogICAgPHRleHQgeD0iMTg1IiB5PSI3MSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPkRlc3RpbmF0aW9uPC90ZXh0PgogICAgPHRleHQgeD0iMjk1IiB5PSI3MSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPlByb3RvPC90ZXh0PgogICAgPHRleHQgeD0iMzU1IiB5PSI3MSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPkluZm8gLyBUQ1AgRmxhZ3M8L3RleHQ+CgogICAgPCEtLSBSb3cgMTogU2VydmVyIFNpZGUgU1lOIC0tPgogICAgPHJlY3QgeD0iMjUiIHk9IjgxIiB3aWR0aD0iNzEwIiBoZWlnaHQ9IjIyIiBmaWxsPSIjMWUyOTNiIi8+CiAgICA8dGV4dCB4PSIzNSIgeT0iOTYiIGZpbGw9IiNmOGZhZmMiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+MTwvdGV4dD4KICAgIDx0ZXh0IHg9Ijc1IiB5PSI5NiIgZmlsbD0iIzYwYTVmYSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij4xMC4xMC41LjIxPC90ZXh0PgogICAgPHRleHQgeD0iMTg1IiB5PSI5NiIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij4xMC4xMC41LjEwPC90ZXh0PgogICAgPHRleHQgeD0iMjk1IiB5PSI5NiIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij5UQ1A8L3RleHQ+CiAgICA8dGV4dCB4PSIzNTUiIHk9Ijk2IiBmaWxsPSIjOTNjNWZkIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwLjUiPjQ5MTUyIOKGkiA4NDQzIFtTWU5dIFNlcT0wIFdpbj02NDI0MDwvdGV4dD4KCiAgICA8IS0tIFJvdyAyOiBTZXJ2ZXIgU1lOLUFDSyAoU2VydmVyIHNpZGUgb25seSEpIC0tPgogICAgPHJlY3QgeD0iMjUiIHk9IjEwNSIgd2lkdGg9IjcxMCIgaGVpZ2h0PSIyMiIgZmlsbD0iIzBmMTcyYSIvPgogICAgPHRleHQgeD0iMzUiIHk9IjEyMCIgZmlsbD0iI2Y4ZmFmYyIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij4yPC90ZXh0PgogICAgPHRleHQgeD0iNzUiIHk9IjEyMCIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij4xMC4xMC41LjEwPC90ZXh0PgogICAgPHRleHQgeD0iMTg1IiB5PSIxMjAiIGZpbGw9IiM2MGE1ZmEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+MTAuMTAuNS4yMTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI5NSIgeT0iMTIwIiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwLjUiPlRDUDwvdGV4dD4KICAgIDx0ZXh0IHg9IjM1NSIgeT0iMTIwIiBmaWxsPSIjODZlZmFjIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwLjUiPjg0NDMg4oaSIDQ5MTUyIFtTWU4sIEFDS10gU2VxPTAgQWNrPTEgV2luPTY1NTM1PC90ZXh0PgoKICAgIDwhLS0gUm93IDM6IENsaWVudCBSZXRyYW5zbWlzc2lvbiAtLT4KICAgIDxyZWN0IHg9IjI1IiB5PSIxMjkiIHdpZHRoPSI3MTAiIGhlaWdodD0iMjIiIGZpbGw9IiM0NTBhMGEiLz4KICAgIDx0ZXh0IHg9IjM1IiB5PSIxNDQiIGZpbGw9IiNmY2E1YTUiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+MzwvdGV4dD4KICAgIDx0ZXh0IHg9Ijc1IiB5PSIxNDQiIGZpbGw9IiM2MGE1ZmEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+MTAuMTAuNS4yMTwvdGV4dD4KICAgIDx0ZXh0IHg9IjE4NSIgeT0iMTQ0IiBmaWxsPSIjMzRkMzk5IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwLjUiPjEwLjEwLjUuMTA8L3RleHQ+CiAgICA8dGV4dCB4PSIyOTUiIHk9IjE0NCIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij5UQ1A8L3RleHQ+CiAgICA8dGV4dCB4PSIzNTUiIHk9IjE0NCIgZmlsbD0iI2Y4NzE3MSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij5bVENQIFJldHJhbnNtaXNzaW9uXSA0OTE1MiDihpIgODQ0MyBbU1lOXSBTZXE9MDwvdGV4dD4KCiAgICA8IS0tIEFuYWx5c2lzIGJveCAtLT4KICAgIDxyZWN0IHg9IjI1IiB5PSIxNjAiIHdpZHRoPSI3MTAiIGhlaWdodD0iNTUiIHJ4PSI2IiBmaWxsPSIjMWUxZTJlIiBzdHJva2U9IiNlZjQ0NDQiIHN0cm9rZS13aWR0aD0iMSIvPgogICAgPHRleHQgeD0iMzgiIHk9IjE4MCIgZmlsbD0iI2VmNDQ0NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj7wn5SNIERJQUdOT1NJUzogUGFrZXQgW1NZTiwgQUNLXSBoaWxhbmcgcGFkYSBydXRlIGJhbGlrIChJbmJvdW5kIEZpcmV3YWxsIENsaWVudCBtZW1ibG9raXIgcG9ydCByZXNwb24hKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjM4IiB5PSIyMDAiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIj5TZXJ2ZXIgdGVsYWggbWVuZ2lyaW1rYW4gU1lOLUFDSyBkZW5nYW4gbm9ybWFsLCBuYW11biBrbGllbiB0aWRhayBtZW5lcmltYW55YSBzZWhpbmdnYSBrbGllbiB0ZXJ1cyBtZW5naXJpbSBTWU4gcmV0cmFuc21pc3Npb24uPC90ZXh0PgogIDwvc3ZnPg==",
+    "question": "Klien 10.10.5.21 mengakses API pada server 10.10.5.10 melalui TCP port 8443. Hasil penangkapan paket menunjukkan:\nPada server:\n10.10.5.21 -> 10.10.5.10  SYN\n10.10.5.10 -> 10.10.5.21  SYN-ACK\n\nPada klien:\n10.10.5.21 -> 10.10.5.10  SYN\n10.10.5.21 -> 10.10.5.10  SYN (retransmission)\n\nKlien lain pada jaringan server dapat mengakses API tersebut tanpa kendala. Kesimpulan diagnosis yang paling tepat adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "server menolak permintaan HTTP setelah koneksi TCP berhasil dibentuk"
+      },
+      {
+        "id": "B",
+        "text": "gangguan terjadi karena klien tidak mengirimkan permintaan ARP kepada server"
+      },
+      {
+        "id": "C",
+        "text": "balasan SYN-ACK tidak mencapai klien sehingga pemeriksaan diarahkan pada jalur balik atau firewall klien"
+      },
+      {
+        "id": "D",
+        "text": "klien tidak dapat membentuk paket IP karena alamat server tidak valid"
+      },
+      {
+        "id": "E",
+        "text": "server gagal menerjemahkan nama domain pada lapisan aplikasi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Berdasarkan analisis proses TCP 3-Way Handshake, server telah menerima paket SYN pertama dan telah merespons dengan paket SYN-ACK. Namun di sisi klien, klien tetap mengulang pengiriman paket SYN (retransmission). Hal ini menandakan paket balasan SYN-ACK hilang di jalur balik (asymmetric routing) atau diblokir oleh inbound firewall pada komputer klien.",
+    "topic": "Troubleshooting Jaringan TCP/IP Handshake",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-004",
+    "type": "single_choice",
+    "question": "Aplikasi pergudangan berskala besar menyimpan 50.000 produk. Setiap produk memiliki kodeProduk yang bersifat unik (misal: 'PRD-99482'). Sistem paling sering melakukan operasi: mencari produk berdasarkan kode, memperbarui stok, dan memeriksa registrasi kode tanpa membutuhkan akses terurut. Struktur data yang paling efisien dan optimal adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "array dua dimensi dengan seluruh kolom bertipe teks"
+      },
+      {
+        "id": "B",
+        "text": "queue yang memproses produk sesuai urutan masuk (FIFO)"
+      },
+      {
+        "id": "C",
+        "text": "linked list yang selalu ditelusuri secara sekuensial dari simpul pertama"
+      },
+      {
+        "id": "D",
+        "text": "map/dictionary (hash table) dengan kode produk sebagai kunci"
+      },
+      {
+        "id": "E",
+        "text": "stack dengan kode produk sebagai elemen teratas (LIFO)"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Struktur data Map/Dictionary berbasis Hash Table memberikan kompleksitas waktu pencarian (lookup), penyisipan, dan pembaruan sebesar O(1) (konstan) rata-rata. Untuk koleksi 50.000 entri yang membutuhkan akses acak berbasis kode unik tanpa pengurutan, Hash Map jauh melampaui Array/Linked List yang membutuhkan pencarian linear O(N).",
+    "topic": "Struktur Data & Kompleksitas Algoritma",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-005",
+    "type": "complex",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPgogICAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBmMTcyYSIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAyMDYxNyIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIyMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMjAiIHk9IjE0IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgogICAgPHRleHQgeD0iMzIiIHk9IjM0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIj7wn4yQIEFOQUxJU0lTIFRPUE9MT0dJIFNVQi1KQVJJTkdBTiAxNzIuMTYuOC4wIC8yNiAoTUFTSzogMjU1LjI1NS4yNTUuMTkyKTwvdGV4dD4KICAgIAogICAgPCEtLSBTdWJuZXQgMSBCb3ggLS0+CiAgICA8cmVjdCB4PSIyNSIgeT0iNTUiIHdpZHRoPSIzNDUiIGhlaWdodD0iMTUwIiByeD0iOCIgZmlsbD0iIzFlMjkzYjY2IiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8dGV4dCB4PSI0MCIgeT0iNzgiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj5TVUJORVQgIzE6IDE3Mi4xNi44LjAvMjYgKC4wIHMvZCAuNjMpPC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9Ijk4IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwLjUiPlJlbnRhbmcgSG9zdCBWYWxpZDogMTcyLjE2LjguMSAtIDE3Mi4xNi44LjYyPC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9IjExOCIgZmlsbD0iIzRhZGU4MCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+4pyUIEdhdGV3YXk6IDE3Mi4xNi44LjEvMjYgKFZhbGlkIEhvc3QpPC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9IjEzNiIgZmlsbD0iIzRhZGU4MCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+4pyUIFNlcnZlciBHaXQ6IDE3Mi4xNi44LjMwLzI2IChWYWxpZCBIb3N0KTwvdGV4dD4KICAgIDx0ZXh0IHg9IjQwIiB5PSIxNTQiIGZpbGw9IiM0YWRlODAiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPuKclCBLb21wdXRlciBBOiAxNzIuMTYuOC40Mi8yNiAoVmFsaWQgSG9zdCk8L3RleHQ+CiAgICA8dGV4dCB4PSI0MCIgeT0iMTc0IiBmaWxsPSIjZjg3MTcxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj7inJYgS29tcHV0ZXIgQzogMTcyLjE2LjguNjMgKEJST0FEQ0FTVCEgSUxMRUdBTCk8L3RleHQ+CiAgICA8dGV4dCB4PSI0MCIgeT0iMTk0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMC41Ij5TdGF0dXM6IEtvbXB1dGVyIEEgbGFuY2FyIGFrc2VzIEdpdCAmYW1wOyBHYXRld2F5PC90ZXh0PgoKICAgIDwhLS0gU3VibmV0IDIgQm94IC0tPgogICAgPHJlY3QgeD0iMzkwIiB5PSI1NSIgd2lkdGg9IjM0NSIgaGVpZ2h0PSIxNTAiIHJ4PSI4IiBmaWxsPSIjMWUyOTNiNjYiIHN0cm9rZT0iI2Y1OWUwYiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDx0ZXh0IHg9IjQwNSIgeT0iNzgiIGZpbGw9IiNmNTllMGIiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj5TVUJORVQgIzI6IDE3Mi4xNi44LjY0LzI2ICguNjQgcy9kIC4xMjcpPC90ZXh0PgogICAgPHRleHQgeD0iNDA1IiB5PSI5OCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij5SZW50YW5nIEhvc3QgVmFsaWQ6IDE3Mi4xNi44LjY1IC0gMTcyLjE2LjguMTI2PC90ZXh0PgogICAgPHRleHQgeD0iNDA1IiB5PSIxMjUiIGZpbGw9IiNmODcxNzEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEuNSI+4pyWIEtvbXB1dGVyIEI6IDE3Mi4xNi44LjcwLzI2PC90ZXh0PgogICAgPHRleHQgeD0iNDA1IiB5PSIxNDgiIGZpbGw9IiNjYmQ1ZTEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIj5UZXJpc29sYXNpISBCZXJhZGEgZGkgU3VibmV0ICMyIHNlaGluZ2dhIHRpZGFrPC90ZXh0PgogICAgPHRleHQgeD0iNDA1IiB5PSIxNjYiIGZpbGw9IiNjYmQ1ZTEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIj5kYXBhdCBiZXJrb211bmlrYXNpIGxhbmdzdW5nIGRlbmdhbiBTZXJ2ZXIgR2l0ICguMzApPC90ZXh0PgogICAgPHRleHQgeD0iNDA1IiB5PSIxOTAiIGZpbGw9IiMzNGQzOTkiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiIGZvbnQtd2VpZ2h0PSJib2xkIj5Tb2x1c2k6IFViYWggSVAgQiBrZSAxNzIuMTYuOC41MC8yNiBHVyAxNzIuMTYuOC4xPC90ZXh0PgogIDwvc3ZnPg==",
+    "question": "Laboratorium rekayasa menggunakan jaringan IPv4 172.16.8.0/26. Konfigurasinya sebagai berikut:\n- Gateway: 172.16.8.1/26\n- Server Git: 172.16.8.30/26\n- Komputer A: 172.16.8.42/26\n- Komputer B: 172.16.8.70/26\n- Komputer C: 172.16.8.63/26\nKomputer A dapat mengakses server Git dan gateway. Komputer B serta C tidak dapat mengakses keduanya. Tidak terdapat VLAN tambahan pada laboratorium tersebut.\nPilihlah SEMUA pernyataan yang benar! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Komputer B cukup mengganti default gateway menjadi 172.16.8.65 tanpa mengubah alamat IP."
+      },
+      {
+        "id": "B",
+        "text": "Server Git harus diubah menjadi 172.16.8.64/26 agar dapat berkomunikasi dengan seluruh komputer."
+      },
+      {
+        "id": "C",
+        "text": "Alamat 172.16.8.70/26 berada pada subnet yang berbeda dari server Git."
+      },
+      {
+        "id": "D",
+        "text": "Alamat 172.16.8.63/26 merupakan alamat broadcast dan tidak boleh digunakan sebagai alamat komputer host."
+      },
+      {
+        "id": "E",
+        "text": "Komputer B dapat dikonfigurasi menjadi 172.16.8.50/26 dengan gateway 172.16.8.1."
+      }
+    ],
+    "correctAnswer": "CDE",
+    "correctAnswers": [
+      "C",
+      "D",
+      "E"
+    ],
+    "explanation": "Prefix /26 memiliki panjang blok 64 IP (mask 255.255.255.192). Subnet #1 mencakup 172.16.8.0 s/d 172.16.8.63 (Host valid: .1 - .62, Broadcast: .63). Subnet #2 mencakup 172.16.8.64 s/d 172.16.8.127. Karena Server Git (.30) berada di Subnet #1, Komputer B (.70) yang berada di Subnet #2 terpisah jaringan secara logis. Komputer C (.63) tidak valid karena memakai alamat broadcast. Memindahkan Komputer B ke .50 (Subnet #1) menyelesaikan masalah.",
+    "topic": "Subnetting IPv4 CIDR /26",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-006",
+    "type": "complex",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIxMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMjAiIHk9IjE0IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgogICAgPHRleHQgeD0iMzIiIHk9IjM0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+TpiBTVFJVS1RVUiBXT1JLU1BBQ0UgTU9OT1JFUE8gKGxheWFuYW4tc2Vrb2xhaC8pPC90ZXh0PgogICAgCiAgICA8cmVjdCB4PSIzMCIgeT0iNTUiIHdpZHRoPSIzMjAiIGhlaWdodD0iMTQwIiByeD0iNiIgZmlsbD0iIzAwMDAwMDQ0IiBzdHJva2U9IiM0NzU1NjkiLz4KICAgIDx0ZXh0IHg9IjQ1IiB5PSI3OCIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMiI+bGF5YW5hbi1zZWtvbGFoLyBbUk9PVCBXT1JLU1BBQ0VdPC90ZXh0PgogICAgPHRleHQgeD0iNjAiIHk9Ijk4IiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExLjUiPuKUnOKUgOKUgCBwYWNrYWdlLmpzb24gICZsdDstLSBucG0gaW5zdGFsbCBkaSBzaW5pITwvdGV4dD4KICAgIDx0ZXh0IHg9IjYwIiB5PSIxMTgiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEuNSI+4pSc4pSA4pSAIG5vZGVfbW9kdWxlcy88L3RleHQ+CiAgICA8dGV4dCB4PSI2MCIgeT0iMTM4IiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExLjUiPuKUlOKUgOKUgCBhcHBzLzwvdGV4dD4KICAgIDx0ZXh0IHg9IjkwIiB5PSIxNTgiIGZpbGw9IiNmNTllMGIiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEuNSI+4pSU4pSA4pSAIGFwaS8gKC5lbnYuZXhhbXBsZSAmYW1wOyBtYWluLnRzKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjkwIiB5PSIxNzgiIGZpbGw9IiNjYmQ1ZTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEuNSI+4pSU4pSA4pSAIHdlYi88L3RleHQ+CgogICAgPHJlY3QgeD0iMzcwIiB5PSI1NSIgd2lkdGg9IjM2NSIgaGVpZ2h0PSIxNDAiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiNjYiIHN0cm9rZT0iIzEwYjk4MSIvPgogICAgPHRleHQgeD0iMzg1IiB5PSI4MCIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj5MYW5na2FoIFBlbXVsaWhhbiBNb2R1bCAoU3RhbmRhcmQgV29ya2Zsb3cpOjwvdGV4dD4KICAgIDx0ZXh0IHg9IjM4NSIgeT0iMTA1IiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj4xLiBjZCBsYXlhbmFuLXNla29sYWggKEJlcnBpbmRhaCBrZSBSb290KTwvdGV4dD4KICAgIDx0ZXh0IHg9IjM4NSIgeT0iMTI4IiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj4yLiBucG0gaW5zdGFsbCAoUGFzYW5nIGRlcGVuZGVuc2kgc2VudHJhbCk8L3RleHQ+CiAgICA8dGV4dCB4PSIzODUiIHk9IjE1MSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+My4gY3AgYXBwcy9hcGkvLmVudi5leGFtcGxlIGFwcHMvYXBpLy5lbnY8L3RleHQ+CiAgICA8dGV4dCB4PSIzODUiIHk9IjE3NCIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+NC4gbnBtIHJ1biBkZXY6YXBpIChKYWxhbmthbiBzZXJ2aWNlIEFQSSk8L3RleHQ+CiAgPC9zdmc+",
+    "question": "Bima memperbaiki sistem dengan arsitektur monorepo/workspace di direktori utama layanan-sekolah/ namun mendapatkan error modul tidak ditemukan (MODULE_NOT_FOUND) saat menjalankan perintah di subfolder apps/api/. Pilihlah SEMUA pernyataan tindakan rekayasa yang benar! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menghapus package-lock.json agar seluruh versi pustaka selalu diperbarui otomatis secara acak."
+      },
+      {
+        "id": "B",
+        "text": "Menjalankan npm install pada direktori utama (root) untuk memasang dependensi sesuai konfigurasi workspace."
+      },
+      {
+        "id": "C",
+        "text": "Membuat apps/api/.env berdasarkan template .env.example, lalu menjalankan script layanan yang sesuai."
+      },
+      {
+        "id": "D",
+        "text": "Menambahkan nilai DATABASE_URL ke variabel global semua komputer tanpa memeriksa dokumentasi."
+      },
+      {
+        "id": "E",
+        "text": "Berpindah ke direktori utama layanan-sekolah sebelum melakukan sinkronisasi modul dependensi."
+      }
+    ],
+    "correctAnswer": "BCE",
+    "correctAnswers": [
+      "B",
+      "C",
+      "E"
+    ],
+    "explanation": "Dalam arsitektur monorepo (seperti npm workspaces, Turborepo, atau Nx), hoist paket dependensi dikelola dari root directory. Menginstall paket langsung dari subdirektori apps/api/ dapat merusak tautan simbolik (symlink) workspace. Menghapus package-lock.json berbahaya karena menghilangkan determinisme build.",
+    "topic": "Arsitektur Monorepo & Dependensi Workspace",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-007",
+    "type": "single_choice",
+    "question": "Tim PPLG memperoleh waktu lima minggu untuk membuat aplikasi antrean klinik sekolah. Pengguna mengusulkan sepuluh fitur, sedangkan tim hanya terdiri atas tiga pengembang. Hasil analisis menunjukkan bahwa pendaftaran pasien, penentuan nomor antrean, pemanggilan pasien, dan riwayat pemeriksaan merupakan fitur yang harus tersedia pada peluncuran pertama (MVP).\nKetua tim harus menyusun rencana yang menjaga kesesuaian kebutuhan, kapasitas anggota, dan batas waktu proyek.\nTindakan manajemen proyek yang paling tepat adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "mengerjakan fitur yang paling mudah tanpa mempertimbangkan prioritas pengguna"
+      },
+      {
+        "id": "B",
+        "text": "menunda penyusunan jadwal sampai setiap anggota menyelesaikan tugas pertamanya"
+      },
+      {
+        "id": "C",
+        "text": "menyusun prioritas fitur (metode MoSCoW), memetakan dependensi, membagi tugas berdasar kapasitas, serta menentukan mitigasi risiko"
+      },
+      {
+        "id": "D",
+        "text": "menghilangkan fitur inti agar seluruh fitur tambahan dapat dimasukkan ke aplikasi"
+      },
+      {
+        "id": "E",
+        "text": "membagi seluruh fitur secara merata meskipun beberapa fitur saling bergantung satu sama lain"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Dalam manajemen proyek perangkat lunak (Agile/Scrum), keterbatasan waktu dan kapasitas diatasi dengan menentukan MVP (Minimum Viable Product) melalui teknik prioritasi (seperti MoSCoW: Must have, Should have, Could have, Won't have), analisis jalur kritis, dan mitigasi risiko.",
+    "topic": "Manajemen Proyek Perangkat Lunak & MVP",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-008",
+    "type": "category",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjcwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMWUxZTJlIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTExMTFiIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjI3MCIgcng9IjEwIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjNDU0NzVhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9Ijc2MCIgaGVpZ2h0PSIzMiIgcng9IjEwIiBmaWxsPSIjMTgxODI1Ii8+CiAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjE2IiByPSI1IiBmaWxsPSIjZjM4YmE4Ii8+PGNpcmNsZSBjeD0iMzYiIGN5PSIxNiIgcj0iNSIgZmlsbD0iI2Y5ZTJhZiIvPjxjaXJjbGUgY3g9IjUyIiBjeT0iMTYiIHI9IjUiIGZpbGw9IiNhNmUzYTEiLz4KICAgIDx0ZXh0IHg9Ijc1IiB5PSIyMSIgZmlsbD0iI2NkZDZmNCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMiI+RG9tcGV0LmphdmEg4oCUIEVua2Fwc3VsYXNpIFN0YXRlICZhbXA7IE11dGFzaSBTYWxkbzwvdGV4dD4KICAgIAogICAgPHRleHQgeD0iMjUiIHk9IjU1IiBmaWxsPSIjNmM3MDg2IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj4wMTwvdGV4dD4KICAgIDx0ZXh0IHg9IjU1IiB5PSI1NSIgZmlsbD0iI2NiYTZmNyIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+cHVibGljIGNsYXNzIDx0c3BhbiBmaWxsPSIjZjllMmFmIj5Eb21wZXQ8L3RzcGFuPiB7PC90ZXh0PgogICAgPHRleHQgeD0iMjUiIHk9IjczIiBmaWxsPSIjNmM3MDg2IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj4wMjwvdGV4dD4KICAgIDx0ZXh0IHg9IjU1IiB5PSI3MyIgZmlsbD0iI2YzOGJhOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+ICAgIHByaXZhdGUgaW50IDx0c3BhbiBmaWxsPSIjY2RkNmY0Ij5zYWxkbzwvdHNwYW4+OzwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1IiB5PSI5MSIgZmlsbD0iIzZjNzA4NiIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+MDM8L3RleHQ+CiAgICA8dGV4dCB4PSI1NSIgeT0iOTEiIGZpbGw9IiNjYmE2ZjciIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPiAgICBwdWJsaWMgPHRzcGFuIGZpbGw9IiM4OWI0ZmEiPkRvbXBldDwvdHNwYW4+KDx0c3BhbiBmaWxsPSIjZjM4YmE4Ij5pbnQ8L3RzcGFuPiBzKSB7IDx0c3BhbiBmaWxsPSIjZjVjMmU3Ij50aGlzPC90c3Bhbj4uc2FsZG8gPSBzOyB9PC90ZXh0PgogICAgPHRleHQgeD0iMjUiIHk9IjEwOSIgZmlsbD0iIzZjNzA4NiIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+MDQ8L3RleHQ+CiAgICA8dGV4dCB4PSI1NSIgeT0iMTA5IiBmaWxsPSIjY2JhNmY3IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj4gICAgcHVibGljIHZvaWQgPHRzcGFuIGZpbGw9IiM4OWI0ZmEiPmlzaVNhbGRvPC90c3Bhbj4oPHRzcGFuIGZpbGw9IiNmMzhiYTgiPmludDwvdHNwYW4+IGptbCkgeyA8dHNwYW4gZmlsbD0iI2NiYTZmNyI+aWY8L3RzcGFuPiAoam1sICZndDsgMCkgc2FsZG8gKz0gam1sOyB9PC90ZXh0PgogICAgPHRleHQgeD0iMjUiIHk9IjEyNyIgZmlsbD0iIzZjNzA4NiIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+MDU8L3RleHQ+CiAgICA8dGV4dCB4PSI1NSIgeT0iMTI3IiBmaWxsPSIjY2JhNmY3IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj4gICAgcHVibGljIGJvb2xlYW4gPHRzcGFuIGZpbGw9IiM4OWI0ZmEiPmJheWFyPC90c3Bhbj4oPHRzcGFuIGZpbGw9IiNmMzhiYTgiPmludDwvdHNwYW4+IGptbCkgezwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1IiB5PSIxNDUiIGZpbGw9IiM2YzcwODYiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPjA2PC90ZXh0PgogICAgPHRleHQgeD0iNTUiIHk9IjE0NSIgZmlsbD0iI2NiYTZmNyIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+ICAgICAgICA8dHNwYW4gZmlsbD0iI2NiYTZmNyI+aWY8L3RzcGFuPiAoam1sICZndDsgMCAmYW1wOyZhbXA7IHNhbGRvICZndDs9IGptbCkgeyBzYWxkbyAtPSBqbWw7IDx0c3BhbiBmaWxsPSIjY2JhNmY3Ij5yZXR1cm4gdHJ1ZTwvdHNwYW4+OyB9PC90ZXh0PgogICAgPHRleHQgeD0iMjUiIHk9IjE2MyIgZmlsbD0iIzZjNzA4NiIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+MDc8L3RleHQ+CiAgICA8dGV4dCB4PSI1NSIgeT0iMTYzIiBmaWxsPSIjY2JhNmY3IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj4gICAgICAgIDx0c3BhbiBmaWxsPSIjY2JhNmY3Ij5yZXR1cm4gZmFsc2U8L3RzcGFuPjs8L3RleHQ+CiAgICA8dGV4dCB4PSIyNSIgeT0iMTgxIiBmaWxsPSIjNmM3MDg2IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj4wODwvdGV4dD4KICAgIDx0ZXh0IHg9IjU1IiB5PSIxODEiIGZpbGw9IiNjYmE2ZjciIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPiAgICB9PC90ZXh0PgogICAgPHRleHQgeD0iMjUiIHk9IjE5OSIgZmlsbD0iIzZjNzA4NiIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+MDk8L3RleHQ+CiAgICA8dGV4dCB4PSI1NSIgeT0iMTk5IiBmaWxsPSIjY2JhNmY3IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj59PC90ZXh0PgoKICAgIDxyZWN0IHg9IjI1IiB5PSIyMTAiIHdpZHRoPSI3MTAiIGhlaWdodD0iNDgiIHJ4PSI2IiBmaWxsPSIjMTgxODI1IiBzdHJva2U9IiM4OWI0ZmEiIHN0cm9rZS13aWR0aD0iMSIvPgogICAgPHRleHQgeD0iNDAiIHk9IjIyOCIgZmlsbD0iIzg5YjRmYSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+RG9tcGV0IGQgPSBuZXcgRG9tcGV0KDUwMDAwKTsgLy8gU2FsZG8gYXdhbCA9IDUwLjAwMDwvdGV4dD4KICAgIDx0ZXh0IHg9IjQwIiB5PSIyNDYiIGZpbGw9IiNhNmUzYTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPmQuaXNpU2FsZG8oMjUwMDApOyAgLy8gU2FsZG8gPSA3NS4wMDAgfCBkLmJheWFyKDgwMDAwKSAoRElUT0xBSykgfCBkLmlzaVNhbGRvKC0xMDAwMCkgKERJVE9MQUspPC90ZXh0PgogIDwvc3ZnPg==",
+    "question": "Analisis kode program kelas Dompet (Enkapsulasi Saldo & Operasi Pembayaran pada ilustrasi di atas). Tentukan kategori Benar atau Salah untuk setiap pernyataan evaluasi sistem berikut!",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Atribut saldo tidak dapat diubah secara langsung dari luar kelas karena dideklarasikan dengan modifier akses private.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Setelah seluruh perintah pengujian dijalankan, saldo akhir adalah Rp0,00 karena pembayaran kedua menghabiskan seluruh saldo.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "Metode isiSaldo(-10000) tidak mengubah keadaan saldo objek karena nilai negatif tersebut gagal memenuhi validasi logika bisnis.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "Variabel saldo bertipe private sehingga terlindungi dari akses langsung (enkapsulasi). Pada eksekusi: saldo awal 50.000 + 25.000 = 75.000. Perintah d.bayar(80000) bernilai FALSE dan saldo tetap 75.000 karena syarat 'saldo >= jumlah' tidak terpenuhi. Perintah isiSaldo(-10000) juga gagal karena syarat 'jml > 0'. Saldo akhir tetap Rp75.000,00.",
+    "topic": "Enkapsulasi OOP & Validasi Keadaan Objek",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-009",
+    "type": "category",
+    "question": "Analisis konfigurasi lingkungan virtual (virtual environment) pada proyek Python di direktori perpustakaan-api/. Tentukan kategori Benar atau Salah untuk setiap pernyataan prosedur teknis berikut!",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Pengembang perlu berpindah ke direktori utama perpustakaan-api sebelum menjalankan perintah eksekusi yang menggunakan jalur relatif app/main.py.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Memindahkan berkas requirements.txt ke dalam folder instalasi global Python sistem operasi merupakan langkah tepat agar dependensi terpasang otomatis.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "Membuat virtual environment terisolasi, mengaktifkannya, lalu menjalankan pip install -r requirements.txt memenuhi standar pemisahan dependensi proyek modern.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "Mengaktifkan venv lokal dan menjalankan 'pip install -r requirements.txt' memastikan modul tidak mencemari instalasi Python sistem (isolated environment). Menaruh requirements.txt di sistem global adalah praktik buruk yang memicu konflik versi antarproyek.",
+    "topic": "Lingkungan Virtual & Manajemen Dependensi",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-010",
+    "type": "category",
+    "question": "Analisis celah kelemahan kelas Produk di mana getter mengembalikan referensi List mutable riwayat internal dan setter stok menerima nilai apa saja. Tentukan kategori Benar atau Salah untuk setiap pernyataan perbaikan berikut!",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Enkapsulasi telah terjamin sempurna hanya karena atribut stok dan riwayatTransaksi telah diberi penanda akses private.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "1",
+        "text": "Metode setStok() wajib memvalidasi kondisi bisnis agar stok barang tidak dapat diubah menjadi bernilai negatif.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "2",
+        "text": "Mengembalikan salinan unmodifiable (seperti Collections.unmodifiableList) dapat mencegah pihak luar memanipulasi riwayat internal secara langsung.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "Memberi modifier private saja belum cukup menjamin enkapsulasi jika getter mengembalikan referensi objek mutable (karena pemanggil luar bisa memanggil .clear() atau .add() pada list internal). Setter juga wajib memiliki guard clause validasi nilai (stok >= 0).",
+    "topic": "Defensive Programming & Kebocoran Referensi OOP",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-011",
+    "type": "complex",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIxMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMzIiIHk9IjMyIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+TkCBVTUwgQ0xBU1MgRElBR1JBTTogUEVXQVJJU0FOICZhbXA7IFBPTElNT1JGSVNNRTwvdGV4dD4KICAgIAogICAgPCEtLSBTdXBlcmNsYXNzIC0tPgogICAgPHJlY3QgeD0iMjUwIiB5PSI0NSIgd2lkdGg9IjI2MCIgaGVpZ2h0PSI2NSIgcng9IjYiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDx0ZXh0IHg9IjMxMCIgeT0iNjIiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIj4mbHQ7Jmx0O0Fic3RyYWN0IENsYXNzJmd0OyZndDs8L3RleHQ+CiAgICA8dGV4dCB4PSIzMTUiIHk9Ijc3IiBmaWxsPSIjZjhmYWZjIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+TWV0b2RlUGVtYmF5YXJhbjwvdGV4dD4KICAgIDx0ZXh0IHg9IjI2MCIgeT0iOTUiIGZpbGw9IiNmNTllMGIiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+IyBiaWF5YUxheWFuYW46IGRvdWJsZSAocHJvdGVjdGVkKTwvdGV4dD4KCiAgICA8IS0tIEFycm93cyAtLT4KICAgIDxwYXRoIGQ9Ik0gMTgwIDEzNSBMIDM0MCAxMTAiIHN0cm9rZT0iIzYwYTVmYSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM0MCwxMTAgMzMwLDExMiAzMzQsMTIwIiBmaWxsPSIjNjBhNWZhIi8+CiAgICA8cGF0aCBkPSJNIDU4MCAxMzUgTCA0MjAgMTEwIiBzdHJva2U9IiM2MGE1ZmEiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHBvbHlnb24gcG9pbnRzPSI0MjAsMTEwIDQyNiwxMjAgNDMwLDExMiIgZmlsbD0iIzYwYTVmYSIvPgoKICAgIDwhLS0gU3ViY2xhc3MgMSAtLT4KICAgIDxyZWN0IHg9IjUwIiB5PSIxMzUiIHdpZHRoPSIyNjAiIGhlaWdodD0iNjAiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiMxMGI5ODEiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8dGV4dCB4PSIxMzAiIHk9IjE1NSIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPlRyYW5zZmVyQmFuazwvdGV4dD4KICAgIDx0ZXh0IHg9IjYwIiB5PSIxNzUiIGZpbGw9IiNjYmQ1ZTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+KyBoaXR1bmdUb3RhbChub21pbmFsKTogZG91YmxlPC90ZXh0PgoKICAgIDwhLS0gU3ViY2xhc3MgMiAtLT4KICAgIDxyZWN0IHg9IjQ1MCIgeT0iMTM1IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjYwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjMTBiOTgxIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iNTI1IiB5PSIxNTUiIGZpbGw9IiMzNGQzOTkiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj5Eb21wZXREaWdpdGFsPC90ZXh0PgogICAgPHRleHQgeD0iNDYwIiB5PSIxNzUiIGZpbGw9IiNjYmQ1ZTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+KyBoaXR1bmdUb3RhbChub21pbmFsKSB8ICsgZ3VuYWthblBvaW4oKTwvdGV4dD4KICA8L3N2Zz4=",
+    "question": "Perhatikan diagram hierarki kelas OOP antara kelas abstrak MetodePembayaran, TransferBank, dan DompetDigital. Pilihlah SEMUA pernyataan yang benar! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "TransferBank dapat menggunakan atribut biayaLayanan dalam metode hitungTotal() karena memiliki visibilitas protected."
+      },
+      {
+        "id": "B",
+        "text": "Pemanggilan hitungTotal() melalui elemen List<MetodePembayaran> akan mengeksekusi implementasi sesuai objek konkret di runtime."
+      },
+      {
+        "id": "C",
+        "text": "Objek TransferBank dan DompetDigital keduanya sah disimpan ke dalam List bertipe induk MetodePembayaran."
+      },
+      {
+        "id": "D",
+        "text": "Pemanggilan daftar.get(1).gunakanPoin() dapat dilakukan langsung tanpa downcasting meskipun referensi bertipe MetodePembayaran."
+      },
+      {
+        "id": "E",
+        "text": "Subkelas dapat memodifikasi atribut bertipe private milik kelas induk secara langsung dari dalam kodenya."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Atribut berstatus protected dapat diakses langsung oleh subkelas di dalam paket/pewarisannya. Polimorfisme dinamis memastikan method overriding dieksekusi sesuai instance nyata di runtime. Metode khusus subkelas (seperti gunakanPoin) tidak dapat dipanggil dari referensi bertipe kelas induk tanpa type casting eksplisit.",
+    "topic": "Pewarisan, Polimorfisme, & Hak Akses OOP",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-012",
+    "type": "single_choice",
+    "question": "Aplikasi penjualan menghitung harga akhir pada halaman kasir, REST API, dan laporan bulanan. Ketiga modul sebelumnya menduplikasi rumus diskon dan pajak yang sama. Setelah tarif PPN berubah, pengembang hanya memperbarui kode pada halaman kasir sehingga hasil pada API dan laporan menjadi selisih.\nRancangan rekayasa perangkat lunak yang paling tepat untuk mengatasi masalah tersebut adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "membuat tiga fungsi terpisah dengan rumus yang sama agar setiap modul berdiri sendiri secara otonom"
+      },
+      {
+        "id": "B",
+        "text": "membuat satu fungsi kalkulasi terpusat (DRY) dengan parameter yang diperlukan dan mengembalikan harga akhir untuk dipakai bersama"
+      },
+      {
+        "id": "C",
+        "text": "memindahkan seluruh kode antarmuka kasir, API, dan laporan ke dalam satu file tunggal tanpa parameter"
+      },
+      {
+        "id": "D",
+        "text": "menyimpan seluruh nilai harga dan pajak pada variabel global yang dapat dimutasi secara bebas oleh semua thread"
+      },
+      {
+        "id": "E",
+        "text": "menuliskan rumus perhitungan pada baris komentar agar setiap anggota tim dapat menyalinnya ulang"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Prinsip DRY (Don't Repeat Yourself) mengharuskan logika bisnis sentral (seperti pajak dan diskon) diisolasi ke dalam satu service/fungsi tunggal yang dapat digunakan ulang (reusable). Ketika terjadi perubahan regulasi pajak, pengembang hanya perlu mengubah satu titik (single point of change).",
+    "topic": "Prinsip DRY & Sentralisasi Logika Bisnis",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-013",
+    "type": "single_choice",
+    "question": "Sebuah gim memiliki entitas Pemain, Monster, dan PetPertahanan. Pemain dan Monster dapat bergerak dan menerima kerusakan. PetPertahanan tidak dapat bergerak, namun juga dapat menerima kerusakan. Setiap penyerang menghitung kerusakan dengan rumus berbeda. Arsitektur gim tidak boleh mengecek tipe objek menggunakan rangkaian percabangan 'if (obj instanceof ...)' setiap kali karakter baru ditambahkan.\nRancangan berorientasi objek yang paling tepat adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "menempatkan seluruh atribut dan perilaku pada satu kelas Monster, lalu mengaksesnya via variabel global"
+      },
+      {
+        "id": "B",
+        "text": "membuat semua objek wajib mewarisi kelas Pemain agar mendapatkan seluruh metode pergerakan"
+      },
+      {
+        "id": "C",
+        "text": "menerapkan antarmuka (interface) IDapatDiserang, pemisahan perilaku gerak, dan overriding metode penerima kerusakan"
+      },
+      {
+        "id": "D",
+        "text": "membuat kelas yang tidak berhubungan sama sekali dan menyalin fungsi pengurangan HP ke setiap kelas"
+      },
+      {
+        "id": "E",
+        "text": "membuat satu fungsi statis raksasa dengan puluhan switch-case berdasarkan string nama kelas"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Menggunakan Interface Segregation Principle dan Open-Closed Principle (OCP). Entitas yang dapat menerima damage mengimplementasikan antarmuka 'IDapatDiserang'. Entitas baru dapat ditambahkan tanpa harus merombak struktur kode pertempuran yang sudah ada.",
+    "topic": "Desain Berorientasi Objek & Open-Closed Principle",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-014",
+    "type": "single_choice",
+    "question": "Kode sumber aplikasi sekolah sebelumnya disimpan di laptop masing-masing anggota. Aset besar ditempatkan di penyimpanan cloud dengan satu akun bersama. Tim pernah kehilangan kode hasil kerja karena anggota menimpa berkas yang sama, dan saat sebuah laptop rusak, data tidak dapat dipulihkan.\nPerbaikan tata kelola rekayasa perangkat lunak yang paling tepat adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "menggunakan version control system (Git) dengan repositori remote terpusat, kontrol akses berbasis peran (RBAC), dan backup otomatis"
+      },
+      {
+        "id": "B",
+        "text": "mengirimkan seluruh folder proyek melalui aplikasi pesan instan setiap kali selesai jam kerja"
+      },
+      {
+        "id": "C",
+        "text": "mengganti nama setiap file dengan inisial pembuatnya tanpa riwayat commit"
+      },
+      {
+        "id": "D",
+        "text": "mengompresi proyek menjadi berkas ZIP harian lalu menghapus riwayat hari sebelumnya"
+      },
+      {
+        "id": "E",
+        "text": "mengunci semua kode hanya pada komputer ketua tim dan melarang anggota lain menyentuh repositori"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Version Control System (seperti Git dengan GitHub/GitLab) menyediakan pencatatan riwayat komprehensif, pelacakan branch, resolusi konflik penggabungan kode (merge conflict), dan pencadangan terdistribusi yang aman.",
+    "topic": "Version Control & Tata Kelola Repositori",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-015",
+    "type": "single_choice",
+    "question": "Sebuah perusahaan rintisan membangun platform reservasi lapangan olahraga. Desain UI/UX telah rampung, namun sistem belum memiliki logika untuk memeriksa ketersediaan jadwal secara real-time, menangani transaksi pemesanan bersamaan (race condition agar tidak terjadi double-booking), mengelola autentikasi JWT token, dan integrasi payment gateway.\nPeran profesi rekayasa perangkat lunak yang paling tepat untuk menangani tugas tersebut adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Back-End Developer"
+      },
+      {
+        "id": "B",
+        "text": "Technical Writer"
+      },
+      {
+        "id": "C",
+        "text": "Quality Assurance Engineer"
+      },
+      {
+        "id": "D",
+        "text": "UI/UX Designer"
+      },
+      {
+        "id": "E",
+        "text": "Database Administrator"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Back-End Developer bertanggung jawab atas arsitektur server, logika bisnis inti, integrasi API pihak ketiga (payment gateway), penanganan konkurensi database (ACID transaksi dan lock mitigasi race condition), serta otorisasi dan autentikasi pengguna.",
+    "topic": "Peran & Profesi Industri Perangkat Lunak",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-016",
+    "type": "single_choice",
+    "question": "Pada sesi game jam intensif, 8 workstation digunakan non-stop. Terlihat dua stopkontak disambung bertingkat (daisy-chaining), ventilasi udara PC terhalang tas, dan terdapat botol minuman terbuka tepat di samping kabel daya. Tiba-tiba salah satu terminal kabel mengeluarkan bau hangus dan letupan kecil.\nTindakan darurat pertama yang wajib dilakukan berdasarkan prinsip K3LH adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "segera mencabut komponen VGA di dalam casing tanpa mematikan saklar listrik utama"
+      },
+      {
+        "id": "B",
+        "text": "menghentikan aktivitas, memutus saklar sumber listrik utama secara aman, lalu menata ulang beban kelistrikan dan area kerja"
+      },
+      {
+        "id": "C",
+        "text": "menyalakan kipas angin tambahan dan menyiramkan air sedikit ke arah kabel yang berasap"
+      },
+      {
+        "id": "D",
+        "text": "menyingkirkan botol minuman tetapi tetap melanjutkan kompetisi dengan stopkontak yang sama"
+      },
+      {
+        "id": "E",
+        "text": "menutupi stopkontak yang terbakar dengan kain basah selagi arus listrik masih mengalir"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Prosedur baku tanggap darurat K3LH kelistrikan mewajibkan isolasi bahaya sesegera mungkin dengan memutus sumber arus listrik utama (MCB/saklar utama). Dilarang menyentuh kabel bertegangan atau menggunakan air pada kebakaran kelas C (elektrikal).",
+    "topic": "K3LH & Budaya Keselamatan Kerja Laboratorium",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-017",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMDkwZDE2Ii8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDAwMDAwIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIxMCIgcng9IjEwIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9Ijc2MCIgaGVpZ2h0PSIzMCIgcng9IjEwIiBmaWxsPSIjMWUyOTNiIi8+CiAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjE1IiByPSI1IiBmaWxsPSIjZWY0NDQ0Ii8+PGNpcmNsZSBjeD0iMzUiIGN5PSIxNSIgcj0iNSIgZmlsbD0iI2VhYjMwOCIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iMTUiIHI9IjUiIGZpbGw9IiMyMmM1NWUiLz4KICAgIDx0ZXh0IHg9Ijc1IiB5PSIxOSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+YmFzaCB0ZXJtaW5hbCDigJQgcGVuZ2VtYmFuZ0BsaW51eDogfi9hcHA8L3RleHQ+CiAgICAKICAgIDx0ZXh0IHg9IjI1IiB5PSI1NSIgZmlsbD0iIzRhZGU4MCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMS41Ij4kIHBpbmcgMTAuMjAuMS4xNTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1IiB5PSI3MyIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+NjQgYnl0ZXMgZnJvbSAxMC4yMC4xLjE1OiBpY21wX3NlcT0xIHR0bD02NCB0aW1lPTAuODUgbXMgKEJFUkhBU0lMKTwvdGV4dD4KICAgIAogICAgPHRleHQgeD0iMjUiIHk9Ijk4IiBmaWxsPSIjNGFkZTgwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExLjUiPiQgY3VybCBodHRwOi8vMTAuMjAuMS4xNTo4MDgwPC90ZXh0PgogICAgPHRleHQgeD0iMjUiIHk9IjExNiIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+SFRUUC8xLjEgMjAwIE9LIOKAlCB7InN0YXR1cyI6Im9ubGluZSIsInNlcnZpY2UiOiJhcGktc2Vrb2xhaCJ9IChCRVJIQVNJTCk8L3RleHQ+CiAgICAKICAgIDx0ZXh0IHg9IjI1IiB5PSIxNDEiIGZpbGw9IiNmODcxNzEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEuNSI+JCBuc2xvb2t1cCBhcGkuc2Vrb2xhaC5sb2NhbDwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1IiB5PSIxNTkiIGZpbGw9IiNlZjQ0NDQiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPjs7IGNvbm5lY3Rpb24gdGltZWQgb3V0OyBubyBzZXJ2ZXJzIGNvdWxkIGJlIHJlYWNoZWQgKFRJTUUtT1VUKTwvdGV4dD4KICAgIAogICAgPHRleHQgeD0iMjUiIHk9IjE4NCIgZmlsbD0iI2Y4NzE3MSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMS41Ij4kIGN1cmwgaHR0cDovL2FwaS5zZWtvbGFoLmxvY2FsOjgwODA8L3RleHQ+CiAgICA8dGV4dCB4PSIyNSIgeT0iMjAwIiBmaWxsPSIjZWY0NDQ0IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5jdXJsOiAoNikgQ291bGQgbm90IHJlc29sdmUgaG9zdDogYXBpLnNla29sYWgubG9jYWwgKEROUyBGQUlMVVJFKTwvdGV4dD4KICA8L3N2Zz4=",
+    "question": "Komputer pengembang memperoleh hasil pengujian konektivitas sebagai berikut:\n$ ping 10.20.1.15                     --> BERHASIL (latency 0.85ms)\n$ curl http://10.20.1.15:8080         --> BERHASIL (HTTP 200 OK)\n$ nslookup api.sekolah.local          --> TIME-OUT (Connection timed out)\n$ curl http://api.sekolah.local:8080  --> GAGAL (curl: could not resolve host)\nKonfigurasi alamat IP, subnet mask, dan gateway fisik klien terbukti valid. Analisis lapisan protokol OSI yang paling tepat adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "layanan DNS pada lapisan aplikasi (Application Layer) bermasalah sehingga nama domain tidak dapat dipetakan ke alamat IP"
+      },
+      {
+        "id": "B",
+        "text": "lapisan transport terganggu karena protokol TCP gagal menyelesaikan jabat tangan three-way handshake"
+      },
+      {
+        "id": "C",
+        "text": "lapisan internet terganggu karena paket IP ICMP diblokir total oleh router gateway"
+      },
+      {
+        "id": "D",
+        "text": "lapisan data link rusak sehingga kartu antarmuka jaringan (NIC) tidak dapat membentuk ethernet frame"
+      },
+      {
+        "id": "E",
+        "text": "web server pada port 8080 dalam kondisi mati atau port belum di-bind oleh aplikasi backend"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Koneksi via IP langsung berhasil pada ping (Network Layer) dan curl port 8080 (Transport/Application), yang membuktikan jaringan fisik dan service web normal. Kegagalan hanya terjadi saat resolusi nama 'api.sekolah.local', yang merupakan fungsi Domain Name System (DNS) pada Application Layer (OSI Layer 7).",
+    "topic": "Troubleshooting Model OSI & Layanan DNS",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-018",
+    "type": "single_choice",
+    "question": "Program mencari kode kursi tertentu pada matriks denah bioskop dua dimensi (Nested Loop Baris dan Kolom). Ketika kode kursi berhasil ditemukan, pemanggilan kata kunci 'break' hanya menghentikan perulangan kolom terdalam, sedangkan perulangan baris terluar tetap mengeksekusi iterasi sisa yang tidak lagi dibutuhkan.\nSolusi perbaikan kode yang paling bersih, elegan, dan mudah dipelihara adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "menambahkan perulangan ketiga di luar matriks untuk mengecek flag pencarian"
+      },
+      {
+        "id": "B",
+        "text": "membungkus algoritma pencarian di dalam sebuah fungsi dan langsung mengeksekusi instruksi 'return' saat data ditemukan"
+      },
+      {
+        "id": "C",
+        "text": "menghapus kata kunci break agar seluruh elemen matriks selalu diperiksa sampai indeks terakhir"
+      },
+      {
+        "id": "D",
+        "text": "mengganti seluruh struktur loop dengan ratusan blok if-else berantai secara manual"
+      },
+      {
+        "id": "E",
+        "text": "memodifikasi nilai kode yang dicari menjadi null saat pertama kali ditemukan"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cara paling clean code untuk keluar dari perulangan bertingkat (nested loops) tanpa menggunakan label goto atau flag boolean rumit adalah membungkus logika ke dalam fungsi terdedikasi dan memicu 'return' langsung saat target ditemukan.",
+    "topic": "Algoritma Perulangan Bersarang (Nested Loops)",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-019",
+    "type": "single_choice",
+    "question": "Sistem IoT greenhouse menerima data telemetri berkala. Setiap catatan memuat atribut: idSensor (String), waktuPerekaman (DateTime), suhu (Desimal/Float), kelembaban (Integer), dan statusAktif (Boolean). Sistem harus mengelola ribuan data, mengurutkannya berdasar waktu, dan memvalidasi tiap atribut sesuai tipe aslinya.\nRancangan struktur data yang paling tepat adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "satu string tunggal sangat panjang dengan koma sebagai pemisah tanpa struktur skema"
+      },
+      {
+        "id": "B",
+        "text": "satu variabel global tunggal yang nilainya ditimpa setiap kali sensor baru mengirim data"
+      },
+      {
+        "id": "C",
+        "text": "array satu dimensi bertipe integer di mana nilai desimal dibulatkan paksa"
+      },
+      {
+        "id": "D",
+        "text": "koleksi daftar objek/rekaman (Array/List of Class/Struct Objects) dengan tipe data komposit terdefinisi"
+      },
+      {
+        "id": "E",
+        "text": "lima array terpisah tanpa pengikat relasi kunci atau indeks penanda"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Menggunakan Array/List of Objects (atau Structs/DTO) menjamin integritas tipe data (type-safety), enkapsulasi entitas record, serta memudahkan pemrosesan algoritma sorting (seperti comparator berbasis DateTime).",
+    "topic": "Struktur Data Entitas Komposit & Rekaman",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-020",
+    "type": "category",
+    "question": "Analisis kode pewarisan kelas abstrak PerangkatPintar dengan subkelas LampuPintar dan KameraPengawas. Tentukan kategori Benar atau Salah untuk setiap pernyataan evaluasi konsep OOP berikut!",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Relasi antara LampuPintar terhadap PerangkatPintar memenuhi hubungan 'is-a' sehingga konsep pewarisan (inheritance) tepat diterapkan.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Pemanggilan super(id) di dalam konstruktor subkelas bertujuan meneruskan inisialisasi keadaan yang didefinisikan oleh kelas induk.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "2",
+        "text": "Karena atribut id berada pada kelas induk, subkelas LampuPintar dapat mengubah nilainya secara langsung meskipun modifier atribut induk bertipe private.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "explanation": "Pewarisan kelas memenuhi relasi 'is-a'. Pemanggilan konstruktor super() wajib dilakukan untuk inisialisasi state induk. Atribut berakses private pada kelas induk TIDAK PERNAH bisa dimodifikasi langsung oleh subkelas tanpa bantuan protected modifier atau setter/getter publik.",
+    "topic": "Prinsip Pewarisan & Konstruktor Super OOP",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-021",
+    "type": "single_choice",
+    "question": "Fungsi pemantau latensi jaringan diuji dengan nilai latensi = 230 ms, namun fungsi justru mengembalikan status salah yaitu 'Koneksi Baik'. Setelah dianalisis, kode tertulis sebagai berikut:\nif latensi >= 50: return 'Baik'\nelif latensi >= 100: return 'Sedang'\nelif latensi >= 200: return 'Buruk'\nelse: return 'Sangat Baik'\nPerbaikan logika percabangan yang paling tepat agar sistem bekerja benar adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "memindahkan pemeriksaan latensi >= 50 ke posisi setelah blok else"
+      },
+      {
+        "id": "B",
+        "text": "mengubah seluruh elif menjadi if yang berdiri sendiri tanpa pengelompokan"
+      },
+      {
+        "id": "C",
+        "text": "memeriksa kecocokan nilai eksak 50, 100, dan 200 tanpa menggunakan operator rentang perbandingan"
+      },
+      {
+        "id": "D",
+        "text": "mengurutkan urutan evaluasi kondisi dari ambang batas tertinggi ke terendah: >= 200 ('Buruk'), >= 100 ('Sedang'), >= 50 ('Baik')"
+      },
+      {
+        "id": "E",
+        "text": "mengonversi nilai variabel latensi menjadi string sebelum dievaluasi oleh if"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Pada struktur seleksi kondisi bertingkat menurun yang menggunakan operator '>=', pengecekan nilai wajib diurutkan dari nilai batas terbesar ke terkecil. Jika '>= 50' diletakkan paling atas, angka 230 ms akan langsung memenuhi syarat pertama dan blok elif berikutnya diabaikan.",
+    "topic": "Logika Percabangan & Urutan Evaluasi Kondisional",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-022",
+    "type": "single_choice",
+    "question": "Dua objek pemain dibuat di gim online: 'Raka' dan 'Sinta'. Ketika objek Raka terkena serangan monster, nilai variabel energi milik Sinta di memori ikut berkurang dari 100 menjadi 70. Setelah ditelusuri, pada kelas Pemain tertulis deklarasi: 'public static int energi = 100;'.\nPerbaikan rancangan atribut kelas yang paling tepat adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "menghapus kata kunci static, menjadikan energi sebagai atribut instans privat, dan menyediakan metode mutator/assessor tersendiri"
+      },
+      {
+        "id": "B",
+        "text": "memindahkan deklarasi energi ke variabel lokal di dalam metode terkenaSerangan()"
+      },
+      {
+        "id": "C",
+        "text": "mempertahankan kata kunci static, namun mereset nilainya menjadi 100 setiap kali objek baru dibuat"
+      },
+      {
+        "id": "D",
+        "text": "mengubah nama pemain menjadi variabel static agar perilakunya seragam"
+      },
+      {
+        "id": "E",
+        "text": "menghapus kelas Pemain dan membuat ratusan variabel global terpisah"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Kata kunci 'static' mengikat variabel ke level Kelas (shared memory) yang nilainya dibagi bersama oleh seluruh objek instance. Untuk menyimpan keadaan independen milik tiap entitas (Raka vs Sinta), variabel wajib dideklarasikan sebagai instance variable tanpa kata kunci static.",
+    "topic": "Ruang Lingkup Variabel Static vs Instance OOP",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-023",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIxMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMjAiIHk9IjE0IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgogICAgPHRleHQgeD0iMzIiIHk9IjM0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+UoiBLQUxLVUxBU0kgQUxPS0FTSSBJUCBTVEFUSVMgQ0lEUiAvMjcgKDE5Mi4xNjguNTAuNjQvMjcpPC90ZXh0PgogICAgCiAgICA8cmVjdCB4PSIyNSIgeT0iNTUiIHdpZHRoPSI3MTAiIGhlaWdodD0iMTQwIiByeD0iNiIgZmlsbD0iIzFlMjkzYjU1IiBzdHJva2U9IiM0NzU1NjkiLz4KICAgIDx0ZXh0IHg9IjQwIiB5PSI4MCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMiI+4oCiIFN1Ym5ldCBJRCA6IDx0c3BhbiBmaWxsPSIjZjhmYWZjIj4xOTIuMTY4LjUwLjY0PC90c3Bhbj4gfCBTdWJuZXQgTWFzazogPHRzcGFuIGZpbGw9IiMzOGJkZjgiPjI1NS4yNTUuMjU1LjIyNDwvdHNwYW4+PC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9IjEwMyIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMiI+4oCiIFJlbnRhbmcgSG9zdCBWYWxpZCA6IDx0c3BhbiBmaWxsPSIjNGFkZTgwIj4xOTIuMTY4LjUwLjY1IHMvZCAxOTIuMTY4LjUwLjk0PC90c3Bhbj48L3RleHQ+CiAgICA8dGV4dCB4PSI0MCIgeT0iMTI2IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIj7igKIgSVAgR2F0ZXdheSBSb3V0ZXIgOiA8dHNwYW4gZmlsbD0iI2UyZThmMCI+MTkyLjE2OC41MC42NSAoVGVycGFrYWkpPC90c3Bhbj48L3RleHQ+CiAgICA8dGV4dCB4PSI0MCIgeT0iMTQ5IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIj7igKIgS29tcHV0ZXIgRGV2IFBvb2wgOiA8dHNwYW4gZmlsbD0iI2Y1OWUwYiI+MTkyLjE2OC41MC43MCAtIDE5Mi4xNjguNTAuNzggKFRlcnBha2FpKTwvdHNwYW4+PC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9IjE3NSIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMi41IiBmb250LXdlaWdodD0iYm9sZCI+4q2QIFRhcmdldCBTZXJ2ZXIgSW50ZWdyYXNpOiBJUCAxOTIuMTY4LjUwLjkwIC8gTWFzayAyNTUuMjU1LjI1NS4yMjQgLyBHVyAxOTIuMTY4LjUwLjY1PC90ZXh0PgogIDwvc3ZnPg==",
+    "question": "Subnet jaringan staging pengujian menggunakan alamat 192.168.50.64/27. Router gateway menggunakan IP .65, sedangkan komputer tim QA menggunakan rentang IP .70 sampai .78. Administrator perlu memberikan alamat IP statis yang valid untuk Server Integrasi (CI/CD) pada subnet yang sama dan belum terpakai.\nKonfigurasi alamat IPv4 yang tepat untuk Server Integrasi tersebut adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "IP 192.168.50.90, Netmask 255.255.255.0, Gateway 192.168.50.64"
+      },
+      {
+        "id": "B",
+        "text": "IP 192.168.50.64, Netmask 255.255.255.224, Gateway 192.168.50.65"
+      },
+      {
+        "id": "C",
+        "text": "IP 192.168.50.95, Netmask 255.255.255.224, Gateway 192.168.50.65"
+      },
+      {
+        "id": "D",
+        "text": "IP 192.168.50.90, Netmask 255.255.255.224, Gateway 192.168.50.65"
+      },
+      {
+        "id": "E",
+        "text": "IP 192.168.50.96, Netmask 255.255.255.224, Gateway 192.168.50.65"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "CIDR /27 memiliki subnet mask 255.255.255.224 (blok ukuran 32 IP). Subnet 192.168.50.64 memiliki rentang host valid 192.168.50.65 s/d 192.168.50.94 (IP .64 adalah Network ID, .95 adalah Broadcast). IP 192.168.50.90 berada di dalam rentang valid dan belum digunakan.",
+    "topic": "Subnetting CIDR /27 & Alokasi IP Statis",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-024",
+    "type": "complex",
+    "question": "Diberikan arsitektur kelas: kelas Pengiriman memiliki metode biaya() yang mengembalikan 10000 dan info() yang mencetak hasil dari biaya(). Subkelas Reguler mewarisi kelas Pengiriman tanpa melakukan overriding terhadap metode biaya(). Di sisi lain, subkelas Kilat melakukan overriding metode biaya() menjadi mengembalikan 25000. Pilihlah SEMUA pernyataan polimorfisme yang benar! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jika subkelas Reguler tidak melakukan overriding terhadap biaya(), pemanggilan metode biaya() pada objek Reguler akan mengeksekusi metode milik kelas induk Pengiriman."
+      },
+      {
+        "id": "B",
+        "text": "Pemanggilan metode info() pada objek Kilat akan mencetak nilai biaya hasil perhitungan metode override milik Kilat (Rp25.000)."
+      },
+      {
+        "id": "C",
+        "text": "Pemanggilan metode biaya() di dalam info() menggunakan mekanisme dynamic method dispatch sesuai tipe objek nyata di memori."
+      },
+      {
+        "id": "D",
+        "text": "Objek Kilat dan Reguler tidak dapat disimpan bersama dalam satu array bertipe Pengiriman[] karena memiliki implementasi berbeda."
+      },
+      {
+        "id": "E",
+        "text": "Menambahkan metode baru di kelas Kilat secara otomatis mewariskannya ke kelas induk Pengiriman."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Konsep pewarisan memastikan metode induk dipanggil jika subkelas tidak melakukan override. Melalui polimorfisme dinamis (dynamic dispatch), pemanggilan metode virtual di dalam info() akan mengarah ke implementasi ter-override milik instance konkret (Kilat). Subkelas dapat disimpan bersama pada tipe referensi kelas induk.",
+    "topic": "Polimorfisme Dinamis & Dynamic Method Dispatch",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-025",
+    "type": "single_choice",
+    "question": "Manajemen proyek membutuhkan personel IT yang bertanggung jawab menyusun skenario kasus uji (test case), mendokumentasikan langkah reproduksi celah eror (bug tracking), menjalankan uji regresi otomatis, serta memastikan aplikasi koperasi sekolah memenuhi standar fungsional sebelum dirilis ke pengguna.\nProfesi yang paling tepat untuk menjalankan tugas tersebut adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Network Administrator"
+      },
+      {
+        "id": "B",
+        "text": "Quality Assurance (QA) Engineer"
+      },
+      {
+        "id": "C",
+        "text": "Front-End Developer"
+      },
+      {
+        "id": "D",
+        "text": "Product Illustrator"
+      },
+      {
+        "id": "E",
+        "text": "Database Administrator"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Quality Assurance (QA) Engineer berfokus pada pengendalian dan penjaminan mutu perangkat lunak, perancangan skenario pengujian fungsional/non-fungsional, verifikasi perbaikan bug, dan otomatisasi pengujian sistem.",
+    "topic": "Profesi QA & Pengujian Mutu Perangkat Lunak",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen"
+  },
+  {
+    "id": "PPLG-026",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIyMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjZWY0NDQ0IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMjAiIHk9IjE0IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzQ1MGEwYSIvPgogICAgPHRleHQgeD0iMzIiIHk9IjM0IiBmaWxsPSIjZmNhNWE1IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIj7imqDvuI8gQ1lCRVJTRUNVUklUWSBFWFBMT0lUOiBTUUwgSU5KRUNUSU9OIEFVVEhFTlRJQ0FUSU9OIEJZUEFTUzwvdGV4dD4KICAgIAogICAgPHJlY3QgeD0iMjUiIHk9IjU1IiB3aWR0aD0iNzEwIiBoZWlnaHQ9IjcwIiByeD0iNiIgZmlsbD0iIzE4MTgyNSIgc3Ryb2tlPSIjZWY0NDQ0Ii8+CiAgICA8dGV4dCB4PSI0MCIgeT0iNzgiIGZpbGw9IiM5NGEzYjgiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEuNSI+SW5wdXQgRm9ybSBMb2dpbjogVXNlcm5hbWU6IDx0c3BhbiBmaWxsPSIjZjg3MTcxIiBmb250LXdlaWdodD0iYm9sZCI+YWRtaW4nIE9SICcxJz0nMScgLS0gPC90c3Bhbj4gfCBQYXNzd29yZDogPHRzcGFuIGZpbGw9IiNmODcxNzEiPmFwYVNhamE8L3RzcGFuPjwvdGV4dD4KICAgIDx0ZXh0IHg9IjQwIiB5PSIxMDMiIGZpbGw9IiNjYmQ1ZTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEuNSI+UXVlcnkgQmFja2VuZCA6IDx0c3BhbiBmaWxsPSIjZjU5ZTBiIj5TRUxFQ1QgKiBGUk9NIHVzZXJzIFdIRVJFIHVzZXIgPSAnPC90c3Bhbj48dHNwYW4gZmlsbD0iI2Y4NzE3MSIgZm9udC13ZWlnaHQ9ImJvbGQiPmFkbWluJyBPUiAnMSc9JzEnIC0tPC90c3Bhbj48dHNwYW4gZmlsbD0iI2Y1OWUwYiI+JyBBTkQgcGFzcyA9ICcuLi4nPC90c3Bhbj48L3RleHQ+CgogICAgPHJlY3QgeD0iMjUiIHk9IjEzNSIgd2lkdGg9IjcxMCIgaGVpZ2h0PSI3MCIgcng9IjYiIGZpbGw9IiMxZTI5M2I2NiIgc3Ryb2tlPSIjMTBiOTgxIi8+CiAgICA8dGV4dCB4PSI0MCIgeT0iMTU4IiBmaWxsPSIjMzRkMzk5IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+boe+4jyBNSVRJR0FTSSBSRUtBWUFTQSAoUFJFUEFSRUQgU1RBVEVNRU5UIC8gUEFSQU1FVEVSSVpFRCBRVUVSWSk6PC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9IjE4MCIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMS41Ij5QcmVwYXJlZFN0YXRlbWVudCBzdG10ID0gY29ubi5wcmVwYXJlU3RhdGVtZW50KCJTRUxFQ1QgKiBGUk9NIHVzZXJzIFdIRVJFIHVzZXIgPSA/IEFORCBwYXNzID0gPyIpOzwvdGV4dD4KICAgIDx0ZXh0IHg9IjQwIiB5PSIxOTYiIGZpbGw9IiNhNmUzYTEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiPklucHV0IHBlbmdndW5hIGRpcGVybGFrdWthbiBzZWJhZ2FpIGxpdGVyYWwgZGF0YSBzdHJpbmcsIGJ1a2FuIGJhZ2lhbiBzaW50YWtzIFNRTCB5YW5nIGRhcGF0IGRpZWtzZWt1c2kuPC90ZXh0PgogIDwvc3ZnPg==",
+    "question": "Seorang peretas menguji celah pada endpoint login aplikasi kasir dengan menginput teks payload:\nUsername: admin' OR '1'='1' -- \nPassword: sembarangPassword\nAkibatnya, peretas berhasil masuk ke sistem sebagai akun Administrator tanpa mengetahui password asli. Kerentanan ini terjadi karena pengembang menggunakan teknik string concatenation untuk merangkai kueri SQL di backend.\nLangkah remediasi rekayasa paling fundamental dan standar industri untuk menutup celah tersebut adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "menonaktifkan akun admin dan mewajibkan username berisi minimal 20 karakter"
+      },
+      {
+        "id": "B",
+        "text": "menerapkan Prepared Statements dengan Parameterized Queries sehingga input pengguna tidak dievaluasi sebagai kode perintah SQL"
+      },
+      {
+        "id": "C",
+        "text": "menambahkan validasi JavaScript di browser klien agar tanda kutip tunggal tidak dapat diketik"
+      },
+      {
+        "id": "D",
+        "text": "mengganti port database MySQL dari port default 3306 ke port acak 9999"
+      },
+      {
+        "id": "E",
+        "text": "mengenkripsi seluruh database menggunakan algoritma Base64"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "SQL Injection Authentication Bypass terjadi karena input mentah digabungkan langsung ke string query, memungkinkan penyerang mengubah logika klausa WHERE (1=1 selalu true, dan tanda '--' mengabaikan verifikasi password). Remediasi standar industri wajib menggunakan Prepared Statements / Parameterized Queries di mana mesin basis data memisahkan parsing instruksi kode dari nilai data literal.",
+    "topic": "Cybersecurity: SQL Injection & Parameterized Query",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Soal Bobol Resmi & OWASP Top 10"
+  },
+  {
+    "id": "PPLG-027",
+    "type": "complex",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIxMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjZjU5ZTBiIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMjAiIHk9IjE0IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgogICAgPHRleHQgeD0iMzIiIHk9IjM0IiBmaWxsPSIjZmJiZjI0IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIj7wn5KJIFZFS1RPUiBTRVJBTkdBTjogU1RPUkVEIENST1NTLVNJVEUgU0NSSVBUSU5HIChYU1MpICZhbXA7IE1JVElHQVNJIENTUDwvdGV4dD4KICAgIAogICAgPHJlY3QgeD0iMjUiIHk9IjU1IiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjEzNSIgcng9IjYiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iI2VmNDQ0NCIvPgogICAgPHRleHQgeD0iMzUiIHk9Ijc4IiBmaWxsPSIjZjg3MTcxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjEuIFBlbnllcmFuZyAvIEF0dGFja2VyPC90ZXh0PgogICAgPHRleHQgeD0iMzUiIHk9IjEwMCIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMCI+SW5qZWN0IGtvbWVudGFyIGphaGF0OjwvdGV4dD4KICAgIDx0ZXh0IHg9IjM1IiB5PSIxMjAiIGZpbGw9IiNmY2E1YTUiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iOS41Ij4mbHQ7c2NyaXB0Jmd0O2ZldGNoKCcvL2hhY2tlci9jPycrPC90ZXh0PgogICAgPHRleHQgeD0iMzUiIHk9IjEzNSIgZmlsbD0iI2ZjYTVhNSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSI5LjUiPmRvY3VtZW50LmNvb2tpZSkmbHQ7L3NjcmlwdCZndDs8L3RleHQ+CgogICAgPHRleHQgeD0iMjU1IiB5PSIxMjUiIGZpbGw9IiM2MGE1ZmEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSJib2xkIj7inpQ8L3RleHQ+CgogICAgPHJlY3QgeD0iMjc1IiB5PSI1NSIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMzUiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiNmNTllMGIiLz4KICAgIDx0ZXh0IHg9IjI4NSIgeT0iNzgiIGZpbGw9IiNmYmJmMjQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+Mi4gQmFzaXMgRGF0YSBBcGxpa2FzaTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI4NSIgeT0iMTAwIiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMCI+S29tZW50YXIgdGVyc2ltcGFuIHRhbnBhIHNhbml0YXNpLjwvdGV4dD4KICAgIDx0ZXh0IHg9IjI4NSIgeT0iMTI1IiBmaWxsPSIjZjg3MTcxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwIj5UYWJlbDogcmV2aWV3c19naW08L3RleHQ+CiAgICA8dGV4dCB4PSIyODUiIHk9IjE0NSIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiPlBheWxvYWQgYWt0aWYgbWVudW5nZ3Uga29yYmFuLjwvdGV4dD4KCiAgICA8dGV4dCB4PSI0ODUiIHk9IjEyNSIgZmlsbD0iIzYwYTVmYSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9ImJvbGQiPuKelDwvdGV4dD4KCiAgICA8cmVjdCB4PSI1MDUiIHk9IjU1IiB3aWR0aD0iMjMwIiBoZWlnaHQ9IjEzNSIgcng9IjYiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzEwYjk4MSIvPgogICAgPHRleHQgeD0iNTE1IiB5PSI3OCIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj4zLiBLb3JiYW4gLyBQZXJhbWJhbjwvdGV4dD4KICAgIDx0ZXh0IHg9IjUxNSIgeT0iOTgiIGZpbGw9IiNlMmU4ZjAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIj5TY3JpcHQgdGVyZWtzZWt1c2kgb3RvbWF0aXMuPC90ZXh0PgogICAgPHRleHQgeD0iNTE1IiB5PSIxMjAiIGZpbGw9IiMzNGQzOTkiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAiPlNvbHVzaSBQZW5jZWdhaGFuOjwvdGV4dD4KICAgIDx0ZXh0IHg9IjUxNSIgeT0iMTM4IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjkuNSI+4oCiIENvbnRlbnQtU2VjdXJpdHktUG9saWN5PC90ZXh0PgogICAgPHRleHQgeD0iNTE1IiB5PSIxNTMiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iOS41Ij7igKIgSHR0cE9ubHkgQ29va2llIEZsYWc8L3RleHQ+CiAgICA8dGV4dCB4PSI1MTUiIHk9IjE2OCIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSI5LjUiPuKAoiBET01QdXJpZnkgLyBIVE1MIEVzY2FwZTwvdGV4dD4KICA8L3N2Zz4=",
+    "question": "Sebuah platform forum gim komunitas rentan terhadap serangan Stored Cross-Site Scripting (XSS). Penyerang berhasil mengunggah skrip berbahaya pada kolom ulasan yang mencuri cookie sesi autentikasi setiap pemain yang membuka profil forum tersebut. Pilihlah SEMUA mekanisme pertahanan berlapis (defense-in-depth) yang tepat untuk memitigasi serangan XSS tersebut! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menerapkan HTTP Header Content-Security-Policy (CSP) yang membatasi eksekusi skrip inline yang tidak terotorisasi."
+      },
+      {
+        "id": "B",
+        "text": "Menambahkan atribut HttpOnly pada cookie sesi agar cookie tidak dapat dibaca oleh script JavaScript (document.cookie) di browser."
+      },
+      {
+        "id": "C",
+        "text": "Melakukan sanitasi HTML (HTML escaping/DOMPurify) terhadap seluruh data input pengguna sebelum dirender ke halaman antarmuka."
+      },
+      {
+        "id": "D",
+        "text": "Mengganti seluruh protokol API dari JSON menjadi file XML tanpa enkripsi."
+      },
+      {
+        "id": "E",
+        "text": "Mempercepat waktu sewa IP DHCP pada router jaringan sekolah."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Mitigasi XSS berlapis mencakup: 1) Context-aware output encoding / HTML escaping (DOMPurify) agar tag <script> ditampilkan sebagai teks aman, 2) Cookie flag 'HttpOnly' untuk mencegah pencurian token sesi via document.cookie, dan 3) Header Content-Security-Policy (CSP) untuk memblokir script injection yang tidak tepercaya.",
+    "topic": "Cybersecurity: Stored XSS & Pertahanan Browser",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Soal Bobol Resmi & OWASP Top 10"
+  },
+  {
+    "id": "PPLG-028",
+    "type": "complex",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIxMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMjAiIHk9IjE0IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgogICAgPHRleHQgeD0iMzIiIHk9IjM0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+UkSBBTkFUT01JIEpTT04gV0VCIFRPS0VOIChKV1QpICZhbXA7IENFTEFIIEtFTEVNQUhBTiBTSUdOQVRVUkUgJ05PTkUnPC90ZXh0PgogICAgCiAgICA8cmVjdCB4PSIyNSIgeT0iNTUiIHdpZHRoPSIyMjUiIGhlaWdodD0iMTM1IiByeD0iNiIgZmlsbD0iI2VmNDQ0NDIyIiBzdHJva2U9IiNlZjQ0NDQiLz4KICAgIDx0ZXh0IHg9IjM1IiB5PSI3OCIgZmlsbD0iI2Y4NzE3MSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjEuIEhFQURFUiAoTWVyYWgpPC90ZXh0PgogICAgPHRleHQgeD0iMzUiIHk9Ijk4IiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwIj57ImFsZyI6ICJub25lIiwgInR5cCI6ICJKV1QifTwvdGV4dD4KICAgIDx0ZXh0IHg9IjM1IiB5PSIxMjUiIGZpbGw9IiNmODcxNzEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIj7imqDvuI8gQ2VsYWggS3JpdGlzOiBBbGdvcml0bWEgIm5vbmUiIG1lbWF0aWthbiB2ZXJpZmlrYXNpIGtyaXB0b2dyYWZpIHNpZ25hdHVyZSE8L3RleHQ+CgogICAgPHJlY3QgeD0iMjY1IiB5PSI1NSIgd2lkdGg9IjIyNSIgaGVpZ2h0PSIxMzUiIHJ4PSI2IiBmaWxsPSIjYTg1NWY3MjIiIHN0cm9rZT0iI2E4NTVmNyIvPgogICAgPHRleHQgeD0iMjc1IiB5PSI3OCIgZmlsbD0iI2MwODRmYyIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjIuIFBBWUxPQUQgKFVuZ3UpPC90ZXh0PgogICAgPHRleHQgeD0iMjc1IiB5PSI5OCIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMCI+eyJzdWIiOiAidXNlcjEyMyIsICJyb2xlIjogImFkbWluIn08L3RleHQ+CiAgICA8dGV4dCB4PSIyNzUiIHk9IjEyNSIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiPkRhdGEga2xhaW0gaWRlbnRpdGFzIHBlbmdndW5hIGRhbiBoYWsgYWtzZXMgcGVyYW4gKHJvbGUpLjwvdGV4dD4KCiAgICA8cmVjdCB4PSI1MDUiIHk9IjU1IiB3aWR0aD0iMjI1IiBoZWlnaHQ9IjEzNSIgcng9IjYiIGZpbGw9IiMxMGI5ODEyMiIgc3Ryb2tlPSIjMTBiOTgxIi8+CiAgICA8dGV4dCB4PSI1MTUiIHk9Ijc4IiBmaWxsPSIjMzRkMzk5IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+My4gU0lHTkFUVVJFIChIaWphdSk8L3RleHQ+CiAgICA8dGV4dCB4PSI1MTUiIHk9Ijk4IiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwIj5ITUFDU0hBMjU2KHNlY3JldEtleSk8L3RleHQ+CiAgICA8dGV4dCB4PSI1MTUiIHk9IjEyNSIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAiPk1lbmphbWluIGludGVncml0YXMgZGF0YSBhZ2FyIHBheWxvYWQgdGlkYWsgZGFwYXQgZGl1YmFoIG9sZWggcGloYWsgbHVhci48L3RleHQ+CiAgPC9zdmc+",
+    "question": "Pada arsitektur microservices berbasis RESTful API, otentikasi menggunakan JSON Web Token (JWT). Penyerang mengubah payload token dari role 'siswa' menjadi 'administrator', lalu mengubah header token menjadi {\"alg\": \"none\"} dan menghapus bagian signature. Server menerima token tersebut dan memberikan akses penuh.\nPilihlah SEMUA penyebab celah keamanan dan langkah perbaikan yang tepat! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pustaka JWT server memiliki kerentanan karena mempercayai algoritma 'none' dan melewatkan proses verifikasi tanda tangan kriptografi."
+      },
+      {
+        "id": "B",
+        "text": "Server wajib secara eksplisit hanya menerima algoritma tanda tangan yang telah ditentukan (misal: HS256 atau RS256) dan menolak algoritma 'none'."
+      },
+      {
+        "id": "C",
+        "text": "Kunci rahasia (secret key) penandatanganan token wajib disimpan aman di environment variable server dan memiliki entropi tinggi."
+      },
+      {
+        "id": "D",
+        "text": "JWT adalah protokol yang tidak aman sehingga harus diganti dengan penyimpanan password mentah di LocalStorage browser."
+      },
+      {
+        "id": "E",
+        "text": "Signature JWT bersifat opsional sehingga penyerang sah menghapusnya pada protokol HTTP biasa."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Kerentanan klasik JWT 'alg: none' terjadi jika backend parser menerima klaim algoritma dari klien tanpa validasi whitelist (sehingga mematikan signature check). Backend wajib membatasi algoritma hanya pada algoritma aman yang ditentukan di server (misal HS256/RS256) serta memverifikasi integritas payload.",
+    "topic": "Cybersecurity: Broken Authentication & JWT Security",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Soal Bobol Resmi & OWASP Top 10"
+  },
+  {
+    "id": "PPLG-029",
+    "type": "single_choice",
+    "question": "Seorang pengguna membuka situs web jebakan saat masih dalam kondisi login di aplikasi bank sekolah. Situs jebakan tersebut memuat elemen gambar tersembunyi:\n<img src=\"http://bank-sekolah.local/api/transfer?keRekening=9999&amp;nominal=500000\" style=\"display:none\" />\nPeramban secara otomatis menyertakan cookie sesi pengguna yang sah ke permintaan tersebut, sehingga saldo pengguna terpotong tanpa persetujuannya.\nJenis serangan siber ini dan teknik pencegahannya yang paling tepat adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "serangan Man-in-the-Middle (MitM); dicegah dengan memperbarui driver kartu Wi-Fi"
+      },
+      {
+        "id": "B",
+        "text": "serangan Cross-Site Request Forgery (CSRF); dicegah dengan mengimplementasikan Anti-CSRF Token unik dan atribut cookie SameSite=Strict"
+      },
+      {
+        "id": "C",
+        "text": "serangan SQL Injection; dicegah dengan mengganti tipe data nominal menjadi integer"
+      },
+      {
+        "id": "D",
+        "text": "serangan Distributed Denial of Service (DDoS); dicegah dengan mematikan firewall server"
+      },
+      {
+        "id": "E",
+        "text": "serangan Buffer Overflow; dicegah dengan memperbesar memori RAM server"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Serangan ini adalah Cross-Site Request Forgery (CSRF), di mana penyerang memanfaatkan kredensial sesi browser korban yang masih aktif untuk mengeksekusi aksi ilegal ke server target. Pencegahannya adalah mewajibkan Anti-CSRF Synchronizer Token rahasia yang tidak dapat dipalsukan oleh domain asing, menggunakan metode mutasi POST/PUT yang aman, dan menyematkan atribut cookie SameSite=Strict atau Lax.",
+    "topic": "Cybersecurity: Cross-Site Request Forgery (CSRF)",
+    "difficulty": "hard",
+    "source": "TKA PPLG Soal Bobol Resmi & OWASP Top 10"
+  },
+  {
+    "id": "PPLG-030",
+    "type": "category",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIxMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMjAiIHk9IjE0IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjMwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIvPgogICAgPHRleHQgeD0iMzIiIHk9IjM0IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+boe+4jyBBUlNJVEVLVFVSIFJBVEUgTElNSVRJTkcgLyBUT0tFTiBCVUNLRVQgREVOR0FOIFJFVkVSU0UgUFJPWFkgJmFtcDsgUkVESVM8L3RleHQ+CiAgICAKICAgIDxyZWN0IHg9IjMwIiB5PSI1NSIgd2lkdGg9IjE4MCIgaGVpZ2h0PSIxMzUiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiNlZjQ0NDQiLz4KICAgIDx0ZXh0IHg9IjQwIiB5PSI3OCIgZmlsbD0iI2Y4NzE3MSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj5CcnV0ZSBGb3JjZSBJbmZsdXg8L3RleHQ+CiAgICA8dGV4dCB4PSI0MCIgeT0iMTAwIiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwIj4xLjAwMCByZXEvZGV0aWs8L3RleHQ+CiAgICA8dGV4dCB4PSI0MCIgeT0iMTI1IiBmaWxsPSIjZmNhNWE1IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5LjUiPlNlcmFuZ2FuIHRlYmFrIHBhc3N3b3JkIGxvZ2luIG1hc3NhbCBkYXJpIGJvdG5ldC48L3RleHQ+CgogICAgPHRleHQgeD0iMjI1IiB5PSIxMjUiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTYiPuKelDwvdGV4dD4KCiAgICA8cmVjdCB4PSIyNDUiIHk9IjU1IiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjEzNSIgcng9IjYiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzM4YmRmOCIvPgogICAgPHRleHQgeD0iMjU1IiB5PSI3OCIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj5OZ2lueCBHYXRld2F5ICsgUmVkaXMgU3RvcmU8L3RleHQ+CiAgICA8dGV4dCB4PSIyNTUiIHk9Ijk4IiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwIj5Ub2tlbiBCdWNrZXQ6IExpbWl0IDUgcmVxL21lbml0IHBlciBJUDwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1NSIgeT0iMTI1IiBmaWxsPSIjNGFkZTgwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwIj5IVFRQIDQyOSBUb28gTWFueSBSZXF1ZXN0czwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1NSIgeT0iMTQ1IiBmaWxsPSIjOTRhM2I4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5LjUiPk1lbWJlbmR1bmcgYmViYW4gc2VydmVyIHV0YW1hIGRhbiBtZW5ndW5jaSBzZW1lbnRhcmEgYWt1biB5YW5nIGRpc2VyYW5nLjwvdGV4dD4KCiAgICA8dGV4dCB4PSI1MjAiIHk9IjEyNSIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxNiI+4p6UPC90ZXh0PgoKICAgIDxyZWN0IHg9IjU0MCIgeT0iNTUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTM1IiByeD0iNiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjMTBiOTgxIi8+CiAgICA8dGV4dCB4PSI1NTAiIHk9Ijc4IiBmaWxsPSIjMzRkMzk5IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPkJhY2tlbmQgU2VydmVyPC90ZXh0PgogICAgPHRleHQgeD0iNTUwIiB5PSIxMDAiIGZpbGw9IiNlMmU4ZjAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwIj5LYXBhc2l0YXMgQW1hbjwvdGV4dD4KICAgIDx0ZXh0IHg9IjU1MCIgeT0iMTI1IiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSI5LjUiPkhhbnlhIHBlcm1pbnRhYW4gdGVydmVyaWZpa2FzaSB5YW5nIGRpcHJvc2VzIG9sZWggZGF0YWJhc2UuPC90ZXh0PgogIDwvc3ZnPg==",
+    "question": "Analisis sistem pertahanan backend terhadap serangan Brute Force Login dan DoS menggunakan Reverse Proxy (Nginx) dan In-Memory Cache (Redis). Tentukan kategori Benar atau Salah untuk setiap pernyataan arsitektur keamanan berikut!",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Menerapkan algoritma Token Bucket atau Leaky Bucket pada Nginx untuk membatasi permintaan maksimal 5 kali per menit per alamat IP efektif meredam serangan credential stuffing massal.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Setelah terjadi 5 kali kegagalan login berturut-turut, sistem direkomendasikan mengunci sementara akun (account lockout) atau memicu verifikasi CAPTCHA.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "2",
+        "text": "Mengabaikan rate limiting pada endpoint API autentikasi tidak berbahaya selama server database memiliki kapasitas penyimpanan hard disk di atas 10 Terabyte.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "explanation": "Rate limiting dan throttling adalah pilar pertahanan krusial untuk mencegah botnet menghabiskan sumber daya komputasi melalui serangan brute force password. Kapasitas harddisk tidak ada hubungannya dengan mitigasi serangan exhaustion CPU/koneksi database.",
+    "topic": "Cybersecurity: Rate Limiting & Anti-Brute Force",
+    "difficulty": "hard",
+    "source": "TKA PPLG Soal Bobol Resmi & OWASP Top 10"
+  },
+  {
+    "id": "PPLG-031",
+    "type": "single_choice",
+    "question": "Pengembang tidak sengaja meng-commit berkas '.env' yang memuat AWS_SECRET_KEY dan DATABASE_PASSWORD ke repositori publik GitHub. Pengembang tersebut kemudian membuat commit baru yang menghapus berkas '.env' tersebut dan melakukan 'git push'.\nBeberapa jam kemudian, akun cloud sekolah dibobol peretas dan disalahgunakan untuk menambang kripto. Mengapa insiden ini tetap dapat terjadi padahal berkas '.env' sudah dihapus pada commit terakhir?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Git secara otomatis membagikan berkas terhapus ke jaringan Bluetooth di sekitar komputer"
+      },
+      {
+        "id": "B",
+        "text": "Riwayat commit Git bersifat persisten dan abadi sehingga peretas dapat melihat riwayat perubahan (commit history) pada commit sebelumnya untuk mengekstrak kredensial"
+      },
+      {
+        "id": "C",
+        "text": "Peretas menebak password tersebut secara acak tanpa melihat repositori GitHub"
+      },
+      {
+        "id": "D",
+        "text": "Berkas .env otomatis terkonversi menjadi halaman web publik oleh search engine"
+      },
+      {
+        "id": "E",
+        "text": "Perintah git push hanya menyalin nama file tanpa kontennya"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Sistem Git mencatat riwayat snapshot setiap commit secara permanen. Menghapus file pada commit baru (git rm) TIDAK menghapus data dari commit sebelumnya di git tree. Peretas menggunakan automated scraper untuk memindai commit history. Solusinya: segera rotasi (ganti) credential yang bocor, gunakan git-filter-repo/BFG Repo-Cleaner untuk membersihkan history, dan selalu daftarkan file rahasia ke .gitignore.",
+    "topic": "DevSecOps: Git History & Manajemen Rahasia",
+    "difficulty": "hard",
+    "source": "TKA PPLG Soal Bobol Resmi & OWASP Top 10"
+  },
+  {
+    "id": "PPLG-032",
+    "type": "complex",
+    "question": "Kueri SQL pencarian data siswa pada tabel yang memiliki 1.000.000 baris berjalan sangat lambat (membutuhkan waktu 8,5 detik). Saat pengembang menjalankan perintah 'EXPLAIN SELECT * FROM siswa WHERE nisn = '0058291823';', hasil menunjukkan kolom 'type: ALL' dan 'rows: 1000000'.\nPilihlah SEMUA analisis teknis dan solusi optimasi basis data yang tepat! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nilai 'type: ALL' menandakan database melakukan Full Table Scan (memindai satu per satu seluruh 1 juta baris data)."
+      },
+      {
+        "id": "B",
+        "text": "Membuat indeks B-Tree pada kolom nisn (CREATE INDEX idx_siswa_nisn ON siswa(nisn);) akan menurunkan kompleksitas pencarian dari O(N) menjadi O(log N)."
+      },
+      {
+        "id": "C",
+        "text": "Setelah indeks dibuat, nilai 'type' pada hasil EXPLAIN akan berubah menjadi 'const' atau 'ref' dengan 'rows: 1'."
+      },
+      {
+        "id": "D",
+        "text": "Menghapus database dan menuliskan data ke file teks Notepad akan membuat pencarian lebih cepat."
+      },
+      {
+        "id": "E",
+        "text": "Indeks basis data sebaiknya ditambahkan ke seluruh 100 kolom tanpa pertimbangan karena indeks tidak membutuhkan memori tambahan."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Full Table Scan ('type: ALL') adalah penyebab utama lambatnya query pada tabel masif. Menambahkan indeks B-Tree pada kolom yang sering dicari dalam klausa WHERE memungkinkan mesin SQL langsung menemukan pointer baris data secara instan dalam hitungan milidetik.",
+    "topic": "Basis Data: Optimasi Kueri & Indeks B-Tree",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Soal Bobol Resmi & OWASP Top 10"
+  },
+  {
+    "id": "PPLG-033",
+    "type": "single_choice",
+    "question": "Pada gim tembak-menembak (bullet hell), terdapat 2.000 peluru dan 500 monster di layar sekaligus. Jika deteksi tabrakan (collision detection) dilakukan dengan membandingkan setiap peluru terhadap setiap monster secara naif, sistem harus melakukan 1.000.000 pemeriksaan tabrakan per frame (O(N*M)) yang menyebabkan frame rate gim drop drastis hingga 5 FPS.\nTeknik algoritma optimasi spasial dalam Game Development yang paling tepat untuk mengatasi masalah tersebut adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spatial Partitioning (seperti Quadtree atau Spatial Hashing Grid) untuk membatasi deteksi tabrakan hanya pada objek di sel area yang sama"
+      },
+      {
+        "id": "B",
+        "text": "menghapus seluruh monster dari gim agar frame rate kembali 60 FPS"
+      },
+      {
+        "id": "C",
+        "text": "mengubah warna latar belakang gim menjadi hitam pekat"
+      },
+      {
+        "id": "D",
+        "text": "menjalankan gim di mode fullscreen tanpa mengubah struktur algoritma"
+      },
+      {
+        "id": "E",
+        "text": "menaikkan kecepatan peluru menjadi 10 kali lipat"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Algoritma Spatial Partitioning (seperti Quadtree dalam 2D atau Octree dalam 3D dan Spatial Hashing) membagi ruang dunia gim menjadi kuadran-kuadran. Deteksi tabrakan hanya dihitung antar entitas yang menempati sel kuadran spasial yang sama, memangkas kompleksitas dari O(N^2) menjadi mendekati O(N log N).",
+    "topic": "Pengembangan Gim: Optimasi Spasial & Collision Detection",
+    "difficulty": "hard",
+    "source": "TKA PPLG Soal Bobol Resmi & OWASP Top 10"
+  },
+  {
+    "id": "PPLG-034",
+    "type": "category",
+    "question": "Analisis penerapan pola ketahanan sistem (Resilience Pattern) Circuit Breaker pada komunikasi antar-microservices aplikasi e-commerce. Tentukan kategori Benar atau Salah untuk setiap pernyataan arsitektur berikut!",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Status 'Open' pada Circuit Breaker secara langsung menggagalkan (fast-fail) permintaan baru ke layanan upstream yang sedang down tanpa menunggu time-out koneksi habis.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Pola Circuit Breaker mencegah terjadinya efek domino (cascading failure) di mana matinya satu service pembayaran melumpuhkan seluruh thread pool pada service utama.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "2",
+        "text": "Pada status 'Half-Open', Circuit Breaker melarang seluruh trafik uji coba sampai server di-restart secara manual oleh administrator.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      }
+    ],
+    "explanation": "Circuit Breaker memiliki 3 state: Closed (normal), Open (gagal langsung saat ambang kegagalan tercapai), dan Half-Open (mengizinkan sejumlah kecil request sampel untuk mengecek apakah service upstream sudah pulih). Ini mencegah cascading failure pada arsitektur terdistribusi.",
+    "topic": "Arsitektur Perangkat Lunak: Circuit Breaker Pattern",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Soal Bobol Resmi & OWASP Top 10"
+  },
+  {
+    "id": "PPLG-035",
+    "type": "single_choice",
+    "question": "Seorang karyawan kantor pengembang perangkat lunak menerima email yang mengaku dari 'Direktur HRD' dengan lampiran bernama 'Update_Gaji_Bonus.docx.exe'. Saat berkas dibuka, komputer mulai mengenkripsi seluruh file proyek dan meminta tebusan mata uang kripto (serangan Ransomware).\nBerdasarkan kerangka kerja penanganan insiden siber NIST (Computer Security Incident Handling), langkah isolasi awal yang paling tepat dilakukan sesaat setelah serangan ransomware terdeteksi aktif adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "segera membayar tebusan menggunakan uang kas perusahaan"
+      },
+      {
+        "id": "B",
+        "text": "memutuskan segera sambungan jaringan fisik (cabut kabel LAN / matikan Wi-Fi) pada komputer yang terinfeksi untuk mencegah penyebaran lateral ke komputer lain di jaringan"
+      },
+      {
+        "id": "C",
+        "text": "mengirimkan email peringatan ke seluruh kontak perusahaan dengan melampirkan berkas ransomware tersebut"
+      },
+      {
+        "id": "D",
+        "text": "merestart komputer berulang kali sampai virus menghilang sendiri"
+      },
+      {
+        "id": "E",
+        "text": "menghapus file backup offline yang tersimpan di brankas"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Fase Penahanan (Containment) dalam standar NIST Incident Response mewajibkan isolasi perangkat yang terinfeksi dari jaringan lokal sesegera mungkin (memutus kabel ethernet dan koneksi nirkabel) untuk mencegah ransomware melakukan pemindaian lateral (lateral movement) dan mengenkripsi server file bersama (shared drives/SMB) di jaringan internal.",
+    "topic": "K3LH & Manajemen Insiden Keamanan Siber (NIST)",
+    "difficulty": "medium",
+    "source": "TKA PPLG Soal Bobol Resmi & OWASP Top 10"
+  },
+  {
+    "id": "PPLG-036",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjUwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjI1MCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMzIiIHk9IjMyIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+TiiBESUFHUkFNIEFMSVIgKEZMT1dDSEFSVCk6IExPT1BJTkcgREVOR0FOIEtPTkRJU0kgUEVSQ0FCQU5HQU48L3RleHQ+CiAgICAKICAgIDwhLS0gU1RBUlQgLS0+CiAgICA8cmVjdCB4PSI1MCIgeT0iNTUiIHdpZHRoPSIxMTAiIGhlaWdodD0iMzQiIHJ4PSIxNyIgZmlsbD0iIzAyODRjNyIgc3Ryb2tlPSIjMzhiZGY4Ii8+CiAgICA8dGV4dCB4PSI4NSIgeT0iNzciIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj5TVEFSVDwvdGV4dD4KICAgIDxwYXRoIGQ9Ik0gMTYwIDcyIEwgMjA1IDcyIiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz4KCiAgICA8IS0tIFByb2Nlc3MgaSA9IDEsIHN1bSA9IDAgLS0+CiAgICA8cmVjdCB4PSIyMTAiIHk9IjU1IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjM0IiByeD0iNCIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjNjQ3NDhiIi8+CiAgICA8dGV4dCB4PSIyMjUiIHk9Ijc2IiBmaWxsPSIjZjhmYWZjIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5pID0gMSwgdG90YWwgPSAwPC90ZXh0PgogICAgPHBhdGggZD0iTSAzNTAgNzIgTCAzOTUgNzIiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIyIi8+CgogICAgPCEtLSBEZWNpc2lvbiBpIDw9IDUgLS0+CiAgICA8cG9seWdvbiBwb2ludHM9IjQ2MCw0NSA1MjUsNzIgNDYwLDk5IDM5NSw3MiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjZjU5ZTBiIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iNDMyIiB5PSI3NiIgZmlsbD0iI2ZiYmYyNCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPmkgJmx0Oz0gNSA/PC90ZXh0PgoKICAgIDwhLS0gRmFsc2UgYnJhbmNoIHRvIEVORCAtLT4KICAgIDxwYXRoIGQ9Ik0gNDYwIDk5IEwgNDYwIDE0NSIgc3Ryb2tlPSIjZjQzZjVlIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjQ2OCIgeT0iMTI1IiBmaWxsPSIjZjQzZjVlIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwIiBmb250LXdlaWdodD0iYm9sZCI+RkFMU0U8L3RleHQ+CiAgICA8cmVjdCB4PSI0MDUiIHk9IjE0NSIgd2lkdGg9IjExMCIgaGVpZ2h0PSIzNCIgcng9IjE3IiBmaWxsPSIjYmUxMjNjIiBzdHJva2U9IiNmNDNmNWUiLz4KICAgIDx0ZXh0IHg9IjQzNSIgeT0iMTY3IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+RU5EPC90ZXh0PgoKICAgIDwhLS0gVHJ1ZSBicmFuY2ggdG8gZGVjaXNpb24gaSAlIDIgPT0gMSAtLT4KICAgIDxwYXRoIGQ9Ik0gNTI1IDcyIEwgNTc1IDcyIiBzdHJva2U9IiMxMGI5ODEiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHRleHQgeD0iNTM1IiB5PSI2NSIgZmlsbD0iIzEwYjk4MSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMCIgZm9udC13ZWlnaHQ9ImJvbGQiPlRSVUU8L3RleHQ+CiAgICA8cG9seWdvbiBwb2ludHM9IjY0MCw0NSA3MDUsNzIgNjQwLDk5IDU3NSw3MiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iNjA1IiB5PSI3NiIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41IiBmb250LXdlaWdodD0iYm9sZCI+aSAlIDIgIT0gMCA/PC90ZXh0PgoKICAgIDwhLS0gUHJvY2VzcyBhZGQgLS0+CiAgICA8cGF0aCBkPSJNIDY0MCA5OSBMIDY0MCAxNDUiIHN0cm9rZT0iIzEwYjk4MSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cmVjdCB4PSI1NjAiIHk9IjE0NSIgd2lkdGg9IjE2MCIgaGVpZ2h0PSIzNCIgcng9IjQiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzEwYjk4MSIvPgogICAgPHRleHQgeD0iNTc1IiB5PSIxNjYiIGZpbGw9IiMzNGQzOTkiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPnRvdGFsID0gdG90YWwgKyBpPC90ZXh0PgoKICAgIDwhLS0gSW5jcmVtZW50ICYgbG9vcCBiYWNrIC0tPgogICAgPHBhdGggZD0iTSA2NDAgMTc5IEwgNjQwIDIxNSBMIDI4MCAyMTUgTCAyODAgODkiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSI0MjAiIHk9IjIxMCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij5pID0gaSArIDEgKExvb3Bpbmcgc3RlcCk8L3RleHQ+CiAgPC9zdmc+",
+    "question": "Perhatikan diagram alir (flowchart) pada gambar di atas yang memproses perulangan nilai i dari 1 sampai 5. Pada setiap iterasi, sistem mengecek kondisi 'i % 2 != 0' (apakah ganjil). Jika benar, nilai i ditambahkan ke variabel total. Setelah perulangan selesai (i > 5), berapakah nilai akhir dari variabel total yang dihasilkan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6"
+      },
+      {
+        "id": "B",
+        "text": "9"
+      },
+      {
+        "id": "C",
+        "text": "15"
+      },
+      {
+        "id": "D",
+        "text": "25"
+      },
+      {
+        "id": "E",
+        "text": "0"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Nilai i berjalan dari 1 hingga 5. Angka yang memenuhi syarat ganjil (i % 2 != 0) adalah 1, 3, dan 5. Penjumlahan total = 1 + 3 + 5 = 9. Pada saat i = 6, kondisi i <= 5 bernilai False dan program berhenti ke simbol Terminator END.",
+    "topic": "Algoritma & Tracing Diagram Alir (Flowchart)",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-037",
+    "type": "single_choice",
+    "question": "Diberikan potongan kode JavaScript berikut:\nlet a = 10, b = 3;\nlet c = a % b;\nlet res = (c === 1 && !(a < 5)) || (b > 10);\nBerapakah nilai boolean akhir dari variabel res?",
+    "options": [
+      {
+        "id": "A",
+        "text": "true"
+      },
+      {
+        "id": "B",
+        "text": "false"
+      },
+      {
+        "id": "C",
+        "text": "undefined"
+      },
+      {
+        "id": "D",
+        "text": "null"
+      },
+      {
+        "id": "E",
+        "text": "NaN"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Operasi modulus 10 % 3 = 1 (sisa bagi). Bagian kiri: (1 === 1) bernilai TRUE. !(10 < 5) bernilai !FALSE = TRUE. TRUE && TRUE = TRUE. Karena operasi logika OR (||) memerlukan minimal satu nilai TRUE, maka TRUE || FALSE menghasilkan TRUE.",
+    "topic": "Tipe Data, Modulus, & Logika Boolean",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-038",
+    "type": "single_choice",
+    "question": "Pada bahasa pemrograman Java / C++, apa yang terjadi jika sebuah instruksi switch-case tidak menyertakan kata kunci 'break;' pada setiap blok case yang dieksekusi?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Program mengalami error kompilasi seketika (Syntax Error)"
+      },
+      {
+        "id": "B",
+        "text": "Program mengalami kondisi fall-through di mana seluruh blok case di bawahnya ikut dieksekusi tanpa memeriksa kecocokan kondisinya"
+      },
+      {
+        "id": "C",
+        "text": "Sistem otomatis merestart komputer pengguna"
+      },
+      {
+        "id": "D",
+        "text": "Nilai variabel pada ekspresi switch otomatis direset menjadi nol"
+      },
+      {
+        "id": "E",
+        "text": "Eksekusi langsung melompat ke blok default tanpa menampilkan output apa pun"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tanpa instruksi break, eksekusi dalam switch statement akan mengalami fenomena 'fall-through', yaitu terus mengalir dan mengeksekusi pernyataan pada case berikutnya terlepas dari apakah kondisi case tersebut bernilai cocok atau tidak, sampai bertemu break atau akhir blok switch.",
+    "topic": "Percabangan Switch-Case & Fall-Through",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-039",
+    "type": "complex",
+    "question": "Diberikan fungsi rekursif Python berikut:\ndef hitung(n):\n    if n <= 1:\n        return 1\n    return n + hitung(n - 1)\nPilihlah SEMUA pernyataan komputasional yang benar mengenai fungsi di atas! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nilai pemanggilan hitung(4) akan mengembalikan angka 10."
+      },
+      {
+        "id": "B",
+        "text": "Kondisi 'if n <= 1: return 1' merupakan Base Case yang mencegah terjadinya infinite recursion (Stack Overflow)."
+      },
+      {
+        "id": "C",
+        "text": "Fungsi rekursif ini memanfaatkan struktur data Call Stack di memori komputer untuk menyimpan status eksekusi tiap pemanggilan."
+      },
+      {
+        "id": "D",
+        "text": "Pemanggilan hitung(0) akan menghasilkan nilai tak terhingga (infinity)."
+      },
+      {
+        "id": "E",
+        "text": "Fungsi rekursif di atas menghitung perkalian faktorial n! bukan penjumlahan."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "hitung(4) = 4 + hitung(3) = 4 + (3 + hitung(2)) = 4 + 3 + (2 + hitung(1)) = 4 + 3 + 2 + 1 = 10. Base case if n <= 1 menghentikan rekursi saat n bernilai 1 atau 0. Pemanggilan fungsi rekursif disimpan di call stack memori LIFO.",
+    "topic": "Algoritma Rekursi & Call Stack",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-040",
+    "type": "single_choice",
+    "question": "Sebuah algoritma Binary Search dijalankan untuk mencari elemen pada array berukuran 1.024 elemen yang sudah terurut. Dalam kondisi terburuk (worst-case scenario), berapa jumlah perbandingan maksimum yang dibutuhkan algoritma Binary Search untuk menemukan elemen atau memastikan elemen tidak ada?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.024 kali"
+      },
+      {
+        "id": "B",
+        "text": "512 kali"
+      },
+      {
+        "id": "C",
+        "text": "10 kali"
+      },
+      {
+        "id": "D",
+        "text": "100 kali"
+      },
+      {
+        "id": "E",
+        "text": "1 kali"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Kompleksitas Binary Search adalah O(log2 N). Untuk N = 1.024, log2(1024) = 10. Artinya dalam skenario terburuk sekalipun, Binary Search hanya membutuhkan maksimal 10 perbandingan, jauh lebih efisien dibanding Linear Search yang butuh 1.024 perbandingan O(N).",
+    "topic": "Kompleksitas Algoritma & Binary Search Big-O",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-041",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjUwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMWUxZTJlIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTExMTFiIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjI1MCIgcng9IjEwIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjNDU0NzVhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9Ijc2MCIgaGVpZ2h0PSIzMCIgcng9IjEwIiBmaWxsPSIjMTgxODI1Ii8+CiAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjE1IiByPSI1IiBmaWxsPSIjZjM4YmE4Ii8+PGNpcmNsZSBjeD0iMzUiIGN5PSIxNSIgcj0iNSIgZmlsbD0iI2Y5ZTJhZiIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iMTUiIHI9IjUiIGZpbGw9IiNhNmUzYTEiLz4KICAgIDx0ZXh0IHg9Ijc1IiB5PSIxOSIgZmlsbD0iI2NkZDZmNCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+YXBwLnB5IOKAlCBNdWx0aXBsZSBJbmhlcml0YW5jZSAmYW1wOyBNUk8gKE1ldGhvZCBSZXNvbHV0aW9uIE9yZGVyKTwvdGV4dD4KICAgIAogICAgPHRleHQgeD0iMjUiIHk9IjU1IiBmaWxsPSIjY2JhNmY3IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5jbGFzcyA8dHNwYW4gZmlsbD0iI2Y5ZTJhZiI+QTwvdHNwYW4+OjwvdGV4dD4KICAgIDx0ZXh0IHg9IjU1IiB5PSI3MyIgZmlsbD0iI2NiYTZmNyIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+ZGVmIDx0c3BhbiBmaWxsPSIjODliNGZhIj5zYWxhbTwvdHNwYW4+KHNlbGYpOiByZXR1cm4gPHRzcGFuIGZpbGw9IiNhNmUzYTEiPiJIYWxvIGRhcmkgQSI8L3RzcGFuPjwvdGV4dD4KICAgIAogICAgPHRleHQgeD0iMjUiIHk9Ijk1IiBmaWxsPSIjY2JhNmY3IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5jbGFzcyA8dHNwYW4gZmlsbD0iI2Y5ZTJhZiI+QjwvdHNwYW4+KEEpOjwvdGV4dD4KICAgIDx0ZXh0IHg9IjU1IiB5PSIxMTMiIGZpbGw9IiNjYmE2ZjciIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPmRlZiA8dHNwYW4gZmlsbD0iIzg5YjRmYSI+c2FsYW08L3RzcGFuPihzZWxmKTogcmV0dXJuIDx0c3BhbiBmaWxsPSIjYTZlM2ExIj4iSGFsbyBkYXJpIEIiPC90c3Bhbj48L3RleHQ+CiAgICAKICAgIDx0ZXh0IHg9IjI1IiB5PSIxMzUiIGZpbGw9IiNjYmE2ZjciIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPmNsYXNzIDx0c3BhbiBmaWxsPSIjZjllMmFmIj5DPC90c3Bhbj4oQSk6PC90ZXh0PgogICAgPHRleHQgeD0iNTUiIHk9IjE1MyIgZmlsbD0iI2NiYTZmNyIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+ZGVmIDx0c3BhbiBmaWxsPSIjODliNGZhIj5zYWxhbTwvdHNwYW4+KHNlbGYpOiByZXR1cm4gPHRzcGFuIGZpbGw9IiNhNmUzYTEiPiJIYWxvIGRhcmkgQyI8L3RzcGFuPjwvdGV4dD4KICAgIAogICAgPHRleHQgeD0iMjUiIHk9IjE3NSIgZmlsbD0iI2NiYTZmNyIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+Y2xhc3MgPHRzcGFuIGZpbGw9IiNmOWUyYWYiPkQ8L3RzcGFuPihCLCBDKTo8L3RleHQ+CiAgICA8dGV4dCB4PSI1NSIgeT0iMTkzIiBmaWxsPSIjNmM3MDg2IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5wYXNzICAjIFRpZGFrIG1lbGFrdWthbiBvdmVycmlkZTwvdGV4dD4KCiAgICA8cmVjdCB4PSIyNSIgeT0iMjA4IiB3aWR0aD0iNzEwIiBoZWlnaHQ9IjMyIiByeD0iNiIgZmlsbD0iIzE4MTgyNSIgc3Ryb2tlPSIjODliNGZhIi8+CiAgICA8dGV4dCB4PSI0MCIgeT0iMjI4IiBmaWxsPSIjODliNGZhIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5vYmogPSBEKCk7IHByaW50KG9iai5zYWxhbSgpKSAgPHRzcGFuIGZpbGw9IiNmNWMyZTciPiMgTVJPIHVydXRhbjogRCAtJmd0OyBCIC0mZ3Q7IEMgLSZndDsgQTwvdHNwYW4+PC90ZXh0PgogIDwvc3ZnPg==",
+    "question": "Perhatikan hierarki kelas Python pada gambar di atas yang menggunakan Multiple Inheritance (Diamond Problem). Kelas D mewarisi kelas B dan C: 'class D(B, C): pass'. Saat perintah 'print(obj.salam())' dieksekusi, string apakah yang akan dicetak di layar?",
+    "options": [
+      {
+        "id": "A",
+        "text": "\"Halo dari B\""
+      },
+      {
+        "id": "B",
+        "text": "\"Halo dari C\""
+      },
+      {
+        "id": "C",
+        "text": "\"Halo dari A\""
+      },
+      {
+        "id": "D",
+        "text": "Error: Ambiguous Method Call"
+      },
+      {
+        "id": "E",
+        "text": "\"None\""
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Python menyelesaikan Multiple Inheritance menggunakan algoritma C3 Linearization (Method Resolution Order / MRO). Urutan pencarian metode pada 'class D(B, C)' adalah D -> B -> C -> A. Karena metode salam() ditemukan pertama kali pada kelas B, maka implementasi kelas B yang dieksekusi, menghasilkan 'Halo dari B'.",
+    "topic": "PBO: Python Multiple Inheritance & MRO",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-042",
+    "type": "category",
+    "question": "Analisis konsep 4 Pilar Utama Pemrograman Berorientasi Objek (PBO / OOP). Tentukan kategori Benar atau Salah untuk setiap pernyataan berikut!",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Enkapsulasi membungkus data (atribut) dan metode ke dalam satu unit kelas serta menyembunyikan detail implementasi internal menggunakan access modifiers.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Polimorfisme statis (Compile-time) dicapai melalui mekanisme Method Overriding saat aplikasi berjalan.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "Sebuah kelas abstrak (Abstract Class) tidak dapat diinstansiasi secara langsung menjadi sebuah objek nyata menggunakan operator new.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "Polimorfisme statis (compile-time) dicapai melalui Method Overloading (nama sama, parameter berbeda), sedangkan Method Overriding adalah polimorfisme dinamis (runtime). Kelas abstrak hanya berfungsi sebagai cetak biru pewarisan dan tidak bisa diinstansiasi langsung.",
+    "topic": "PBO: 4 Pilar OOP (Enkapsulasi, Pewarisan, Polimorfisme, Abstraksi)",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-043",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIxMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMzIiIHk9IjMyIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+TkCBVTUwgQ0xBU1MgRElBR1JBTTogQ09NUE9TSVRJT04gKFNPTElEIERJQU1PTkQpIHZzIEFHR1JFR0FUSU9OIChIT0xMT1cgRElBTU9ORCk8L3RleHQ+CiAgICAKICAgIDwhLS0gQ29tcG9zaXRpb24gLS0+CiAgICA8cmVjdCB4PSIzMCIgeT0iNTUiIHdpZHRoPSIxNjAiIGhlaWdodD0iNjAiIHJ4PSI2IiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiNlZjQ0NDQiLz4KICAgIDx0ZXh0IHg9IjkwIiB5PSI5MCIgZmlsbD0iI2Y4ZmFmYyIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPk1vYmlsPC90ZXh0PgogICAgPHBvbHlnb24gcG9pbnRzPSIxOTAsODUgMjA1LDc3IDIyMCw4NSAyMDUsOTMiIGZpbGw9IiNlZjQ0NDQiLz4KICAgIDxsaW5lIHgxPSIyMjAiIHkxPSI4NSIgeDI9IjI3MCIgeTI9Ijg1IiBzdHJva2U9IiNlZjQ0NDQiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHJlY3QgeD0iMjcwIiB5PSI1NSIgd2lkdGg9IjE2MCIgaGVpZ2h0PSI2MCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iI2VmNDQ0NCIvPgogICAgPHRleHQgeD0iMzMwIiB5PSI5MCIgZmlsbD0iI2Y4ZmFmYyIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMiIgZm9udC13ZWlnaHQ9ImJvbGQiPk1lc2luPC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9IjEzNSIgZmlsbD0iI2Y4NzE3MSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSI+S29tcG9zaXNpOiBTaWtsdXMgaGlkdXAgTWVzaW4gdGVyaWthdCBtYXRpIHBhZGEgTW9iaWwuPC90ZXh0PgoKICAgIDwhLS0gQWdncmVnYXRpb24gLS0+CiAgICA8cmVjdCB4PSIzMCIgeT0iMTQ1IiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjUwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjMzhiZGY4Ii8+CiAgICA8dGV4dCB4PSI4MCIgeT0iMTc1IiBmaWxsPSIjZjhmYWZjIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+SnVydXNhbjwvdGV4dD4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTkwLDE3MCAyMDUsMTYyIDIyMCwxNzAgMjA1LDE3OCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxsaW5lIHgxPSIyMjAiIHkxPSIxNzAiIHgyPSIyNzAiIHkyPSIxNzAiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cmVjdCB4PSIyNzAiIHk9IjE0NSIgd2lkdGg9IjE2MCIgaGVpZ2h0PSI1MCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzM4YmRmOCIvPgogICAgPHRleHQgeD0iMzI1IiB5PSIxNzUiIGZpbGw9IiNmOGZhZmMiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj5TaXN3YTwvdGV4dD4KICAgIDx0ZXh0IHg9IjQ0NSIgeT0iMTc1IiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMC41Ij5BZ3JlZ2FzaTogU2lzd2EgdGV0YXAgZWtzaXMgbWFuZGlyaSBtZXNraSBKdXJ1c2FuIGJ1YmFyLjwvdGV4dD4KICA8L3N2Zz4=",
+    "question": "Perhatikan diagram relasi kelas UML pada gambar di atas. Manakah pernyataan yang paling tepat membedakan antara relasi Komposisi (Composition - Belah Ketupat Hitam) dengan Agregasi (Aggregation - Belah Ketupat Putih)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pada Komposisi, siklus hidup objek bagian (Mesin) bergantung sepenuhnya pada objek induk (Mobil); jika Mobil dihancurkan, Mesin ikut musnah. Sedangkan pada Agregasi, Siswa tetap eksis meskipun Jurusan bubar."
+      },
+      {
+        "id": "B",
+        "text": "Komposisi dan Agregasi adalah istilah yang sama persis tanpa perbedaan relasi memori."
+      },
+      {
+        "id": "C",
+        "text": "Pada Agregasi, objek bagian tidak dapat digunakan oleh kelas lain sama sekali."
+      },
+      {
+        "id": "D",
+        "text": "Komposisi menggunakan simbol panah segitiga berongga yang sama dengan pewarisan."
+      },
+      {
+        "id": "E",
+        "text": "Agregasi mewajibkan seluruh metode subkelas dioverride secara paksa."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Komposisi (Composition) adalah relasi 'has-a' yang sangat kuat (strong ownership) di mana bagian tidak dapat hidup tanpa induknya. Agregasi (Aggregation) adalah relasi 'has-a' yang longgar (weak ownership) di mana siklus hidup kedua objek independen.",
+    "topic": "Pemodelan UML: Komposisi vs Agregasi",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-044",
+    "type": "single_choice",
+    "question": "Dalam bahasa pemrograman Java, apa fungsi utama dari kata kunci 'final' jika disematkan sebelum nama deklarasi kelas, seperti 'public final class KeamananSistem { ... }'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menjadikan seluruh atribut di dalam kelas otomatis bersifat publik"
+      },
+      {
+        "id": "B",
+        "text": "Mencegah kelas tersebut untuk diwarisi (di-extend) oleh kelas lain mana pun"
+      },
+      {
+        "id": "C",
+        "text": "Menghapus kelas dari memori seketika setelah pertama kali dijalankan"
+      },
+      {
+        "id": "D",
+        "text": "Mewajibkan kelas tersebut diinstansiasi maksimal 1 kali"
+      },
+      {
+        "id": "E",
+        "text": "Mempercepat kompilasi dengan mematikan garbage collector"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Dalam Java, kata kunci 'final' pada kelas mencegah kelas tersebut dijadikan superclass (tidak dapat diwarisi). Pada metode, final mencegah overriding. Pada variabel, final menjadikannya konstanta yang nilainya tidak dapat diubah (immutable).",
+    "topic": "PBO: Keyword Final, Immutability & Keamanan Objek",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-045",
+    "type": "complex",
+    "question": "Di Python, fungsi decorator '@property' sering digunakan dalam perancangan kelas modern. Pilihlah SEMUA manfaat penerapan '@property' berikut! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Memungkinkan metode pengambil nilai (getter) diakses dengan sintaksis atribut biasa tanpa tanda kurung 'obj.nilai' bukan 'obj.nilai()'."
+      },
+      {
+        "id": "B",
+        "text": "Memungkinkan penyematan logika validasi data sebelum nilai atribut diubah melalui decorator '@nilai.setter'."
+      },
+      {
+        "id": "C",
+        "text": "Mendukung prinsip enkapsulasi dengan menyembunyikan atribut private internal (misal: self._nilai)."
+      },
+      {
+        "id": "D",
+        "text": "Mengubah seluruh kode Python secara otomatis menjadi bahasa biner mesin C++."
+      },
+      {
+        "id": "E",
+        "text": "Menghapus kebutuhan untuk membuat konstruktor __init__ pada kelas."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Decorator @property di Python adalah cara idiomatis (pythonic) untuk mengimplementasikan getter dan setter yang elegan. Memungkinkan akses atribut sintaksis langsung sekaligus menjaga validasi bisnis dan enkapsulasi.",
+    "topic": "PBO Python: Decorator @property & Encapsulation",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-046",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjMwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIzMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMzIiIHk9IjMyIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+XhO+4jyBTUUwgUkVMQVRJT05BTCBRVUVSWTogSU5ORVIgSk9JTiB2cyBMRUZUIEpPSU48L3RleHQ+CiAgICAKICAgIDwhLS0gVGFibGUgU2lzd2EgLS0+CiAgICA8cmVjdCB4PSIzMCIgeT0iNTAiIHdpZHRoPSIyMjAiIGhlaWdodD0iMTIwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjMzhiZGY4Ii8+CiAgICA8dGV4dCB4PSI0MCIgeT0iNzAiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj5UYWJlbCBzaXN3YTwvdGV4dD4KICAgIDx0ZXh0IHg9IjQwIiB5PSI5MCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij5pZCB8IG5hbWE8L3RleHQ+CiAgICA8dGV4dCB4PSI0MCIgeT0iMTEwIiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwLjUiPiAxIHwgQnVkaTwvdGV4dD4KICAgIDx0ZXh0IHg9IjQwIiB5PSIxMzAiIGZpbGw9IiNlMmU4ZjAiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+IDIgfCBTaXRpPC90ZXh0PgogICAgPHRleHQgeD0iNDAiIHk9IjE1MCIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij4gMyB8IFJpemt5IChCZWx1bSBhZGEgbmlsYWkpPC90ZXh0PgoKICAgIDwhLS0gVGFibGUgTmlsYWkgLS0+CiAgICA8cmVjdCB4PSIyODAiIHk9IjUwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjEyMCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzEwYjk4MSIvPgogICAgPHRleHQgeD0iMjkwIiB5PSI3MCIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPlRhYmVsIG5pbGFpX3VqaWFuPC90ZXh0PgogICAgPHRleHQgeD0iMjkwIiB5PSI5MCIgZmlsbD0iIzk0YTNiOCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij5zaXN3YV9pZCB8IG5pbGFpPC90ZXh0PgogICAgPHRleHQgeD0iMjkwIiB5PSIxMTAiIGZpbGw9IiNlMmU4ZjAiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+ICAgIDEgICAgfCA4NTwvdGV4dD4KICAgIDx0ZXh0IHg9IjI5MCIgeT0iMTMwIiBmaWxsPSIjZTJlOGYwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwLjUiPiAgICAyICAgIHwgOTA8L3RleHQ+CiAgICA8dGV4dCB4PSIyOTAiIHk9IjE1MCIgZmlsbD0iI2UyZThmMCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMC41Ij4gICAgNCAgICB8IDc1IChJZCB0aWRhayBhZGEpPC90ZXh0PgoKICAgIDwhLS0gUmVzdWx0IEJveCAtLT4KICAgIDxyZWN0IHg9IjUyNSIgeT0iNTAiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTIwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjZjU5ZTBiIi8+CiAgICA8dGV4dCB4PSI1MzUiIHk9IjcwIiBmaWxsPSIjZmJiZjI0IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+U0VMRUNUIC4uLiBMRUZUIEpPSU48L3RleHQ+CiAgICA8dGV4dCB4PSI1MzUiIHk9Ijk1IiBmaWxsPSIjYTZlM2ExIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwIj5CdWRpICAtJmd0OyA4NTwvdGV4dD4KICAgIDx0ZXh0IHg9IjUzNSIgeT0iMTE1IiBmaWxsPSIjYTZlM2ExIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwIj5TaXRpICAtJmd0OyA5MDwvdGV4dD4KICAgIDx0ZXh0IHg9IjUzNSIgeT0iMTM1IiBmaWxsPSIjZjg3MTcxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEwIj5SaXpreSAtJmd0OyBOVUxMIChUZXRhcCBtdW5jdWwhKTwvdGV4dD4KCiAgICA8dGV4dCB4PSI0MCIgeT0iMjAwIiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSI+SU5ORVIgSk9JTiBoYW55YSBtZW5hbXBpbGthbiBiYXJpcyB5YW5nIGJlcmVsYXNpIGRpIGtlZHVhIHRhYmVsIChCdWRpICZhbXA7IFNpdGkpLCBzZWRhbmdrYW4gTEVGVCBKT0lOIG1lbXBlcnRhaGFua2FuIHNlbHVydWggYmFyaXMgdGFiZWwga2lyaSAodGVybWFzdWsgUml6a3kgZGVuZ2FuIG5pbGFpIE5VTEwpLjwvdGV4dD4KICA8L3N2Zz4=",
+    "question": "Perhatikan diagram skema relasi basis data pada gambar di atas. Jika administrator menjalankan kueri:\nSELECT s.nama, n.nilai FROM siswa s LEFT JOIN nilai_ujian n ON s.id = n.siswa_id;\nBerapakah jumlah baris data yang akan dihasilkan oleh kueri tersebut?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 baris (hanya Budi dan Siti)"
+      },
+      {
+        "id": "B",
+        "text": "3 baris (Budi, Siti, dan Rizky dengan nilai NULL)"
+      },
+      {
+        "id": "C",
+        "text": "4 baris (seluruh data kedua tabel)"
+      },
+      {
+        "id": "D",
+        "text": "0 baris karena terjadi error foreign key"
+      },
+      {
+        "id": "E",
+        "text": "1 baris (hanya data dengan nilai tertinggi)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "LEFT JOIN mempertahankan SELURUH baris dari tabel kiri (siswa). Tabel siswa memiliki 3 baris: Budi (ada nilai 85), Siti (ada nilai 90), dan Rizky (tidak memiliki catatan nilai). Oleh karena itu, Rizky tetap muncul di hasil akhir dengan kolom nilai bernilai NULL. Total ada 3 baris.",
+    "topic": "Basis Data: Relasi Antartabel & Operasi JOIN",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-047",
+    "type": "single_choice",
+    "question": "Dalam basis data relasional, sebuah tabel dikatakan memenuhi kriteria Bentuk Normal Ketiga (3NF - Third Normal Form) jika memenuhi syarat ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tabel telah memenuhi 2NF dan tidak memiliki ketergantungan transitif (non-key attribute bergantung pada non-key attribute lainnya)"
+      },
+      {
+        "id": "B",
+        "text": "Tabel hanya memuat kolom bertipe data numerik saja"
+      },
+      {
+        "id": "C",
+        "text": "Setiap baris data disimpan di tiga hard disk yang berbeda"
+      },
+      {
+        "id": "D",
+        "text": "Tabel tidak memiliki Primary Key sama sekali"
+      },
+      {
+        "id": "E",
+        "text": "Seluruh kolom dijadikan Foreign Key ke tabel lain"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tahapan normalisasi: 1NF mengharuskan nilai atomik (tidak ada multivalue/repeating groups). 2NF mengharuskan 1NF dan tidak ada partial dependency terhadap primary key komposit. 3NF mengharuskan 2NF dan menghilangkan ketergantungan transitif (transitive dependency: A -> B dan B -> C).",
+    "topic": "Basis Data: Normalisasi 1NF, 2NF, dan 3NF",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-048",
+    "type": "complex",
+    "question": "Klausul GROUP BY dan HAVING sering digunakan dalam kueri agregasi SQL. Pilihlah SEMUA pernyataan yang membedakan klausul WHERE dengan HAVING! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Klausul WHERE memfilter baris data sebelum operasi agregasi (seperti COUNT, SUM, AVG) dihitung oleh database."
+      },
+      {
+        "id": "B",
+        "text": "Klausul HAVING memfilter kelompok data hasil agregasi setelah klausul GROUP BY dieksekusi (contoh: HAVING COUNT(*) > 5)."
+      },
+      {
+        "id": "C",
+        "text": "Fungsi agregasi seperti SUM() atau AVG() tidak boleh diletakkan langsung di dalam klausul WHERE."
+      },
+      {
+        "id": "D",
+        "text": "Klausul HAVING hanya dapat digunakan jika tabel tidak memiliki Primary Key."
+      },
+      {
+        "id": "E",
+        "text": "Klausul WHERE dan HAVING memiliki fungsi yang identik dan dapat saling ditukar tanpa batas aturan."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Aturan eksekusi SQL: FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY. Klausa WHERE menyaring baris individual sebelum pengelompokan. Klausa HAVING menyaring hasil kelompok agregasi setelah GROUP BY.",
+    "topic": "Basis Data SQL: Agregasi GROUP BY & HAVING",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-049",
+    "type": "category",
+    "question": "Analisis prinsip ACID pada sistem transaksi basis data perbankan (Database Transaction). Tentukan kategori Benar atau Salah untuk setiap pernyataan berikut!",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Atomicity memastikan bahwa seluruh rangkaian operasi transaksi (debit dan kredit) berhasil secara utuh, atau jika gagal satu maka seluruhnya dibatalkan (Rollback) ke keadaan semula.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Consistency menjamin bahwa transaksi yang sedang berjalan dapat dibaca langsung oleh transaksi lain sebelum di-commit tanpa isolasi penguncian.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "Durability memastikan bahwa setelah transaksi berstatus COMMIT, perubahan data akan tersimpan permanen di media penyimpanan persisten meski sistem mengalami mati listrik mendadak.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "Prinsip ACID: Atomicity (All or Nothing), Consistency (Mempertahankan integritas aturan skema), Isolation (Transaksi konkuren tidak saling mengganggu dirty-read), dan Durability (Data commit persisten terhadap kegagalan daya). Pernyataan kedua salah karena membaca uncommitted data melanggar prinsip Isolation.",
+    "topic": "Basis Data: Prinsip Transaksi ACID",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-050",
+    "type": "single_choice",
+    "question": "Dalam perancangan integritas referensial tabel relasional, opsi 'ON DELETE CASCADE' pada Foreign Key memiliki arti bahwa ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jika baris data pada tabel induk (parent) dihapus, maka seluruh baris data anak (child) yang berelasi akan otomatis ikut terhapus dari basis data"
+      },
+      {
+        "id": "B",
+        "text": "Operasi penghapusan pada tabel induk akan ditolak dan memicu error relasi"
+      },
+      {
+        "id": "C",
+        "text": "Nilai kolom Foreign Key anak akan diubah menjadi string kosong"
+      },
+      {
+        "id": "D",
+        "text": "Database akan menduplikasi tabel induk ke server cadangan"
+      },
+      {
+        "id": "E",
+        "text": "Data anak akan dipindahkan ke folder Recycle Bin komputer"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ON DELETE CASCADE adalah aturan integritas referensial di mana penghapusan data primer pada tabel induk secara otomatis memicu penghapusan rekursif seluruh rekaman terkait pada tabel anak, mencegah terjadinya 'orphaned records' (data anak tanpa induk).",
+    "topic": "Basis Data: Foreign Key & Referensial Integrity",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-051",
+    "type": "single_choice",
+    "question": "Pada diagram Use Case UML, manakah pernyataan yang paling akurat membedakan antara relasi '<<include>>' dengan relasi '<<extend>>'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Relasi <<include>> menandakan use case target WAJIB selalu dieksekusi agar use case sumber berhasil; sedangkan <<extend>> menandakan use case tambahan yang bersifat OPSIONAL dan hanya dieksekusi jika kondisi tertentu terpenuhi"
+      },
+      {
+        "id": "B",
+        "text": "Relasi <<include>> bersifat opsional, sedangkan <<extend>> wajib selalu dieksekusi setiap saat"
+      },
+      {
+        "id": "C",
+        "text": "Relasi <<include>> hanya menghubungkan antar Actor tanpa menyentuh sistem"
+      },
+      {
+        "id": "D",
+        "text": "Keduanya memiliki fungsi identik dan hanya berbeda arah tanda panah"
+      },
+      {
+        "id": "E",
+        "text": "Relasi <<extend>> digunakan untuk menghapus use case dari diagram"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Contoh: Use case 'Bayar Pesanan' <<include>> 'Validasi Saldo' (karena validasi wajib terjadi setiap transaksi). Sedangkan 'Cetak Struk Fisik' <<extend>> 'Bayar Pesanan' (karena cetak struk opsional, hanya jika pengguna meminta).",
+    "topic": "Pemodelan Sistem: Use Case Diagram (Include vs Extend)",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-052",
+    "type": "single_choice",
+    "question": "Pada Sequence Diagram UML, elemen garis putus-putus vertikal yang merepresentasikan keberadaan dan masa aktif suatu objek selama interaksi sistem berlangsung disebut sebagai ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lifeline"
+      },
+      {
+        "id": "B",
+        "text": "Actor Boundary"
+      },
+      {
+        "id": "C",
+        "text": "Execution State Box"
+      },
+      {
+        "id": "D",
+        "text": "Asynchronous Arrow"
+      },
+      {
+        "id": "E",
+        "text": "Package Frame"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Lifeline adalah garis vertikal putus-putus yang mewakili keberadaan objek selama waktu tertentu. Persegi panjang tipis di atas lifeline disebut Activation Bar (Focus of Control) yang menunjukkan kapan objek sedang aktif memproses instruksi.",
+    "topic": "Pemodelan Sistem: Sequence Diagram & Lifeline",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-053",
+    "type": "single_choice",
+    "question": "Pada diagram Activity Diagram UML, simbol garis tebal horizontal (solid bar) yang memiliki SATU panah alur masuk dan DUA ATAU LEBIH panah alur keluar yang berjalan secara serentak (paralel) disebut sebagai simpul ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fork Node"
+      },
+      {
+        "id": "B",
+        "text": "Join Node"
+      },
+      {
+        "id": "C",
+        "text": "Decision Node"
+      },
+      {
+        "id": "D",
+        "text": "Merge Node"
+      },
+      {
+        "id": "E",
+        "text": "Final State"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Fork Node memecah satu alur aktivitas menjadi beberapa alur paralel yang dieksekusi secara bersamaan (konkuren). Sebaliknya, Join Node menggabungkan beberapa alur konkuren kembali menjadi satu alur setelah seluruh proses paralel selesai.",
+    "topic": "Pemodelan Sistem: Activity Diagram (Fork & Join)",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-054",
+    "type": "single_choice",
+    "question": "Dalam Entity Relationship Diagram (ERD) notasi Crow's Foot, bagaimana kardinalitas 'One-to-Many' (Satu ke Banyak, misalnya: 1 Pelanggan dapat memiliki Banyak Transaksi) disimbolkan pada ujung garis relasi Transaksi?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tiga garis bercabang menyerupai cakar burung (Crow's Foot) yang disertai garis tegak atau lingkaran"
+      },
+      {
+        "id": "B",
+        "text": "Dua garis sejajar paralel tegak lurus"
+      },
+      {
+        "id": "C",
+        "text": "Satu lingkaran kosong tanpa cabang"
+      },
+      {
+        "id": "D",
+        "text": "Tanda panah segitiga terbalik berwarna hitam"
+      },
+      {
+        "id": "E",
+        "text": "Garis putus-putus bergelombang"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Notasi Crow's Foot menggunakan cabang bercabang tiga (seperti cakar ayam) untuk melambangkan 'Many' (banyak). Simbol garis tegak melambangkan 'Mandatory One' dan lingkaran melambangkan 'Optional Zero'.",
+    "topic": "Pemodelan Basis Data: ERD Notasi Crow's Foot",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-055",
+    "type": "complex",
+    "question": "Penggunaan elemen semantik pada HTML5 (seperti <header>, <nav>, <main>, <article>, <section>, dan <footer>) sangat dianjurkan dibandingkan hanya menggunakan tag generik <div>. Pilihlah SEMUA keuntungan penggunaan HTML5 Semantik! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meningkatkan skor SEO (Search Engine Optimization) karena crawler mesin pencari dapat memahami struktur dan hierarki konten secara akurat."
+      },
+      {
+        "id": "B",
+        "text": "Mendukung standar aksesibilitas web (A11y) bagi pengguna disabilitas yang menggunakan alat pembaca layar (screen reader)."
+      },
+      {
+        "id": "C",
+        "text": "Membuat struktur kode menjadi lebih mudah dibaca (maintainable) dan dipahami dalam kerja sama tim pengembang."
+      },
+      {
+        "id": "D",
+        "text": "Menjamin bahwa situs web tidak akan pernah dapat diretas oleh penyerang siber."
+      },
+      {
+        "id": "E",
+        "text": "Otomatis mengompresi seluruh file gambar menjadi format WebP di sisi klien."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "HTML5 Semantic elements memberikan makna struktural eksplisit pada halaman web, sangat esensial untuk SEO indexing mesin pencari, aksesibilitas screen reader assistive tech, serta maintainability kode clean code.",
+    "topic": "Web Development: HTML5 Semantics & Web Accessibility",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-056",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjMwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIzMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMzIiIHk9IjMyIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+OqCBDU1MgQk9YIE1PREVMOiBLQUxLVUxBU0kgVE9UQUwgTEVCQVIgRUxFTUVOIChDT05URU5ULUJPWCB2cyBCT1JERVItQk9YKTwvdGV4dD4KICAgIAogICAgPCEtLSBNYXJnaW4gLS0+CiAgICA8cmVjdCB4PSI1MCIgeT0iNTAiIHdpZHRoPSI0MDAiIGhlaWdodD0iMTYwIiBmaWxsPSIjZjU5ZTBiMjIiIHN0cm9rZT0iI2Y1OWUwYiIgc3Ryb2tlLWRhc2hhcnJheT0iNCIvPgogICAgPHRleHQgeD0iNjAiIHk9IjY4IiBmaWxsPSIjZmJiZjI0IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5NYXJnaW46IDIwcHg8L3RleHQ+CgogICAgPCEtLSBCb3JkZXIgLS0+CiAgICA8cmVjdCB4PSI4NSIgeT0iNzUiIHdpZHRoPSIzMzAiIGhlaWdodD0iMTEwIiBmaWxsPSIjZWY0NDQ0MjIiIHN0cm9rZT0iI2VmNDQ0NCIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8dGV4dCB4PSI5NSIgeT0iOTMiIGZpbGw9IiNmODcxNzEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPkJvcmRlcjogNXB4IHNvbGlkPC90ZXh0PgoKICAgIDwhLS0gUGFkZGluZyAtLT4KICAgIDxyZWN0IHg9IjExNSIgeT0iMTAwIiB3aWR0aD0iMjcwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjMTBiOTgxMjIiIHN0cm9rZT0iIzEwYjk4MSIvPgogICAgPHRleHQgeD0iMTI1IiB5PSIxMTgiIGZpbGw9IiMzNGQzOTkiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPlBhZGRpbmc6IDE1cHg8L3RleHQ+CgogICAgPCEtLSBDb250ZW50IC0tPgogICAgPHJlY3QgeD0iMTU1IiB5PSIxMjUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMjUiIGZpbGw9IiMwMjg0YzciIHJ4PSIzIi8+CiAgICA8dGV4dCB4PSIxNzUiIHk9IjE0MiIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPldpZHRoOiAyMDBweDwvdGV4dD4KCiAgICA8IS0tIENhbGN1bGF0aW9uIFNpZGViYXIgLS0+CiAgICA8cmVjdCB4PSI0NzUiIHk9IjUwIiB3aWR0aD0iMjYwIiBoZWlnaHQ9IjE2MCIgcng9IjYiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzQ3NTU2OSIvPgogICAgPHRleHQgeD0iNDkwIiB5PSI3NSIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj5LYWxrdWxhc2kgY29udGVudC1ib3g6PC90ZXh0PgogICAgPHRleHQgeD0iNDkwIiB5PSI5OCIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+VG90YWwgTGViYXIgRmlzaWsgPTwvdGV4dD4KICAgIDx0ZXh0IHg9IjQ5MCIgeT0iMTE4IiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj53aWR0aCAoMjAwcHgpPC90ZXh0PgogICAgPHRleHQgeD0iNDkwIiB5PSIxMzgiIGZpbGw9IiNjYmQ1ZTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPisgcGFkZGluZyBraXJpL2thbmFuICgzMHB4KTwvdGV4dD4KICAgIDx0ZXh0IHg9IjQ5MCIgeT0iMTU4IiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj4rIGJvcmRlciBraXJpL2thbmFuICgxMHB4KTwvdGV4dD4KICAgIDx0ZXh0IHg9IjQ5MCIgeT0iMTg1IiBmaWxsPSIjNGFkZTgwIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyLjUiIGZvbnQtd2VpZ2h0PSJib2xkIj49IDI0MHB4IChSZW5kZXIgZGkgbGF5YXIhKTwvdGV4dD4KICA8L3N2Zz4=",
+    "question": "Perhatikan diagram CSS Box Model pada gambar di atas. Sebuah elemen div memiliki aturan CSS:\nwidth: 200px;\npadding: 15px;\nborder: 5px solid red;\nmargin: 20px;\nbox-sizing: content-box;\nBerapakah total lebar fisik elemen (horizontal space yang dirender di layar, tidak termasuk margin luar)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "200px"
+      },
+      {
+        "id": "B",
+        "text": "220px"
+      },
+      {
+        "id": "C",
+        "text": "240px"
+      },
+      {
+        "id": "D",
+        "text": "280px"
+      },
+      {
+        "id": "E",
+        "text": "160px"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Pada mode default 'box-sizing: content-box', nilai width hanya merepresentasikan area konten. Total lebar elemen = width (200px) + padding-left (15px) + padding-right (15px) + border-left (5px) + border-right (5px) = 200 + 30 + 10 = 240px. Jika menggunakan 'border-box', lebarnya tetap 200px.",
+    "topic": "Web Frontend: CSS Box Model & Box-Sizing",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-057",
+    "type": "single_choice",
+    "question": "Dalam tata letak modern CSS Flexbox, properti apakah yang digunakan untuk mengatur perataan elemen-elemen anak di sepanjang sumbu utama (Main Axis)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "justify-content"
+      },
+      {
+        "id": "B",
+        "text": "align-items"
+      },
+      {
+        "id": "C",
+        "text": "flex-direction"
+      },
+      {
+        "id": "D",
+        "text": "align-content"
+      },
+      {
+        "id": "E",
+        "text": "grid-template-columns"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dalam Flexbox: 'justify-content' mengontrol perataan di sepanjang Main Axis (default horizontal: flex-start, center, flex-end, space-between). Sedangkan 'align-items' mengontrol perataan di sepanjang Cross Axis (tegak lurus terhadap main axis).",
+    "topic": "Web Frontend: CSS Flexbox Layout (Main vs Cross Axis)",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-058",
+    "type": "single_choice",
+    "question": "Ketika sebuah tombol di dalam sebuah form HTML diklik, peramban mengeksekusi event listener tombol tersebut, lalu merambat naik memicu event listener milik tag pembungkusnya (div, section, form, hingga body). Fenomena perambatan event ke atas pada DOM pohon dokumen ini dikenal dengan istilah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Event Bubbling"
+      },
+      {
+        "id": "B",
+        "text": "Event Capturing"
+      },
+      {
+        "id": "C",
+        "text": "Event Throttling"
+      },
+      {
+        "id": "D",
+        "text": "Event Debouncing"
+      },
+      {
+        "id": "E",
+        "text": "Memory Leak"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Event Bubbling adalah proses perambatan event dari elemen terdalam (target elemen yang diklik) naik ke elemen-elemen leluhurnya di DOM tree. Untuk menghentikan perambatan ini, pengembang dapat memanggil metode 'event.stopPropagation()'.",
+    "topic": "Web Frontend: DOM Event Bubbling & Propagation",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-059",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjIwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIyMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMzIiIHk9IjMyIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+4pqhIEpBVkFTQ1JJUFQgRVZFTlQgTE9PUDogQ0FMTCBTVEFDSywgTUlDUk9UQVNLUyAmYW1wOyBNQUNST1RBU0tTPC90ZXh0PgogICAgCiAgICA8cmVjdCB4PSIzMCIgeT0iNTUiIHdpZHRoPSIxNjAiIGhlaWdodD0iMTQwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjMzhiZGY4Ii8+CiAgICA8dGV4dCB4PSI0NSIgeT0iNzgiIGZpbGw9IiMzOGJkZjgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjExIiBmb250LXdlaWdodD0iYm9sZCI+MS4gQ2FsbCBTdGFjayAoTElGTyk8L3RleHQ+CiAgICA8dGV4dCB4PSI0NSIgeT0iMTA1IiBmaWxsPSIjZjhmYWZjIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5jb25zb2xlLmxvZygxKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjQ1IiB5PSIxMjUiIGZpbGw9IiNmOGZhZmMiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPnNldFRpbWVvdXQoLi4uKTwvdGV4dD4KICAgIDx0ZXh0IHg9IjQ1IiB5PSIxNDUiIGZpbGw9IiNmOGZhZmMiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPlByb21pc2UucmVzb2x2ZSgpPC90ZXh0PgoKICAgIDx0ZXh0IHg9IjIxMCIgeT0iMTI1IiBmaWxsPSIjNjQ3NDhiIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjE2Ij7inpQ8L3RleHQ+CgogICAgPHJlY3QgeD0iMjQwIiB5PSI1NSIgd2lkdGg9IjIyMCIgaGVpZ2h0PSI2NSIgcng9IjYiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzEwYjk4MSIvPgogICAgPHRleHQgeD0iMjUwIiB5PSI3OCIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj4yLiBNaWNyb3Rhc2sgUXVldWUgKFBSSU9SSVRBUyBUSU5HR0kpPC90ZXh0PgogICAgPHRleHQgeD0iMjUwIiB5PSIxMDAiIGZpbGw9IiNhNmUzYTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+UHJvbWlzZS50aGVuKCkgLyBhc3luYyBhd2FpdCAvIHF1ZXVlTWljcm90YXNrPC90ZXh0PgoKICAgIDxyZWN0IHg9IjI0MCIgeT0iMTMwIiB3aWR0aD0iMjIwIiBoZWlnaHQ9IjY1IiByeD0iNiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjZjU5ZTBiIi8+CiAgICA8dGV4dCB4PSIyNTAiIHk9IjE1MyIgZmlsbD0iI2ZiYmYyNCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtd2VpZ2h0PSJib2xkIj4zLiBNYWNyb3Rhc2sgLyBUYXNrIFF1ZXVlPC90ZXh0PgogICAgPHRleHQgeD0iMjUwIiB5PSIxNzUiIGZpbGw9IiNmZGU2OGEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTAuNSI+c2V0VGltZW91dCAvIHNldEludGVydmFsIC8gRE9NIGV2ZW50czwvdGV4dD4KCiAgICA8dGV4dCB4PSI0ODAiIHk9IjEyNSIgZmlsbD0iIzY0NzQ4YiIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxNiI+4p6UPC90ZXh0PgoKICAgIDxyZWN0IHg9IjUxMCIgeT0iNTUiIHdpZHRoPSIyMjAiIGhlaWdodD0iMTQwIiByeD0iNiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjYTg1NWY3Ii8+CiAgICA8dGV4dCB4PSI1MjUiIHk9Ijc4IiBmaWxsPSIjYzA4NGZjIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSIgZm9udC13ZWlnaHQ9ImJvbGQiPjQuIEV2ZW50IExvb3AgQ29vcmRpbmF0b3I8L3RleHQ+CiAgICA8dGV4dCB4PSI1MjUiIHk9IjEwNSIgZmlsbD0iI2NiZDVlMSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTAuNSI+RXZlbnQgbG9vcCBtZW1lcmlrc2Egc3RhY2s6PC90ZXh0PgogICAgPHRleHQgeD0iNTI1IiB5PSIxMjUiIGZpbGw9IiMzNGQzOTkiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjEwLjUiPuKAoiBLb3NvbmdrYW4gTWljcm90YXNrcyBEVUxVITwvdGV4dD4KICAgIDx0ZXh0IHg9IjUyNSIgeT0iMTQ1IiBmaWxsPSIjZmJiZjI0IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMC41Ij7igKIgQmFydSBhbWJpbCAxIE1hY3JvdGFzazwvdGV4dD4KICAgIDx0ZXh0IHg9IjUyNSIgeT0iMTY1IiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMC41Ij7igKIgVWxhbmdpIHNpa2x1cyByZW5kZXIgZnJhbWU8L3RleHQ+CiAgPC9zdmc+",
+    "question": "Diberikan potongan kode JavaScript asinkron berikut:\nconsole.log(1);\nsetTimeout(() => console.log(2), 0);\nPromise.resolve().then(() => console.log(3));\nconsole.log(4);\nBerdasarkan mekanisme JavaScript Event Loop pada gambar ilustrasi di atas, urutan angka yang dicetak pada console browser adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "1, 2, 3, 4"
+      },
+      {
+        "id": "B",
+        "text": "1, 4, 3, 2"
+      },
+      {
+        "id": "C",
+        "text": "1, 4, 2, 3"
+      },
+      {
+        "id": "D",
+        "text": "4, 1, 3, 2"
+      },
+      {
+        "id": "E",
+        "text": "3, 2, 1, 4"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "1) Kode sinkron dieksekusi langsung di Call Stack: cetak 1, lalu daftarkan setTimeout ke Web APIs, daftarkan Promise ke Microtask Queue, cetak 4. (Output saat ini: 1, 4). 2) Setelah Call Stack kosong, Event Loop mengosongkan seluruh Microtask Queue (Promise.then): cetak 3. 3) Terakhir, Event Loop mengambil Macrotask Queue (setTimeout): cetak 2. Urutan akhir: 1, 4, 3, 2.",
+    "topic": "JavaScript Runtime: Event Loop, Microtasks & Macrotasks",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-060",
+    "type": "category",
+    "question": "Analisis standar kode status HTTP (HTTP Response Status Code) pada arsitektur REST API. Tentukan kategori Benar atau Salah untuk setiap pernyataan berikut!",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Status 201 Created mengindikasikan bahwa permintaan berhasil dan entitas sumber daya baru berhasil dibuat di server.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Status 401 Unauthorized dan 403 Forbidden memiliki arti yang persis sama dan dapat saling menggantikan.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "Status 500 Internal Server Error menandakan bahwa terjadi kegagalan atau unhandled exception pada sisi backend server.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "401 Unauthorized berarti klien belum terotentikasi (belum login atau token tidak ada). Sedangkan 403 Forbidden berarti server mengenali identitas klien, namun klien tidak memiliki hak akses/otorisasi yang cukup untuk mengakses resource tersebut.",
+    "topic": "Web Backend & REST API: HTTP Status Codes",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-061",
+    "type": "single_choice",
+    "question": "Dalam perancangan RESTful API, metode HTTP PUT dan PATCH memiliki perbedaan prinsip kerja yang signifikan yaitu ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "PUT menggantikan seluruh data sumber daya yang ada secara utuh (Full Replacement), sedangkan PATCH hanya memperbarui sebagian atribut data yang dikirimkan (Partial Update)"
+      },
+      {
+        "id": "B",
+        "text": "PUT digunakan untuk mengambil data, sedangkan PATCH digunakan untuk menghapus data"
+      },
+      {
+        "id": "C",
+        "text": "PATCH tidak aman digunakan pada protokol HTTPS"
+      },
+      {
+        "id": "D",
+        "text": "PUT hanya dapat menerima data dalam format gambar biner"
+      },
+      {
+        "id": "E",
+        "text": "Keduanya sama sekali tidak memiliki perbedaan standar"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Sesuai spesifikasi RFC HTTP: PUT bersifat idempoten dan mengganti seluruh representasi resource target. PATCH dirancang untuk melakukan modifikasi parsial hanya pada field tertentu tanpa harus mengirim ulang seluruh objek.",
+    "topic": "Web Backend REST API: HTTP PUT vs PATCH",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-062",
+    "type": "single_choice",
+    "question": "Pada framework Express.js (Node.js), setiap fungsi middleware menerima parameter (req, res, next). Jika pengembang lupa memanggil fungsi 'next()' di akhir blok middleware khusus autentikasi dan tidak mengirim response, apa dampak yang terjadi pada permintaan klien?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Permintaan klien akan menggantung (hanging) sampai batas waktu koneksi peramban habis (Time-out)"
+      },
+      {
+        "id": "B",
+        "text": "Server otomatis me-restart seluruh proses database"
+      },
+      {
+        "id": "C",
+        "text": "Endpoint langsung mengembalikan status HTTP 200 OK"
+      },
+      {
+        "id": "D",
+        "text": "File controller berikutnya dieksekusi secara instan"
+      },
+      {
+        "id": "E",
+        "text": "Browser otomatis menghapus cookie pengguna"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Middleware Express.js bekerja secara berantai (chaining pattern). Memanggil next() mengoper kendali ke middleware berikutnya. Jika response tidak dikirim dan next() tidak dipanggil, siklus request-response terputus dan koneksi klien menggantung hingga timeout.",
+    "topic": "Web Backend: Express.js Middleware Architecture",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-063",
+    "type": "single_choice",
+    "question": "Ketika aplikasi web Single Page Application (SPA) di domain 'https://app.sekolah.id' melakukan fetch data ke API di domain 'https://api.sekolah.id', browser secara otomatis mengirimkan permintaan HTTP dengan metode OPTIONS sebelum permintaan utama dikirim. Permintaan pendahuluan ini dinamakan ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "CORS Preflight Request"
+      },
+      {
+        "id": "B",
+        "text": "DNS Reverse Lookup"
+      },
+      {
+        "id": "C",
+        "text": "SSL Certificate Handshake"
+      },
+      {
+        "id": "D",
+        "text": "WebSocket Upgrade Request"
+      },
+      {
+        "id": "E",
+        "text": "DDoS Mitigation Ping"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cross-Origin Resource Sharing (CORS) Preflight adalah permintaan HTTP OPTIONS yang dikirim otomatis oleh browser modern untuk memeriksa apakah server mengizinkan cross-origin request tersebut (memeriksa Access-Control-Allow-Origin, Headers, dan Methods) demi keamanan pengguna.",
+    "topic": "Web Security & API: CORS Preflight Mechanism",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-064",
+    "type": "single_choice",
+    "question": "Pada alur autentikasi pihak ketiga OAuth 2.0 (seperti 'Login with Google'), alur otorisasi yang paling aman dan menjadi standar industri untuk aplikasi web yang memiliki backend server adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Authorization Code Flow with PKCE"
+      },
+      {
+        "id": "B",
+        "text": "Implicit Grant Flow (Legacy)"
+      },
+      {
+        "id": "C",
+        "text": "Resource Owner Password Credentials Flow"
+      },
+      {
+        "id": "D",
+        "text": "Anonymous Open Access Flow"
+      },
+      {
+        "id": "E",
+        "text": "Plaintext Secret Cookie Flow"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Authorization Code Flow yang diperkuat dengan PKCE (Proof Key for Code Exchange) adalah standar emas keamanan OAuth 2.0 modern. Mencegah pencurian authorization code di peramban dan memastikan token rahasia (client secret) hanya dipertukarkan di backend server yang aman.",
+    "topic": "Web Security: OAuth 2.0 Authorization Flow",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-065",
+    "type": "single_choice",
+    "question": "Struktur data Stack bekerja dengan prinsip LIFO (Last In First Out). Diberikan urutan operasi pada stack kosong: push(10), push(20), pop(), push(30), push(40), pop(), push(50). Elemen apakah yang saat ini berada pada posisi puncak (top) stack?",
+    "options": [
+      {
+        "id": "A",
+        "text": "50"
+      },
+      {
+        "id": "B",
+        "text": "30"
+      },
+      {
+        "id": "C",
+        "text": "10"
+      },
+      {
+        "id": "D",
+        "text": "40"
+      },
+      {
+        "id": "E",
+        "text": "20"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Langkah-langkah: 1) push(10) -> [10], 2) push(20) -> [10, 20], 3) pop() -> menghapus 20, sisa [10], 4) push(30) -> [10, 30], 5) push(40) -> [10, 30, 40], 6) pop() -> menghapus 40, sisa [10, 30], 7) push(50) -> [10, 30, 50]. Elemen puncak (top) adalah 50.",
+    "topic": "Struktur Data: Stack LIFO Operations",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-066",
+    "type": "single_choice",
+    "question": "Dalam implementasi struktur data Queue (Antrean) berbasis circular array, variabel 'front' menunjuk ke elemen paling depan dan 'rear' menunjuk ke posisi elemen terakhir. Operasi penyisipan elemen baru ke dalam antrean dinamakan ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enqueue"
+      },
+      {
+        "id": "B",
+        "text": "Dequeue"
+      },
+      {
+        "id": "C",
+        "text": "Peek"
+      },
+      {
+        "id": "D",
+        "text": "Pop"
+      },
+      {
+        "id": "E",
+        "text": "Shift"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Dalam Queue (FIFO - First In First Out): Operasi memasukkan elemen baru di posisi belakang antrean (rear) disebut 'Enqueue'. Operasi mengeluarkan elemen dari posisi terdepan (front) disebut 'Dequeue'.",
+    "topic": "Struktur Data: Queue FIFO Operations",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-067",
+    "type": "complex",
+    "question": "Pada struktur data Hash Table, fenomena di mana dua kunci (key) berbeda menghasilkan indeks slot bucket yang sama setelah dihitung oleh fungsi hash disebut sebagai 'Hash Collision'. Pilihlah SEMUA teknik yang valid untuk mengatasi masalah tabrakan hash tersebut! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Separate Chaining (menyimpan elemen-elemen yang bertabrakan pada linked list di bucket yang sama)."
+      },
+      {
+        "id": "B",
+        "text": "Open Addressing dengan Linear Probing (mencari slot kosong berikutnya secara sekuensial)."
+      },
+      {
+        "id": "C",
+        "text": "Double Hashing (menggunakan fungsi hash kedua untuk menentukan interval lompatan slot pencarian)."
+      },
+      {
+        "id": "D",
+        "text": "Menghapus seluruh database seketika saat terjadi tabrakan hash."
+      },
+      {
+        "id": "E",
+        "text": "Menonaktifkan memori RAM dan menggantinya dengan CD-ROM."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Dua strategi utama penanganan hash collision: 1) Closed Addressing / Separate Chaining (menggunakan linked list per bucket), dan 2) Open Addressing (mencari slot kosong lain via Linear Probing, Quadratic Probing, atau Double Hashing).",
+    "topic": "Struktur Data: Hash Table & Collision Resolution",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-068",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMGYxNzJhIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDIwNjE3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIxMCIgcng9IjEyIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjMzM0MTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHRleHQgeD0iMzIiIHk9IjMyIiBmaWxsPSIjMzhiZGY4IiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+8J+MsyBTVFJVS1RVUiBEQVRBOiBCSU5BUlkgU0VBUkNIIFRSRUUgKEJTVCkgJmFtcDsgSU4tT1JERVIgVFJBVkVSU0FMPC90ZXh0PgogICAgCiAgICA8IS0tIFRyZWUgTm9kZXMgLS0+CiAgICA8IS0tIFJvb3QgOCAtLT4KICAgIDxjaXJjbGUgY3g9IjIwMCIgY3k9IjY1IiByPSIxNiIgZmlsbD0iIzAyODRjNyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjE5NSIgeT0iNzAiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj44PC90ZXh0PgoKICAgIDwhLS0gTGVmdCBDaGlsZCAzIC0tPgogICAgPGxpbmUgeDE9IjE5MCIgeTE9Ijc1IiB4Mj0iMTMwIiB5Mj0iMTE1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGNpcmNsZSBjeD0iMTIwIiBjeT0iMTI1IiByPSIxNiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjExNSIgeT0iMTMwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+MzwvdGV4dD4KCiAgICA8IS0tIFJpZ2h0IENoaWxkIDEwIC0tPgogICAgPGxpbmUgeDE9IjIxMCIgeTE9Ijc1IiB4Mj0iMjcwIiB5Mj0iMTE1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGNpcmNsZSBjeD0iMjgwIiBjeT0iMTI1IiByPSIxNiIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDx0ZXh0IHg9IjI3MiIgeT0iMTMwIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCI+MTA8L3RleHQ+CgogICAgPCEtLSBTdWIgTGVmdCAxIC0tPgogICAgPGxpbmUgeDE9IjExMCIgeTE9IjEzNSIgeDI9IjcwIiB5Mj0iMTY1IiBzdHJva2U9IiM2NDc0OGIiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPGNpcmNsZSBjeD0iNjAiIGN5PSIxNzUiIHI9IjE0IiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHRleHQgeD0iNTYiIHk9IjE4MCIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+MTwvdGV4dD4KCiAgICA8IS0tIFN1YiBSaWdodCA2IC0tPgogICAgPGxpbmUgeDE9IjEzMCIgeTE9IjEzNSIgeDI9IjE3MCIgeTI9IjE2NSIgc3Ryb2tlPSIjNjQ3NDhiIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxjaXJjbGUgY3g9IjE4MCIgY3k9IjE3NSIgcj0iMTQiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8dGV4dCB4PSIxNzYiIHk9IjE4MCIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+NjwvdGV4dD4KCiAgICA8IS0tIFN1YiBSaWdodCAxNCAtLT4KICAgIDxsaW5lIHgxPSIyOTAiIHkxPSIxMzUiIHgyPSIzMzAiIHkyPSIxNjUiIHN0cm9rZT0iIzY0NzQ4YiIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8Y2lyY2xlIGN4PSIzNDAiIGN5PSIxNzUiIHI9IjE0IiBmaWxsPSIjMWUyOTNiIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHRleHQgeD0iMzMyIiB5PSIxODAiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPjE0PC90ZXh0PgoKICAgIDwhLS0gRXhwbGFuYXRpb24gLS0+CiAgICA8cmVjdCB4PSI0MDAiIHk9IjU1IiB3aWR0aD0iMzM1IiBoZWlnaHQ9IjEzNSIgcng9IjYiIGZpbGw9IiMxZTI5M2IiIHN0cm9rZT0iIzEwYjk4MSIvPgogICAgPHRleHQgeD0iNDE1IiB5PSI4MCIgZmlsbD0iIzM0ZDM5OSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIGZvbnQtd2VpZ2h0PSJib2xkIj5TaWZhdCBLaHVzdXMgSW4tT3JkZXIgVHJhdmVyc2FsOjwvdGV4dD4KICAgIDx0ZXh0IHg9IjQxNSIgeT0iMTA1IiBmaWxsPSIjY2JkNWUxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMSI+UG9sYSBrdW5qdW5nYW46IEtpcmkgLSZndDsgUm9vdCAtJmd0OyBLYW5hbjwvdGV4dD4KICAgIDx0ZXh0IHg9IjQxNSIgeT0iMTI4IiBmaWxsPSIjZjhmYWZjIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExLjUiPkhhc2lsOiAxLCAzLCA2LCA4LCAxMCwgMTQ8L3RleHQ+CiAgICA8dGV4dCB4PSI0MTUiIHk9IjE1NSIgZmlsbD0iIzM4YmRmOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiPktlaXN0aW1ld2FhbiBJbi1PcmRlciBwYWRhIEJTVCBzZWxhbHUgbWVuZ2hhc2lsa2FuIHVydXRhbiBkYXRhIHRlcnVydXQgbWVuYWlrIChBc2NlbmRpbmcgU29ydGVkIE9yZGVyKSE8L3RleHQ+CiAgPC9zdmc+",
+    "question": "Perhatikan pohon biner pencarian (Binary Search Tree / BST) pada gambar di atas dengan node: Root(8), Left(3, 1, 6), Right(10, 14). Jika pohon tersebut ditelusuri menggunakan algoritma penelusuran In-Order Traversal (Kiri -> Root -> Kanan), urutan angka yang dihasilkan adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "1, 3, 6, 8, 10, 14"
+      },
+      {
+        "id": "B",
+        "text": "8, 3, 1, 6, 10, 14"
+      },
+      {
+        "id": "C",
+        "text": "1, 6, 3, 14, 10, 8"
+      },
+      {
+        "id": "D",
+        "text": "14, 10, 8, 6, 3, 1"
+      },
+      {
+        "id": "E",
+        "text": "8, 10, 14, 3, 6, 1"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Aturan In-Order Traversal pada BST adalah: Kunjungi Subtree Kiri -> Kunjungi Node Saat Ini -> Kunjungi Subtree Kanan. Pada BST, In-order traversal selalu menghasilkan data yang terurut menaik (Ascending order): 1, 3, 6, 8, 10, 14.",
+    "topic": "Struktur Data: Binary Search Tree (BST) Traversal",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-069",
+    "type": "single_choice",
+    "question": "Algoritma penelusuran graf (Graph Traversal) yang mengeksplorasi seluruh simpul tetangga pada level kedalaman yang sama terlebih dahulu sebelum berpindah ke simpul level berikutnya adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Breadth-First Search (BFS) yang diimplementasikan menggunakan struktur data Queue"
+      },
+      {
+        "id": "B",
+        "text": "Depth-First Search (DFS) yang diimplementasikan menggunakan struktur data Stack"
+      },
+      {
+        "id": "C",
+        "text": "Binary Search"
+      },
+      {
+        "id": "D",
+        "text": "Insertion Sort"
+      },
+      {
+        "id": "E",
+        "text": "Bubble Sort"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Breadth-First Search (BFS) menelusuri graf lapis demi lapis (level-by-level) menggunakan Queue FIFO. Sangat optimal untuk menemukan jalur terpendek (shortest path) pada graf tak berbobot. Sebaliknya, DFS menelusuri sedalam mungkin menggunakan Stack LIFO.",
+    "topic": "Algoritma Graf: BFS vs DFS Traversal",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-070",
+    "type": "single_choice",
+    "question": "Dalam keamanan siber aplikasi web, kerentanan IDOR (Insecure Direct Object References) terjadi ketika ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aplikasi menerima parameter ID objek (misal: /api/profile?id=105) langsung dari input pengguna tanpa memverifikasi apakah pengguna yang sedang login memiliki hak akses atas ID tersebut"
+      },
+      {
+        "id": "B",
+        "text": "Kabel jaringan terputus akibat tikus di laboratorium"
+      },
+      {
+        "id": "C",
+        "text": "Server web kehabisan ruang disk"
+      },
+      {
+        "id": "D",
+        "text": "Pengguna lupa password akun mereka"
+      },
+      {
+        "id": "E",
+        "text": "Format tanggal tidak sesuai standar ISO"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "IDOR (bagian dari Broken Access Control OWASP #1) terjadi saat sistem bergantung pada ID objek langsung di URL/payload tanpa memeriksa otorisasi level pengguna. Penyerang cukup mengubah ID dari 105 menjadi 106 untuk mengintip data pribadi pengguna lain.",
+    "topic": "Cybersecurity: Insecure Direct Object References (IDOR)",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-071",
+    "type": "single_choice",
+    "imageUrl": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3NjAgMjEwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICAgIDxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMWUxZTJlIi8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTExMTFiIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CiAgICA8cmVjdCB3aWR0aD0iNzYwIiBoZWlnaHQ9IjIxMCIgcng9IjEwIiBmaWxsPSJ1cmwoI2JnKSIgc3Ryb2tlPSIjNDU0NzVhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9Ijc2MCIgaGVpZ2h0PSIzMCIgcng9IjEwIiBmaWxsPSIjMTgxODI1Ii8+CiAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjE1IiByPSI1IiBmaWxsPSIjZjM4YmE4Ii8+PGNpcmNsZSBjeD0iMzUiIGN5PSIxNSIgcj0iNSIgZmlsbD0iI2Y5ZTJhZiIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iMTUiIHI9IjUiIGZpbGw9IiNhNmUzYTEiLz4KICAgIDx0ZXh0IHg9Ijc1IiB5PSIxOSIgZmlsbD0iI2NkZDZmNCIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+cm91dGVzL2FwaS5qcyDigJQgR2l0IE1lcmdlIENvbmZsaWN0IFJlc29sdXRpb24gTWFya2VyPC90ZXh0PgogICAgCiAgICA8dGV4dCB4PSIyNSIgeT0iNTgiIGZpbGw9IiM4OWI0ZmEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPiZsdDsmbHQ7Jmx0OyZsdDsmbHQ7Jmx0OyZsdDsgSEVBRCAoQnJhbmNoIG1haW46IFBvcnQgMzAwMCk8L3RleHQ+CiAgICA8cmVjdCB4PSIyMCIgeT0iNjUiIHdpZHRoPSI3MjAiIGhlaWdodD0iMjYiIGZpbGw9IiM4OWI0ZmEyMiIvPgogICAgPHRleHQgeD0iMjUiIHk9IjgyIiBmaWxsPSIjODliNGZhIiBmb250LWZhbWlseT0ibW9ub3NwYWNlIiBmb250LXNpemU9IjExIj5jb25zdCBQT1JUID0gcHJvY2Vzcy5lbnYuUE9SVCB8fCAzMDAwOzwvdGV4dD4KICAgIAogICAgPHRleHQgeD0iMjUiIHk9IjEwOCIgZmlsbD0iIzZjNzA4NiIgZm9udC1mYW1pbHk9Im1vbm9zcGFjZSIgZm9udC1zaXplPSIxMSI+PT09PT09PSAoU2VwYXJhdG9yIFBlbWJhdGFzIEtvbmZsaWspPC90ZXh0PgogICAgCiAgICA8cmVjdCB4PSIyMCIgeT0iMTE1IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjI2IiBmaWxsPSIjYTZlM2ExMjIiLz4KICAgIDx0ZXh0IHg9IjI1IiB5PSIxMzIiIGZpbGw9IiNhNmUzYTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPmNvbnN0IFBPUlQgPSBwcm9jZXNzLmVudi5QT1JUIHx8IDgwODA7IC8vIEJyYW5jaCBmZWF0dXJlLWRvY2tlcjwvdGV4dD4KICAgIDx0ZXh0IHg9IjI1IiB5PSIxNTgiIGZpbGw9IiNhNmUzYTEiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMTEiPiZndDsmZ3Q7Jmd0OyZndDsmZ3Q7Jmd0OyZndDsgZmVhdHVyZS1kb2NrZXI8L3RleHQ+CgogICAgPHRleHQgeD0iMjUiIHk9IjE5MCIgZmlsbD0iI2Y5ZTJhZiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTEiPkxhbmdrYWggUGVueWVsZXNhaWFuOiBQZW5nZW1iYW5nIGhhcnVzIG1lbmdoYXB1cyBtYXJrZXIgJmx0OyZsdDsmbHQ7Jmx0OywgPT09PSwgJmd0OyZndDsmZ3Q7Jmd0OywgbWVtaWxpaCBwb3J0IGZpbmFsLCBsYWx1IGdpdCBhZGQgJmFtcDsgZ2l0IGNvbW1pdC48L3RleHQ+CiAgPC9zdmc+",
+    "question": "Perhatikan tampilan kode editor pada gambar di atas saat terjadi Git Merge Conflict. Tanda '<<<<<<< HEAD' menunjukkan baris kode yang berasal dari branch target saat ini, dan '>>>>>>> feature-docker' menunjukkan kode dari branch yang sedang digabungkan.\nLangkah rekayasa yang paling tepat untuk menyelesaikan konflik tersebut secara tuntas adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Membuka file, berdiskusi dengan tim untuk menentukan baris kode final yang dipakai, menghapus tanda marker Git (<<<<<<<, =======, >>>>>>>), menyimpan file, lalu mengeksekusi 'git add' dan 'git commit'"
+      },
+      {
+        "id": "B",
+        "text": "Menghapus seluruh folder .git agar konflik hilang selamanya"
+      },
+      {
+        "id": "C",
+        "text": "Mematikan laptop dan membuat proyek baru dari awal"
+      },
+      {
+        "id": "D",
+        "text": "Mengirimkan seluruh file melalui email kepada ketua tim"
+      },
+      {
+        "id": "E",
+        "text": "Membiarkan tanda marker Git tetap ada di kode sumber dan langsung mempublikasikannya ke server produksi"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Penyelesaian merge conflict mewajibkan pengembang memeriksa diff, menghapus seluruh marker konflik (<<<<<<<, =======, >>>>>>>), mempertahankan logika yang benar, lalu menandai file telah terselesaikan dengan git add dan diakhiri dengan git commit merge.",
+    "topic": "Version Control: Git Merge Conflict Resolution",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-072",
+    "type": "single_choice",
+    "question": "Seorang pengembang ingin membatalkan perubahan pada commit terakhir tanpa menghilangkan riwayat commit lama pada branch publik bersama, dengan cara membuat commit baru yang berisi pembalikan perubahan (inverse patch). Perintah Git yang tepat dan aman digunakan adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "git revert <commit-hash>"
+      },
+      {
+        "id": "B",
+        "text": "git reset --hard HEAD~1"
+      },
+      {
+        "id": "C",
+        "text": "git push --force"
+      },
+      {
+        "id": "D",
+        "text": "git branch -D main"
+      },
+      {
+        "id": "E",
+        "text": "git clean -fdx"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "'git revert' aman untuk branch bersama karena membuat commit baru yang membatalkan perubahan tanpa merusak atau mengubah sejarah commit yang sudah dipublikasikan. Sebaliknya, 'git reset --hard' menghapus commit lama dan berbahaya jika sudah di-push.",
+    "topic": "Version Control: Git Revert vs Reset",
+    "difficulty": "hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-073",
+    "type": "complex",
+    "question": "Dalam teknologi kontainerisasi menggunakan Docker, pengembang menyusun berkas 'Dockerfile' untuk membungkus aplikasi web backend. Pilihlah SEMUA praktik terbaik (best practices) keamanan dalam penulisan Dockerfile! (Pilihan Ganda Kompleks)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menjalankan aplikasi menggunakan user non-root khusus (misal: USER node atau USER appuser) bukan sebagai user root default."
+      },
+      {
+        "id": "B",
+        "text": "Menggunakan base image yang minimalis dan terverifikasi (misal: alpine atau distroless) untuk memperkecil permukaan serangan (attack surface)."
+      },
+      {
+        "id": "C",
+        "text": "Menerapkan Multi-Stage Builds untuk memisahkan dependensi kompilasi dari image hasil produksi akhir."
+      },
+      {
+        "id": "D",
+        "text": "Menyimpan password database dan kunci API rahasia secara hardcoded di dalam instruksi ENV Dockerfile."
+      },
+      {
+        "id": "E",
+        "text": "Membuka seluruh 65.535 port TCP pada instruksi EXPOSE tanpa batasan."
+      }
+    ],
+    "correctAnswer": "ABC",
+    "correctAnswers": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Best practices Dockerfile: 1) Gunakan base image minimal (Alpine/distroless), 2) Multi-stage builds untuk memperkecil ukuran image, 3) Jangan jalankan container sebagai ROOT (gunakan USER non-root), 4) DILARANG keras menyematkan secret/credential di dalam image.",
+    "topic": "DevOps: Docker Containerization Best Practices",
+    "difficulty": "very hard",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-074",
+    "type": "single_choice",
+    "question": "Dalam kerangka kerja metodologi pengembangan Agile Scrum, diagram grafik yang menampilkan sisa estimasi pekerjaan (Story Points) terhadap waktu hari kerja dalam satu siklus Sprint dinamakan ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sprint Burndown Chart"
+      },
+      {
+        "id": "B",
+        "text": "Gantt Chart"
+      },
+      {
+        "id": "C",
+        "text": "Fishbone Ishikawa Diagram"
+      },
+      {
+        "id": "D",
+        "text": "Network Topology Map"
+      },
+      {
+        "id": "E",
+        "text": "Use Case Matrix"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Sprint Burndown Chart menampilkan tren sisa pekerjaan dari hari ke hari dalam sprint. Garis ideal menurun menuju nol di akhir sprint. Jika garis aktual berada di atas garis ideal, tim mengalami keterlambatan velocity.",
+    "topic": "SDLC: Agile Scrum & Sprint Burndown Chart",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  },
+  {
+    "id": "PPLG-075",
+    "type": "category",
+    "question": "Analisis prinsip K3LH (Kesehatan, Keselamatan Kerja, dan Lingkungan Hidup) serta ergonomi kerja bagi seorang pengembang perangkat lunak profesional. Tentukan kategori Benar atau Salah untuk setiap pernyataan berikut!",
+    "statements": [
+      {
+        "id": "0",
+        "text": "Posisi monitor komputer yang tepat adalah sejajar atau sedikit di bawah garis pandang mata (sekitar 15-20 derajat) dengan jarak 50-70 cm untuk mencegah ketegangan otot leher dan mata lelah.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      },
+      {
+        "id": "1",
+        "text": "Bekerja secara terus-menerus selama 8 jam tanpa jeda istirahat peregangan dianjurkan agar fokus komputasi tidak terganggu.",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Salah"
+      },
+      {
+        "id": "2",
+        "text": "Menerapkan aturan 20-20-20 (setiap 20 menit menatap layar, alihkan pandangan sejauh 20 kaki selama 20 detik) efektif mereduksi Computer Vision Syndrome (CVS).",
+        "choices": [
+          "Benar",
+          "Salah"
+        ],
+        "correct": "Benar"
+      }
+    ],
+    "explanation": "Ergonomi K3LH IT mewajibkan penataan posisi layar sejajar mata, sandaran punggung 90-100 derajat, serta istirahat peregangan berkala via aturan 20-20-20 untuk mencegah Repetitive Strain Injury (RSI) dan Computer Vision Syndrome.",
+    "topic": "K3LH: Ergonomi Kerja Komputer & Kesehatan Pengembang",
+    "difficulty": "medium",
+    "source": "TKA PPLG Resmi Kemendikdasmen & CBT SMKN 1 Rongga"
+  }
+]

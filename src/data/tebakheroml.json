@@ -1,0 +1,800 @@
+[
+  {
+    "index": 0,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/aamon.png",
+    "jawaban": "Aamon",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Retribution\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Feather of Heaven\n3. Genius Wand\n4. Holy Crystal\n5. Star Shard / Concentrated Energy\n6. Blood Wings"
+  },
+  {
+    "index": 1,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/akai.png",
+    "jawaban": "Akai",
+    "deskripsi": "🛡️ Role: Tank\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Thunder Belt\n3. Dominance Ice\n4. Antique Cuirass\n5. Guardian Helmet\n6. Immortality"
+  },
+  {
+    "index": 2,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/aldous.png",
+    "jawaban": "Aldous",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Blade of the Heptaseas\n2. Thunder Belt\n3. Blade of Despair\n4. War Axe\n5. Rose Gold Meteor\n6. Immortality"
+  },
+  {
+    "index": 3,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/alice.png",
+    "jawaban": "Alice",
+    "deskripsi": "🛡️ Role: Tank, Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Oracle\n2. Warrior Boots\n3. Chastise Pauldron\n4. Brute Force Breastplate\n5. Radiant Armor\n6. Dominance Ice"
+  },
+  {
+    "index": 4,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/alpha.png",
+    "jawaban": "Alpha",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Ice Retribution\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Sky Piercer\n3. War Axe\n4. Brute Force Breastplate\n5. Blade of Despair\n6. Queen's Wings"
+  },
+  {
+    "index": 5,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/alucard.png",
+    "jawaban": "Alucard",
+    "deskripsi": "🛡️ Role: Fighter, Assassin\n⚡ Spell: Bloody Retribution\n\n⚔️ Top Build Item:\n1. Blade of Despair\n2. Tough Boots\n3. War Axe\n4. Endless Battle\n5. Queen's Wings\n6. Rose Gold Meteor"
+  },
+  {
+    "index": 6,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/angela.png",
+    "jawaban": "Angela",
+    "deskripsi": "🛡️ Role: Support\n⚡ Spell: Flameshot\n\n⚔️ Top Build Item:\n1. Demon Shoes\n2. Fleeting Time\n3. Sky Piercer\n4. Lightning Truncheon\n5. Holy Crystal\n6. Genius Wand"
+  },
+  {
+    "index": 7,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/argus.png",
+    "jawaban": "Argus",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Haas' Claws\n2. Hunter Strike\n3. Great Dragon Spear\n4. Rose Gold Meteor\n5. Sea Halberd\n6. Blade of Despair"
+  },
+  {
+    "index": 8,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/arlott.png",
+    "jawaban": "Arlott",
+    "deskripsi": "🛡️ Role: Fighter, Assassin\n⚡ Spell: Petrify\n\n⚔️ Top Build Item:\n1. War Axe\n2. Tough Boots\n3. Brute Force Breastplate\n4. Oracle\n5. Dominance Ice\n6. Queen's Wings"
+  },
+  {
+    "index": 9,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/atlas.png",
+    "jawaban": "Atlas",
+    "deskripsi": "🛡️ Role: Tank\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Guardian Helmet\n3. Fleeting Time\n4. Dominance Ice\n5. Radiant Armor\n6. Antique Cuirass"
+  },
+  {
+    "index": 10,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/aulus.png",
+    "jawaban": "Aulus",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Vengeance\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. War Axe\n3. Queen's Wings\n4. Rose Gold Meteor\n5. Malefic Roar\n6. Oracle"
+  },
+  {
+    "index": 11,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/aurora.png",
+    "jawaban": "Aurora",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Glowing Wand\n2. Arcane Boots\n3. Enchanted Talisman\n4. Divine Glaive\n5. Holy Crystal\n6. Blood Wings"
+  },
+  {
+    "index": 12,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/badang.png",
+    "jawaban": "Badang",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Thunder Belt\n3. Dominance Ice\n4. Oracle\n5. Rose Gold Meteor\n6. Blade Armor"
+  },
+  {
+    "index": 13,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/balmond.png",
+    "jawaban": "Balmond",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. War Axe\n3. Sky Piercer\n4. Queen's Wings\n5. Dominance Ice\n6. Rose Gold Meteor"
+  },
+  {
+    "index": 14,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/bane.png",
+    "jawaban": "Bane",
+    "deskripsi": "🛡️ Role: Fighter, Mage\n⚡ Spell: Vengeance\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Starlium Scythe\n3. Blood Wings\n4. Endless Battle\n5. Malefic Roar\n6. Dominance Ice"
+  },
+  {
+    "index": 15,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/barats.png",
+    "jawaban": "Barats",
+    "deskripsi": "🛡️ Role: Tank, Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. War Axe\n2. Endless Battle\n3. Oracle\n4. Queen's Wings\n5. Chastise Pauldron\n6. Radiant Armor"
+  },
+  {
+    "index": 16,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/baxia.png",
+    "jawaban": "Baxia",
+    "deskripsi": "🛡️ Role: Tank\n⚡ Spell: Retribution\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Guardian Helmet\n3. Chastise Pauldron\n4. Glowing Wand\n5. Antique Cuirass\n6. Radiant Armor"
+  },
+  {
+    "index": 17,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/beatrix.png",
+    "jawaban": "Beatrix",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Swift Boots\n2. Golden Staff\n3. Hunter Strike\n4. Malefic Roar\n5. Blade of Despair\n6. Sea Halberd"
+  },
+  {
+    "index": 18,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/belerick.png",
+    "jawaban": "Belerick",
+    "deskripsi": "🛡️ Role: Tank\n⚡ Spell: Vengeance\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Radiant Armor\n3. Antique Cuirass\n4. Dominance Ice\n5. Blade Armor\n6. Immortality"
+  },
+  {
+    "index": 19,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/benedetta.png",
+    "jawaban": "Benedetta",
+    "deskripsi": "🛡️ Role: Assassin, Fighter\n⚡ Spell: Petrify\n\n⚔️ Top Build Item:\n1. Blade of the Heptaseas\n2. Blade of Despair\n3. Endless Battle\n4. Hunter Strike\n5. Malefic Roar\n6. Sea Halberd"
+  },
+  {
+    "index": 20,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/brody.png",
+    "jawaban": "Brody",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Blade of the Heptaseas\n2. Malefic Gun\n3. Tough Boots\n4. Sky Piercer\n5. Hunter Strike\n6. Great Dragon Spear"
+  },
+  {
+    "index": 21,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/bruno.png",
+    "jawaban": "Bruno",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Aegis\n\n⚔️ Top Build Item:\n1. Haas' Claws\n2. Demon Shoes\n3. Berserker's Fury\n4. Malefic Gun\n5. Windtalker\n6. Wind of Nature"
+  },
+  {
+    "index": 22,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/carmilla.png",
+    "jawaban": "Carmilla",
+    "deskripsi": "🛡️ Role: Support, Tank\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Thunder Belt\n3. Cursed Helmet\n4. Dominance Ice\n5. Chastise Pauldron\n6. Immortality"
+  },
+  {
+    "index": 23,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/cecilion.png",
+    "jawaban": "Cecilion",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Sprint\n\n⚔️ Top Build Item:\n1. Demon Shoes\n2. Clock of Destiny\n3. Glowing Wand\n4. Wishing Lantern\n5. Divine Glaive\n6. Ice Queen Wand"
+  },
+  {
+    "index": 24,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/chang27e.png",
+    "jawaban": "Chang'e",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Blade of Despair\n3. Endless Battle\n4. Malefic Roar\n5. Immortality\n6. Athena Shield"
+  },
+  {
+    "index": 25,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/chip.png",
+    "jawaban": "Chip",
+    "deskripsi": "🛡️ Role: Support, Tank\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Blade of Despair\n3. Endless Battle\n4. Malefic Roar\n5. Immortality\n6. Athena Shield"
+  },
+  {
+    "index": 26,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/chou.png",
+    "jawaban": "Chou",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Boots\n2. Blade of the Heptaseas\n3. Blade of Despair\n4. Malefic Roar\n5. Endless Battle\n6. Hunter Strike"
+  },
+  {
+    "index": 27,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/cici.png",
+    "jawaban": "Cici",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Sky Piercer\n3. War Axe\n4. Hunter Strike\n5. Winter Crown\n6. Malefic Roar"
+  },
+  {
+    "index": 28,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/claude.png",
+    "jawaban": "Claude",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Demon Hunter Sword\n3. Golden Staff\n4. Corrosion Scythe\n5. Malefic Gun\n6. Wind of Nature"
+  },
+  {
+    "index": 29,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/clint.png",
+    "jawaban": "Clint",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Endless Battle\n2. Tough Boots\n3. Blade of the Heptaseas\n4. Berserker's Fury\n5. Blade of Despair\n6. Great Dragon Spear"
+  },
+  {
+    "index": 30,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/cyclops.png",
+    "jawaban": "Cyclops",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Enchanted Talisman\n3. Queen's Wings\n4. Concentrated Energy\n5. Brute Force Breastplate\n6. Clock of Destiny"
+  },
+  {
+    "index": 31,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/diggie.png",
+    "jawaban": "Diggie",
+    "deskripsi": "🛡️ Role: Support\n⚡ Spell: Revitalize\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Enchanted Talisman\n3. Glowing Wand\n4. Genius Wand\n5. Guardian Helmet\n6. Immortality"
+  },
+  {
+    "index": 32,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/dyrroth.png",
+    "jawaban": "Dyrroth",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Retribution\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. War Axe\n3. Hunter Strike\n4. Blade of the Heptaseas\n5. Malefic Roar\n6. Immortality"
+  },
+  {
+    "index": 33,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/edith.png",
+    "jawaban": "Edith",
+    "deskripsi": "🛡️ Role: Tank, Marksman\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Thunder Belt\n3. Dominance Ice\n4. Starlium Scythe\n5. Blade Armor\n6. Ice Queen Wand"
+  },
+  {
+    "index": 34,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/esmeralda.png",
+    "jawaban": "Esmeralda",
+    "deskripsi": "🛡️ Role: Tank, Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Clock of Destiny\n3. Genius Wand\n4. Winter Crown\n5. Fleeting Time\n6. Oracle"
+  },
+  {
+    "index": 35,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/estes.png",
+    "jawaban": "Estes",
+    "deskripsi": "🛡️ Role: Support\n⚡ Spell: Revitalize\n\n⚔️ Top Build Item:\n1. Demon Shoes\n2. Thunder Belt\n3. Flask of the Oasis\n4. Fleeting Time\n5. Holy Crystal\n6. Blood Wings"
+  },
+  {
+    "index": 36,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/eudora.png",
+    "jawaban": "Eudora",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Blade of Despair\n3. Endless Battle\n4. Malefic Roar\n5. Immortality\n6. Athena Shield"
+  },
+  {
+    "index": 37,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/fanny.png",
+    "jawaban": "Fanny",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Ice Retribution\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Blade of the Heptaseas\n3. Hunter Strike\n4. Malefic Roar\n5. Blade of Despair\n6. Rose Gold Meteor"
+  },
+  {
+    "index": 38,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/faramis.png",
+    "jawaban": "Faramis",
+    "deskripsi": "🛡️ Role: Support, Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Glowing Wand\n3. Holy Crystal\n4. Blood Wings\n5. Lightning Truncheon\n6. Divine Glaive"
+  },
+  {
+    "index": 39,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/floryn.png",
+    "jawaban": "Floryn",
+    "deskripsi": "🛡️ Role: Support\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Demon Shoes\n2. Flask of the Oasis\n3. Oracle\n4. Holy Crystal\n5. Fleeting Time\n6. Immortality"
+  },
+  {
+    "index": 40,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/franco.png",
+    "jawaban": "Franco",
+    "deskripsi": "🛡️ Role: Tank\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Sky Piercer\n2. Blade of the Heptaseas\n3. Malefic Roar\n4. Blade of Despair\n5. Sea Halberd\n6. Great Dragon Spear"
+  },
+  {
+    "index": 41,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/fredrinn.png",
+    "jawaban": "Fredrinn",
+    "deskripsi": "🛡️ Role: Fighter, Tank\n⚡ Spell: Ice Retribution\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Oracle\n3. Queen's Wings\n4. Guardian Helmet\n5. Brute Force Breastplate\n6. Chastise Pauldron"
+  },
+  {
+    "index": 42,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/freya.png",
+    "jawaban": "Freya",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Corrosion Scythe\n3. War Axe\n4. Queen's Wings\n5. Oracle\n6. Immortality"
+  },
+  {
+    "index": 43,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/gatotkaca.png",
+    "jawaban": "Gatotkaca",
+    "deskripsi": "🛡️ Role: Tank, Fighter\n⚡ Spell: Vengeance\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Starlium Scythe\n3. Concentrated Energy\n4. Holy Crystal\n5. Glowing Wand\n6. Immortality"
+  },
+  {
+    "index": 44,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/gloo.png",
+    "jawaban": "Gloo",
+    "deskripsi": "🛡️ Role: Tank\n⚡ Spell: Sprint\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Cursed Helmet\n3. Dominance Ice\n4. Clock of Destiny\n5. Radiant Armor\n6. Antique Cuirass"
+  },
+  {
+    "index": 45,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/gord.png",
+    "jawaban": "Gord",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Glowing Wand\n3. Lightning Truncheon\n4. Blood Wings\n5. Ice Queen Wand\n6. Divine Glaive"
+  },
+  {
+    "index": 46,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/granger.png",
+    "jawaban": "Granger",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Sky Piercer\n3. Hunter Strike\n4. Blade of the Heptaseas\n5. Endless Battle\n6. Malefic Roar"
+  },
+  {
+    "index": 47,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/grock.png",
+    "jawaban": "Grock",
+    "deskripsi": "🛡️ Role: Tank, Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Thunder Belt\n3. Dominance Ice\n4. Antique Cuirass\n5. Chastise Pauldron\n6. Blade Armor"
+  },
+  {
+    "index": 48,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/guinevere.png",
+    "jawaban": "Guinevere",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Concentrated Energy\n3. Clock of Destiny\n4. Brute Force Breastplate\n5. Queen's Wings\n6. Radiant Armor"
+  },
+  {
+    "index": 49,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/gusion.png",
+    "jawaban": "Gusion",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Genius Wand\n3. Holy Crystal\n4. Sky Piercer\n5. Divine Glaive\n6. Wishing Lantern"
+  },
+  {
+    "index": 50,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/hanabi.png",
+    "jawaban": "Hanabi",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Aegis\n\n⚔️ Top Build Item:\n1. Berserker's Fury\n2. Haas' Claws\n3. Windtalker\n4. Malefic Gun\n5. Blade of Despair\n6. Wind of Nature"
+  },
+  {
+    "index": 51,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/hanzo.png",
+    "jawaban": "Hanzo",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Ice Retribution\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Corrosion Scythe\n3. Golden Staff\n4. Demon Hunter Sword\n5. Malefic Roar\n6. Sea Halberd"
+  },
+  {
+    "index": 52,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/harith.png",
+    "jawaban": "Harith",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Purify\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Starlium Scythe\n3. Feather of Heaven\n4. Blood Wings\n5. Concentrated Energy\n6. Divine Glaive"
+  },
+  {
+    "index": 53,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/harley.png",
+    "jawaban": "Harley",
+    "deskripsi": "🛡️ Role: Assassin, Mage\n⚡ Spell: Retribution\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Lightning Truncheon\n3. Sky Piercer\n4. Genius Wand\n5. Holy Crystal\n6. Blood Wings"
+  },
+  {
+    "index": 54,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/hayabusa.png",
+    "jawaban": "Hayabusa",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Bloody Retribution\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Sky Piercer\n3. Hunter Strike\n4. Rose Gold Meteor\n5. Blade of Despair\n6. Malefic Roar"
+  },
+  {
+    "index": 55,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/helcurt.png",
+    "jawaban": "Helcurt",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Execute\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Blade of the Heptaseas\n3. Demon Hunter Sword\n4. Malefic Roar\n5. Hunter Strike\n6. Sea Halberd"
+  },
+  {
+    "index": 56,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/hilda.png",
+    "jawaban": "Hilda",
+    "deskripsi": "🛡️ Role: Fighter, Tank\n⚡ Spell: Revitalize\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Chastise Pauldron\n3. Radiant Armor\n4. Antique Cuirass\n5. Athena's Shield\n6. Oracle"
+  },
+  {
+    "index": 57,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/hirara.png",
+    "jawaban": "Hirara",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Ice Retribution\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Hunter Strike\n3. War Axe\n4. Queen's Wings\n5. Blade of Despair\n6. Malefic Roar"
+  },
+  {
+    "index": 58,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/hylos.png",
+    "jawaban": "Hylos",
+    "deskripsi": "🛡️ Role: Tank\n⚡ Spell: Revitalize\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Clock of Destiny\n3. Flask of the Oasis\n4. Radiant Armor\n5. Cursed Helmet\n6. Blade Armor"
+  },
+  {
+    "index": 59,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/irithel.png",
+    "jawaban": "Irithel",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Sprint\n\n⚔️ Top Build Item:\n1. Windtalker\n2. Haas' Claws\n3. Warrior Boots\n4. Berserker's Fury\n5. Malefic Gun\n6. Great Dragon Spear"
+  },
+  {
+    "index": 60,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/ixia.png",
+    "jawaban": "Ixia",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Swift Boots\n2. Corrosion Scythe\n3. Demon Hunter Sword\n4. Blade of Despair\n5. Malefic Roar\n6. Wind of Nature"
+  },
+  {
+    "index": 61,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/jawhead.png",
+    "jawaban": "Jawhead",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Petrify\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Sky Piercer\n3. Blade of the Heptaseas\n4. Sea Halberd\n5. Malefic Roar\n6. Blade of Despair"
+  },
+  {
+    "index": 62,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/johnson.png",
+    "jawaban": "Johnson",
+    "deskripsi": "🛡️ Role: Tank, Support\n⚡ Spell: Sprint\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Fleeting Time\n3. Dominance Ice\n4. Clock of Destiny\n5. Blade Armor\n6. Oracle"
+  },
+  {
+    "index": 63,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/joy.png",
+    "jawaban": "Joy",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Ice Retribution\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Holy Crystal\n3. Concentrated Energy\n4. Wishing Lantern\n5. Divine Glaive\n6. Blood Wings"
+  },
+  {
+    "index": 64,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/julian.png",
+    "jawaban": "Julian",
+    "deskripsi": "🛡️ Role: Assassin, Fighter\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Feather of Heaven\n3. Windtalker\n4. Concentrated Energy\n5. Divine Glaive\n6. Holy Crystal"
+  },
+  {
+    "index": 65,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/kadita.png",
+    "jawaban": "Kadita",
+    "deskripsi": "🛡️ Role: Mage, Assassin\n⚡ Spell: Petrify\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Glowing Wand\n3. Divine Glaive\n4. Wishing Lantern\n5. Lightning Truncheon\n6. Blood Wings"
+  },
+  {
+    "index": 66,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/kagura.png",
+    "jawaban": "Kagura",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flameshot\n\n⚔️ Top Build Item:\n1. Genius Wand\n2. Glowing Wand\n3. Starlium Scythe\n4. Queen's Wings\n5. Wishing Lantern\n6. Blood Wings"
+  },
+  {
+    "index": 67,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/kaja.png",
+    "jawaban": "Kaja",
+    "deskripsi": "🛡️ Role: Support, Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Thunder Belt\n3. Dominance Ice\n4. Antique Cuirass\n5. Athena's Shield\n6. Oracle"
+  },
+  {
+    "index": 68,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/kalea.png",
+    "jawaban": "Kalea",
+    "deskripsi": "🛡️ Role: Support, Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. War Axe\n3. Dominance Ice\n4. Chastise Pauldron\n5. Oracle\n6. Immortality"
+  },
+  {
+    "index": 69,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/karina.png",
+    "jawaban": "Karina",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Retribution\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Sky Piercer\n3. Lightning Truncheon\n4. Holy Crystal\n5. Blood Wings\n6. Divine Glaive"
+  },
+  {
+    "index": 70,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/karrie.png",
+    "jawaban": "Karrie",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Swift Boots\n2. Corrosion Scythe\n3. Demon Hunter Sword\n4. Golden Staff\n5. Malefic Gun\n6. Endless Battle"
+  },
+  {
+    "index": 71,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/khaleed.png",
+    "jawaban": "Khaleed",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Thunder Belt\n3. Dominance Ice\n4. Guardian Helmet\n5. Athena's Shield\n6. Immortality"
+  },
+  {
+    "index": 72,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/khufra.png",
+    "jawaban": "Khufra",
+    "deskripsi": "🛡️ Role: Tank\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Thunder Belt\n3. Cursed Helmet\n4. War Axe\n5. Guardian Helmet\n6. Blade of Despair"
+  },
+  {
+    "index": 73,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/kimmy.png",
+    "jawaban": "Kimmy",
+    "deskripsi": "🛡️ Role: Marksman, Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Genius Wand\n2. Concentrated Energy\n3. Holy Crystal\n4. Divine Glaive\n5. Wishing Lantern\n6. Berserker's Fury"
+  },
+  {
+    "index": 74,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/lancelot.png",
+    "jawaban": "Lancelot",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Ice Retribution\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. War Axe\n3. Brute Force Breastplate\n4. Endless Battle\n5. Queen's Wings\n6. Malefic Roar"
+  },
+  {
+    "index": 75,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/lapu-lapu.png",
+    "jawaban": "Lapu-Lapu",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. War Axe\n3. Dominance Ice\n4. Queen's Wings\n5. Brute Force Breastplate\n6. Antique Cuirass"
+  },
+  {
+    "index": 76,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/layla.png",
+    "jawaban": "Layla",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Swift Boots\n2. Berserker's Fury\n3. Windtalker\n4. Demon Hunter Sword\n5. Malefic Gun\n6. Sea Halberd"
+  },
+  {
+    "index": 77,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/leomord.png",
+    "jawaban": "Leomord",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Retribution\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. War Axe\n3. Endless Battle\n4. Brute Force Breastplate\n5. Queen's Wings\n6. Malefic Gun"
+  },
+  {
+    "index": 78,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/lesley.png",
+    "jawaban": "Lesley",
+    "deskripsi": "🛡️ Role: Marksman, Assassin\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Berserker's Fury\n2. Sky Piercer\n3. Blade of the Heptaseas\n4. Malefic Roar\n5. Blade of Despair\n6. Endless Battle"
+  },
+  {
+    "index": 79,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/ling.png",
+    "jawaban": "Ling",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Ice Retribution\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Berserker's Fury\n3. Haas' Claws\n4. Blade of Despair\n5. Malefic Roar\n6. Immortality"
+  },
+  {
+    "index": 80,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/lolita.png",
+    "jawaban": "Lolita",
+    "deskripsi": "🛡️ Role: Support, Tank\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Blade of Despair\n3. Endless Battle\n4. Malefic Roar\n5. Immortality\n6. Athena Shield"
+  },
+  {
+    "index": 81,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/lukas.png",
+    "jawaban": "Lukas",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Hunter Strike\n2. Tough Boots\n3. War Axe\n4. Queen's Wings\n5. Oracle\n6. Malefic Roar"
+  },
+  {
+    "index": 82,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/lunox.png",
+    "jawaban": "Lunox",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Genius Wand\n3. Sky Piercer\n4. Glowing Wand\n5. Divine Glaive\n6. Holy Crystal"
+  },
+  {
+    "index": 83,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/luo_yi.png",
+    "jawaban": "Luo Yi",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Blade of Despair\n3. Endless Battle\n4. Malefic Roar\n5. Immortality\n6. Athena Shield"
+  },
+  {
+    "index": 84,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/lylia.png",
+    "jawaban": "Lylia",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Glowing Wand\n3. Genius Wand\n4. Lightning Truncheon\n5. Holy Crystal\n6. Winter Crown"
+  },
+  {
+    "index": 85,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/marcel.png",
+    "jawaban": "Marcel",
+    "deskripsi": "🛡️ Role: Support\n⚡ Spell: Revitalize\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Thunder Belt\n3. Flask of the Oasis\n4. Oracle\n5. Blood Wings\n6. Immortality"
+  },
+  {
+    "index": 86,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/martis.png",
+    "jawaban": "Martis",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Retribution\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Sky Piercer\n3. War Axe\n4. Blade of Despair\n5. Queen's Wings\n6. Malefic Roar"
+  },
+  {
+    "index": 87,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/masha.png",
+    "jawaban": "Masha",
+    "deskripsi": "🛡️ Role: Fighter, Tank\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Blade of the Heptaseas\n2. Rapid Boots\n3. Blade of Despair\n4. Malefic Roar\n5. Sea Halberd\n6. Hunter Strike"
+  },
+  {
+    "index": 88,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/mathilda.png",
+    "jawaban": "Mathilda",
+    "deskripsi": "🛡️ Role: Support, Assassin\n⚡ Spell: Sprint\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Thunder Belt\n3. Queen's Wings\n4. Flask of the Oasis\n5. Brute Force Breastplate\n6. Ice Queen Wand"
+  },
+  {
+    "index": 89,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/melissa.png",
+    "jawaban": "Melissa",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Haas' Claws\n2. Windtalker\n3. Malefic Gun\n4. Berserker's Fury\n5. Sea Halberd\n6. Blade of Despair"
+  },
+  {
+    "index": 90,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/minotaur.png",
+    "jawaban": "Minotaur",
+    "deskripsi": "🛡️ Role: Tank, Support\n⚡ Spell: Revitalize\n\n⚔️ Top Build Item:\n1. Flask of the Oasis\n2. Oracle\n3. Magic Shoes\n4. Radiant Armor\n5. Chastise Pauldron\n6. Immortality"
+  },
+  {
+    "index": 91,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/minsitthar.png",
+    "jawaban": "Minsitthar",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Corrosion Scythe\n2. Tough Boots\n3. Demon Hunter Sword\n4. Golden Staff\n5. Guardian Helmet\n6. Dominance Ice"
+  },
+  {
+    "index": 92,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/miya.png",
+    "jawaban": "Miya",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Windtalker\n2. Berserker's Fury\n3. Haas' Claws\n4. Malefic Gun\n5. Sea Halberd\n6. Blade of Despair"
+  },
+  {
+    "index": 93,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/moskov.png",
+    "jawaban": "Moskov",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Corrosion Scythe\n2. Swift Boots\n3. Golden Staff\n4. Haas' Claws\n5. Malefic Gun\n6. Sea Halberd"
+  },
+  {
+    "index": 94,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/nana.png",
+    "jawaban": "Nana",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flameshot\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Blood Wings\n3. Lightning Truncheon\n4. Genius Wand\n5. Holy Crystal\n6. Divine Glaive"
+  },
+  {
+    "index": 95,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/natalia.png",
+    "jawaban": "Natalia",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Blade of the Heptaseas\n3. Berserker's Fury\n4. Great Dragon Spear\n5. Blade of Despair\n6. Malefic Roar"
+  },
+  {
+    "index": 96,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/natan.png",
+    "jawaban": "Natan",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Aegis\n\n⚔️ Top Build Item:\n1. Feather of Heaven\n2. Arcane Boots\n3. Concentrated Energy\n4. Windtalker\n5. Holy Crystal\n6. Divine Glaive"
+  },
+  {
+    "index": 97,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/nolan.png",
+    "jawaban": "Nolan",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Retribution\n\n⚔️ Top Build Item:\n1. Blade of the Heptaseas\n2. Magic Shoes\n3. Hunter Strike\n4. Sky Piercer\n5. Malefic Gun\n6. Blade of Despair"
+  },
+  {
+    "index": 98,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/novaria.png",
+    "jawaban": "Novaria",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Sky Piercer\n3. Lightning Truncheon\n4. Holy Crystal\n5. Genius Wand\n6. Divine Glaive"
+  },
+  {
+    "index": 99,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/obsidia.png",
+    "jawaban": "Obsidia",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Windtalker\n2. Corrosion Scythe\n3. Haas' Claws\n4. Golden Staff\n5. Demon Hunter Sword\n6. Blade of Despair"
+  },
+  {
+    "index": 100,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/odette.png",
+    "jawaban": "Odette",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Sky Piercer\n2. Arcane Boots\n3. Holy Crystal\n4. Blood Wings\n5. Concentrated Energy\n6. Queen's Wings"
+  },
+  {
+    "index": 101,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/paquito.png",
+    "jawaban": "Paquito",
+    "deskripsi": "🛡️ Role: Fighter, Assassin\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Hunter Strike\n3. War Axe\n4. Queen's Wings\n5. Malefic Roar\n6. Immortality"
+  },
+  {
+    "index": 102,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/pharsa.png",
+    "jawaban": "Pharsa",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flameshot\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Lightning Truncheon\n3. Sky Piercer\n4. Ice Queen Wand\n5. Blood Wings\n6. Holy Crystal"
+  },
+  {
+    "index": 103,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/phoveus.png",
+    "jawaban": "Phoveus",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Thunder Belt\n2. Warrior Boots\n3. War Axe\n4. Chastise Pauldron\n5. Oracle\n6. Antique Cuirass"
+  },
+  {
+    "index": 104,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/popol_and_kupa.png",
+    "jawaban": "Popol and Kupa",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Blade of Despair\n3. Endless Battle\n4. Malefic Roar\n5. Immortality\n6. Athena Shield"
+  },
+  {
+    "index": 105,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/rafaela.png",
+    "jawaban": "Rafaela",
+    "deskripsi": "🛡️ Role: Support\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Enchanted Talisman\n3. Flask of the Oasis\n4. Clock of Destiny\n5. Oracle\n6. Holy Crystal"
+  },
+  {
+    "index": 106,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/roger.png",
+    "jawaban": "Roger",
+    "deskripsi": "🛡️ Role: Fighter, Marksman\n⚡ Spell: Retribution\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Thunder Belt\n3. War Axe\n4. Windtalker\n5. Haas' Claws\n6. Rose Gold Meteor"
+  },
+  {
+    "index": 107,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/ruby.png",
+    "jawaban": "Ruby",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. War Axe\n3. Queen's Wings\n4. Endless Battle\n5. Sea Halberd\n6. Oracle"
+  },
+  {
+    "index": 108,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/saber.png",
+    "jawaban": "Saber",
+    "deskripsi": "🛡️ Role: Assassin\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Hunter Strike\n3. Sky Piercer\n4. Endless Battle\n5. Blade of Despair\n6. Sea Halberd"
+  },
+  {
+    "index": 109,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/selena.png",
+    "jawaban": "Selena",
+    "deskripsi": "🛡️ Role: Assassin, Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Enchanted Talisman\n3. Lightning Truncheon\n4. Wishing Lantern\n5. Glowing Wand\n6. Divine Glaive"
+  },
+  {
+    "index": 110,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/silvanna.png",
+    "jawaban": "Silvanna",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Petrify\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Genius Wand\n3. Feather of Heaven\n4. Concentrated Energy\n5. Holy Crystal\n6. Winter Crown"
+  },
+  {
+    "index": 111,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/sora.png",
+    "jawaban": "Sora",
+    "deskripsi": "🛡️ Role: Fighter, Assassin\n⚡ Spell: Ice Retribution\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. War Axe\n3. Antique Cuirass\n4. Dominance Ice\n5. Oracle\n6. Guardian Helmet"
+  },
+  {
+    "index": 112,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/sun.png",
+    "jawaban": "Sun",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Petrify\n\n⚔️ Top Build Item:\n1. Windtalker\n2. Rapid Boots\n3. Corrosion Scythe\n4. Haas' Claws\n5. Demon Hunter Sword\n6. Sea Halberd"
+  },
+  {
+    "index": 113,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/suyou.png",
+    "jawaban": "Suyou",
+    "deskripsi": "🛡️ Role: Assassin, Fighter\n⚡ Spell: Bloody Retribution\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Hunter Strike\n3. War Axe\n4. Malefic Roar\n5. Brute Force Breastplate\n6. Blade of Despair"
+  },
+  {
+    "index": 114,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/terizla.png",
+    "jawaban": "Terizla",
+    "deskripsi": "🛡️ Role: Fighter, Tank\n⚡ Spell: Vengeance\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. War Axe\n3. Queen's Wings\n4. Oracle\n5. Dominance Ice\n6. Guardian Helmet"
+  },
+  {
+    "index": 115,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/thamuz.png",
+    "jawaban": "Thamuz",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Vengeance\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Corrosion Scythe\n3. Demon Hunter Sword\n4. Oracle\n5. Golden Staff\n6. Guardian Helmet"
+  },
+  {
+    "index": 116,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/tigreal.png",
+    "jawaban": "Tigreal",
+    "deskripsi": "🛡️ Role: Tank\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Fleeting Time\n3. Dominance Ice\n4. Guardian Helmet\n5. Oracle\n6. Immortality"
+  },
+  {
+    "index": 117,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/uranus.png",
+    "jawaban": "Uranus",
+    "deskripsi": "🛡️ Role: Tank\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Oracle\n3. Chastise Pauldron\n4. Radiant Armor\n5. Antique Cuirass\n6. Guardian Helmet"
+  },
+  {
+    "index": 118,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/vale.png",
+    "jawaban": "Vale",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flameshot\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Genius Wand\n3. Lightning Truncheon\n4. Blood Wings\n5. Divine Glaive\n6. Holy Crystal"
+  },
+  {
+    "index": 119,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/valentina.png",
+    "jawaban": "Valentina",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Queen's Wings\n3. Oracle\n4. Brute Force Breastplate\n5. Antique Cuirass\n6. Athena's Shield"
+  },
+  {
+    "index": 120,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/valir.png",
+    "jawaban": "Valir",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flameshot\n\n⚔️ Top Build Item:\n1. Magic Shoes\n2. Enchanted Talisman\n3. Ice Queen Wand\n4. Thunder Belt\n5. Wishing Lantern\n6. Brute Force Breastplate"
+  },
+  {
+    "index": 121,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/vexana.png",
+    "jawaban": "Vexana",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Tough Boots\n2. Glowing Wand\n3. Blood Wings\n4. Lightning Truncheon\n5. Divine Glaive\n6. Holy Crystal"
+  },
+  {
+    "index": 122,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/wanwan.png",
+    "jawaban": "Wanwan",
+    "deskripsi": "🛡️ Role: Marksman\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Corrosion Scythe\n2. Windtalker\n3. Haas' Claws\n4. Berserker's Fury\n5. Sea Halberd\n6. Rose Gold Meteor"
+  },
+  {
+    "index": 123,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/xborg.png",
+    "jawaban": "X.Borg",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Blade of Despair\n3. Endless Battle\n4. Malefic Roar\n5. Immortality\n6. Athena Shield"
+  },
+  {
+    "index": 124,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/xavier.png",
+    "jawaban": "Xavier",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flameshot\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Glowing Wand\n3. Lightning Truncheon\n4. Wishing Lantern\n5. Holy Crystal\n6. Divine Glaive"
+  },
+  {
+    "index": 125,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/yi_sun-shin.png",
+    "jawaban": "Yi Sun-shin",
+    "deskripsi": "🛡️ Role: Assassin, Marksman\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Blade of Despair\n3. Endless Battle\n4. Malefic Roar\n5. Immortality\n6. Athena Shield"
+  },
+  {
+    "index": 126,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/yin.png",
+    "jawaban": "Yin",
+    "deskripsi": "🛡️ Role: Fighter, Assassin\n⚡ Spell: Retribution\n\n⚔️ Top Build Item:\n1. Blade of Despair\n2. Rapid Boots\n3. War Axe\n4. Hunter Strike\n5. Blade of the Heptaseas\n6. Malefic Roar"
+  },
+  {
+    "index": 127,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/yu_zhong.png",
+    "jawaban": "Yu Zhong",
+    "deskripsi": "🛡️ Role: Fighter\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Warrior Boots\n2. Blade of Despair\n3. Endless Battle\n4. Malefic Roar\n5. Immortality\n6. Athena Shield"
+  },
+  {
+    "index": 128,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/yve.png",
+    "jawaban": "Yve",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Ice Queen Wand\n3. Clock of Destiny\n4. Divine Glaive\n5. Blood Wings\n6. Holy Crystal"
+  },
+  {
+    "index": 129,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/zetian.png",
+    "jawaban": "Zetian",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Lightning Truncheon\n2. Arcane Boots\n3. Glowing Wand\n4. Divine Glaive\n5. Wishing Lantern\n6. Holy Crystal"
+  },
+  {
+    "index": 130,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/zhask.png",
+    "jawaban": "Zhask",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Arrival\n\n⚔️ Top Build Item:\n1. Arcane Boots\n2. Lightning Truncheon\n3. Genius Wand\n4. Fleeting Time\n5. Holy Crystal\n6. Immortality"
+  },
+  {
+    "index": 131,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/zhuxin.png",
+    "jawaban": "Zhuxin",
+    "deskripsi": "🛡️ Role: Mage\n⚡ Spell: Flicker\n\n⚔️ Top Build Item:\n1. Demon Shoes\n2. Elegant Gem\n3. Sky Piercer\n4. Lightning Truncheon\n5. Wishing Lantern\n6. Blood Wings"
+  },
+  {
+    "index": 132,
+    "img": "https://raw.githubusercontent.com/Ceplin03/database-mlbb.Mobile-Legends-Bang-Bang/master/images-hero/zilong.png",
+    "jawaban": "Zilong",
+    "deskripsi": "🛡️ Role: Fighter, Assassin\n⚡ Spell: Inspire\n\n⚔️ Top Build Item:\n1. Rapid Boots\n2. Demon Hunter Sword\n3. Golden Staff\n4. Corrosion Scythe\n5. Malefic Roar\n6. Queen's Wings"
+  }
+]
