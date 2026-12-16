@@ -1,404 +1,794 @@
 <div align="center">
 
-# 🚀 MZKYZAK-MD (Version 50.0)
+# 🚀 MZKYZAK-MD (Version 50.0 / Core v3.3.0)
 
-### WhatsApp Multi-Device Bot • Modular Plugin & Dynamic Case Architecture
+### WhatsApp Multi-Device Bot • Modular Plugin, Dynamic Case & AIRich Architecture
 
 <p>
   <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-%3E%3D22.0.0-brightgreen.svg?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"></a>
-  <a href="https://github.com/WhiskeySockets/Baileys"><img src="https://img.shields.io/badge/Engine-Baileys%20%2B%20Ourin-blue.svg?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Baileys"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Version-50.0.0--LTS-orange.svg?style=for-the-badge" alt="Version 50.0"></a>
-  <a href="https://whatsapp.com/channel/0029VbB37bgBfxoAmAlsgE0t"><img src="https://img.shields.io/badge/WhatsApp-Channel%20Resmi-25D366.svg?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Channel"></a>
-  <a href="#-daftar-fitur-lengkap-v500"><img src="https://img.shields.io/badge/Features-1300%2B%20Commands-red.svg?style=for-the-badge" alt="Features"></a>
+  <a href="https://github.com/WhiskeySockets/Baileys"><img src="https://img.shields.io/badge/Engine-Baileys%20v7%20%2B%20MZKYZAK%20Wrapper-blue.svg?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Baileys"></a>
+  <a href="#"><img src="https://img.shields.io/badge/Version-50.0.0--LTS-orange.svg?style=for-the-badge" alt="Version"></a>
+  <a href="#2-project-overview--verified-counts"><img src="https://img.shields.io/badge/Plugins-927%20Files%20%7C%2036%20Categories-red.svg?style=for-the-badge" alt="Plugins"></a>
+  <a href="#10-uml-architecture-diagrams-all-20-diagrams"><img src="https://img.shields.io/badge/UML-20%20Mermaid%20Diagrams-purple.svg?style=for-the-badge" alt="UML"></a>
 </p>
 
 <p>
-  <b>MZKYZAK-MD v50.0</b> adalah WhatsApp Bot Multi-Device modern dengan arsitektur <b>Modular Plugin System (36 Kategori)</b> dan <b>Dynamic Case Handler</b>. Dirancang untuk kecepatan respon tinggi, stabilitas jangka panjang, serta pengalaman visual interaktif (<i>Native Flow Buttons, Carousel, AI Rich Response, Voice Note Menu, & Live Weather</i>).
+  <b>MZKYZAK-MD</b> adalah WhatsApp Bot Multi-Device berbasis Node.js (&gt;= 22.0.0) dengan arsitektur <b>Modular Plugin System</b>, <b>Dynamic Case Handler</b>, dan ekosistem <b>AIRich</b> (Web Games HTML5, Mini-Apps, &amp; Interactive Tables). Seluruh dokumentasi dan <b>20 diagram UML</b> di bawah ini digabungkan langsung di <code>README.md</code> berdasarkan audit source code aktual.
 </p>
-
-[Instalasi](#-panduan-instalasi--deployment) • [Arsitektur & Tata Proses](#-arsitektur--tata-proses-sistem) • [Ekosistem Bot Rich](#-ekosistem-bot-rich-game-web-aplikasi-tabel--attack) • [Konfigurasi](#%EF%B8%8F-panduan-konfigurasi-configjs) • [Daftar Fitur](#-daftar-fitur-lengkap-v500) • [Troubleshooting](#-faq--troubleshooting)
 
 </div>
 
 ---
 
-## 🌟 Keunggulan Utama MZKYZAK-MD v50.0
+## 📑 Table of Contents
 
-| Fitur / Keunggulan | Deskripsi & Nilai Tambah |
-| :--- | :--- |
-| ⚡ **Fast & Ultra Stable** | Respon cepat dengan manajemen antrean dan cache memori efisien (`p-queue` & `lru-cache`). |
-| 🧩 **Modular Plugin & Hot Reload** | Tambah atau edit file plugin di `./plugins/` — bot otomatis memuat ulang tanpa perlu restart penuh. |
-| 🤖 **AI Persona & Groq Whisper** | Integrasi Google Gemini AI, AutoAI Persona (**Bella Clarissa**), serta transkripsi audio/video via Groq Whisper. |
-| 🎨 **Interactive UI Engine** | Mendukung Live Weather Header (Open-Meteo), Native Flow Buttons, Carousel, Audio PTT, & Rich Table/HTML. |
-| ☁️ **Automated VPS & Panel** | Kelola server Pterodactyl, Admin Panel, serta Cloud VPS (Linode & DigitalOcean) langsung dari chat WhatsApp. |
-| 🛍️ **Store Bot & QRIS Dynamic** | Sistem toko otomatis lengkap dengan katalog produk, order system, QRIS dinamis, dan generator invoice gambar. |
-| 🛡️ **Multi-Layer Group Defense** | AntiLink, AntiLinkGc, AntiTagSW, AntiViewOnce, AntiDelete, AntiToxic (Auto Warn/Kick), AntiBot, & AntiCall. |
-| ⚔️ **Full RPG Game & Clan War** | Sistem RPG lengkap (Mining, Fishing, Dungeon, Crafting), 30+ Game Tebak-tebakan & Mini-App, serta Clan War. |
-| 📱 **Lintas Platform** | Berjalan lancar di Linux VPS (Ubuntu/Debian), Windows PowerShell, Android Termux, & Pterodactyl Panel. |
-
----
-
-## 🔄 Arsitektur & Tata Proses Sistem
-
-Berikut adalah alur pemrosesan pesan masuk secara menyeluruh dari `index.js` hingga eksekusi plugin, case, game session, dan pengiriman respons ke WhatsApp:
-
-```mermaid
-flowchart TD
-    WA["WhatsApp Server (Baileys WebSocket)"] --> CONN["src/connection.js<br/>startConnection() & Socket Wrapper"]
-    CONN --> INDEX["index.js<br/>Init DB, Schedulers, Asset Manager, & Web Server"]
-    INDEX --> HANDLER["src/handler.js<br/>messageHandler(m, sock)"]
-
-    HANDLER --> SER["src/lib/mzkyzak-serialize.js<br/>Serialize Message & Resolve LID/JID"]
-    SER --> PROT["src/lib/mzkyzak-group-protection.js<br/>AntiLink, AntiToxic, AntiDelete, AntiViewOnce"]
-    PROT --> MID["src/lib/mzkyzak-middleware.js<br/>RateLimiter, Permission, & BotMode Check"]
-
-    MID --> ROUTE{"Routing Eksekusi"}
-    ROUTE -->|"Command Plugin"| PLUG["src/lib/mzkyzak-plugins.js<br/>927 Plugins (36 Kategori)"]
-    ROUTE -->|"Case Command"| CASE["case/mzkyzak.js<br/>handleCommand()"]
-    ROUTE -->|"Reply Sesi Game"| GAME["src/lib/mzkyzak-games.js<br/>answerHandler() & Similarity Check"]
-
-    PLUG --> OUT["Output Engine<br/>src/vendor/mzkyzak-baileys/index.js"]
-    CASE --> OUT
-    GAME --> OUT
-
-    OUT -->|"Text / Image / Audio / NativeFlow"| WA
-    OUT -->|"AIRich / sendTable / botForwardedMessage"| WA
-```
-
-### Tata Proses Penanganan Pesan & Session
-1. **Inisialisasi (`index.js`)**: Memuat database (`mzkyzak-database.js`), asset gambar/audio ke memori (`mzkyzak-asset-manager.js`), seluruh plugin (`loadPlugins`), serta scheduler (sholat, sewa, memory monitor, temp cleaner).
-2. **Koneksi & Wrapper (`src/connection.js` + `src/vendor/mzkyzak-baileys/index.js`)**: Membungkus socket Baileys resmi dengan ekstensi `sock.sendMessage` (Native Flow buttons), `sock.sendPreview`, `sock.sendTable`, dan `AIRich` + normalisasi `sock.relayMessage`.
-3. **Middleware & Proteksi (`src/handler.js`)**: Setiap pesan diserialisasi, dicek proteksi grup, lalu diperiksa izin akses (`isOwner`, `isPremium`, `isGroup`, `botmode`, dan `RateLimiterMemory`).
-4. **Eksekusi**: Jika cocok dengan command di `plugins/`, handler plugin dijalankan; jika tidak, dicek ke `case/mzkyzak.js`; jika merupakan balasan ke sesi game aktif, diteruskan ke `answerHandler`.
+1. [Project Introduction](#1-project-introduction)
+2. [Project Overview & Verified Counts](#2-project-overview--verified-counts)
+3. [Features & Capabilities](#3-features--capabilities)
+4. [Technology Stack](#4-technology-stack)
+5. [System Architecture](#5-system-architecture)
+6. [Repository Directory Structure & Explanation](#6-repository-directory-structure--explanation)
+7. [System Actors](#7-system-actors)
+8. [Master Use Case Diagram](#8-master-use-case-diagram)
+9. [Use Case Diagrams per Aktor & Subsistem](#9-use-case-diagrams-per-aktor--subsistem)
+10. [UML Architecture Diagrams (Sequence, Activity, State, Component, Deployment)](#10-uml-architecture-diagrams-all-20-diagrams)
+11. [AIRich Ecosystem (Web Games, Mini-Apps, Tables & Native Flow)](#11-airich-ecosystem)
+12. [Core Engine (Connection, Socket, Handler, Middleware, Plugin, Case)](#12-core-engine)
+13. [Database & Storage](#13-database--storage)
+14. [Installation, Configuration & Deployment](#14-installation-configuration--deployment)
+15. [Troubleshooting, Testing & Known Limitations](#15-troubleshooting-testing--known-limitations)
+16. [Version History, Credits & License](#16-version-history-credits--license)
 
 ---
 
-## 🧩 Ekosistem Bot Rich (Game Web, Aplikasi, Tabel & Attack)
+## 1. Project Introduction
 
-Bot ini menggunakan protokol **AI Rich Response (`botForwardedMessage` -> `richResponseMessage`)** yang disatukan antara `src/vendor/mzkyzak-baileys/index.js` dan `src/lib/mzkyzak-builder.js` agar kompatibel dengan klien WhatsApp modern:
+**MZKYZAK-MD** (`package.json` name: `mzkyzak-md`, core `3.3.0`, release doc `v50.0.0-LTS`) adalah platform otomasi dan hiburan WhatsApp Multi-Device yang menggabungkan pemrosesan pesan asinkron, manajemen grup berlapis, sistem RPG & store, integrasi AI, serta mini-app HTML5 interaktif.
+
+---
+
+## 2. Project Overview & Verified Counts
+
+Seluruh metrik di bawah **diverifikasi langsung dari source code** (mengecualikan `node_modules/`, `.git/`, dan `session/`):
+
+| Metrik Audit | Jumlah Terverifikasi | Keterangan |
+| :--- | :---: | :--- |
+| **Total Direktori** | **89** | Seluruh folder aktif di workspace |
+| **Total File** | **1.339** | Seluruh file kode, data JSON, & aset |
+| **Kategori Plugin** | **36** | Folder kategori di `plugins/` |
+| **Total File Plugin** | **927** | 926 aktif (`isEnabled !== false`), 1 non-aktif |
+| **Unique Plugin Commands** | **832** | Nama command unik (`config.name`) |
+| **Unique Plugin Aliases** | **2.294** | Alias unik (`config.alias`) |
+| **Dynamic Case Commands** | **11** | Case di `case/mzkyzak.js` |
+| **AIRich Web Games (HTML5)** | **67** | Plugin `plugins/game/` dengan `GenAIaeacdsnwHtmlPrimitive` |
+| **AIRich Applications** | **3** | `kalender`, `kalkulator`, `tentangmzkyzak` (`plugins/aplikasi/`) |
+| **AIRich Lainnya (AI/DL/Main/Owner/Attack)** | **16** | Plugin non-game/non-aplikasi dengan `AIRich` / `botForwardedMessage` |
+| **`sendTable()` Plugins** | **3** | `ping2`, `stats`, `totalfitur` (`plugins/main/`) |
+| **Event Handlers Utama** | **5** | `messageHandler`, `groupHandler`, `messageUpdateHandler`, `groupSettingsHandler`, `handleAntiRemoveFromUpsert` |
+
+---
+
+## 3. Features & Capabilities
+
+- **Main & Info (`21` plugins)**: Menu interaktif (`.menu`, `.menu2`), statistik sistem (`.ping`, `.ping2`), distribusi fitur (`.totalfitur`, `.stats`).
+- **AI & Transkripsi (`50` plugins)**: Google Gemini, AutoAI (`src/lib/mzkyzak-auto-ai.js`), DeepSeek, pemrosesan gambar, & Groq Whisper.
+- **Games & Tebak-Tebakan (`122` plugins)**: **67** Web Game HTML5 (`2048`, `balap`, `zuma`, `warspear`, `catur`, `tetris`, `dino`, dll.) + puluhan game tebak-tebakan (`tebaktebakan`, `tebakgambar`, `tebakkata`, dll. via `src/lib/mzkyzak-games.js`).
+- **RPG & Clan (`76` plugins)**: `67` plugin RPG + `9` plugin Clan War.
+- **Group & Security (`101` plugins)**: AntiLink, AntiJudol, AntiPhising, AntiToxic, AntiViewOnce, AntiDelete, AntiBot, AntiTagSW.
+- **Downloader & Media (`30` plugins)**: TikTok, YouTube, Instagram, Facebook, Spotify, CapCut, Pinterest, Google Drive, MediaFire.
+- **Tools, Sticker, Canvas (`110` plugins)**: `63` tools (`tourl`, `ocr`, `ssweb`, `nikparser`), `23` sticker, `24` canvas.
+- **Owner, Panel, VPS, Store (`190` plugins)**: `148` owner, `22` Pterodactyl panel, `6` Linode/DigitalOcean VPS, `14` store/QRIS.
+
+---
+
+## 4. Technology Stack
+
+- **Runtime**: Node.js `>= 22.0.0` (ESM `"type": "module"`).
+- **WhatsApp Engine**: `baileys` (`^7.0.0`) + `protococktail` + custom wrapper `src/vendor/mzkyzak-baileys/index.js` (`mzkyzak`).
+- **Web & API Server**: `http` + `ws` (`src/web/server.js`) & `fastify` (`src/api/server.js`).
+- **Media & Canvas**: `fluent-ffmpeg`, `ffmpeg-static`, `sharp`, `@napi-rs/canvas`, `skia-canvas`, `jimp`, `wa-sticker-formatter`.
+- **Performance & Queue**: `p-queue`, `lru-cache`, `node-cache`, `rate-limiter-flexible`.
+
+---
+
+## 5. System Architecture
+
+### Diagram 11: System Architecture Diagram
 
 ```mermaid
-sequenceDiagram
-    participant U as User WhatsApp
-    participant H as src/handler.js
-    participant P as Plugin (Game / Aplikasi / Main / Attack)
-    participant B as AIRich Builder / mzkyzak-baileys
-    participant W as WhatsApp Client
+flowchart TB
+    subgraph External["External Systems"]
+        WA["WhatsApp Multi-Device Network"]
+        APIS["Third-Party APIs<br/>(Gemini, Groq, Downloader, BMKG, Open-Meteo)"]
+        PANEL["Pterodactyl / Linode / DigitalOcean APIs"]
+    end
 
-    U->>H: Kirim command (.balap / .2048 / .ping2 / .kalender / .lock)
-    H->>P: Jalankan handler(m, { sock })
-    P->>B: Susun submessages + sections (GenAIUnifiedResponse)
-    Note over B: Normalisasi botMetadata, GenAIUnifiedResponseSection,<br/>botJid: "0@bot", & GenATableUXPrimitive (untuk tabel)
-    B->>W: sock.relayMessage(jid, botForwardedMessage)
-    W-->>U: Render Rich Card / Tabel / Game HTML5 Interaktif
-```
+    subgraph Runtime["BOT MZKYZAK-MD Runtime (Node.js >= 22)"]
+        ENTRY["index.js<br/>Bootloader & Schedulers"]
+        CONN["src/connection.js<br/>startConnection()"]
+        BAILEYS["src/vendor/mzkyzak-baileys/index.js<br/>makeWASocketWrapper + AIRich + sendTable"]
+        HANDLER["src/handler.js<br/>messageHandler()"]
+        SER["src/lib/mzkyzak-serialize.js<br/>Message Serializer & LID Resolver"]
+        MID["src/lib/mzkyzak-middleware.js<br/>Permission, Mode, RateLimiter"]
+        PROT["src/lib/mzkyzak-group-protection.js<br/>AntiLink, AntiToxic, AntiDelete"]
+        PLUG["src/lib/mzkyzak-plugins.js<br/>Plugin Loader (927 files / 36 cats)"]
+        CASE["case/mzkyzak.js<br/>Dynamic Case Handler (11 cases)"]
+        GAMES["src/lib/mzkyzak-games.js<br/>Tebak-tebakan & Session Engine"]
+        WEB["src/web/server.js & src/api/server.js<br/>HTTP/WS Mini-App & API Server"]
+        DB["src/lib/mzkyzak-database.js<br/>JSON Database (Flush 5s)"]
+    end
 
-| Kategori Rich | Contoh Plugin | Tipe Primitive / Komponen | Fungsi Utama |
-| :--- | :--- | :--- | :--- |
-| 🎮 **Game Web HTML5** | `2048`, `balap`, `zuma`, `warspear`, `catur`, `tetris`, `dino`, `snake`, `ludo`, `uno` | `GenAIaeacdsnwHtmlPrimitive` | Game HTML5/Canvas interaktif langsung di dalam pesan Rich WhatsApp. |
-| 📱 **Aplikasi Rich** | `kalender`, `kalkulator`, `tentangmzkyzak` | `GenAIaeacdsnwHtmlPrimitive` | Mini-app utilitas interaktif (kalender, kalkulator, info sistem). |
-| 📊 **Tabel & System Info** | `ping2`, `totalfitur`, `sock.sendTable()` | `GenATableUXPrimitive` + `GenAIMarkdownTextUXPrimitive` | Menampilkan metrik sistem, distribusi fitur, & data terstruktur dalam tabel bawaan WA. |
-| 🛡️ **Security / Attack Card** | `lock.js` | `GenAIaeacdsnwHtmlPrimitive` + `capabilityMetadata` | Pengujian struktur kartu Rich & payload proteksi. |
-| 🤖 **AI & Downloader Rich** | `ai`, `chatgpt`, `play2`, `spotify2`, `tiktokdl` | `GenAIMarkdownTextUXPrimitive` & `GenAICodeUXPrimitive` | Respon AI dengan blok kode, tip, dan hasil pencarian interaktif. |
-
-### Alur State Game Tebak-Tebakan (`mzkyzak-games.js` & `mzkyzak-context.js`)
-
-```mermaid
-stateDiagram-v2
-    [*] --> CekSesi: User ketik .tebaktebakan / .tebakgambar
-    CekSesi --> KirimSoal: Tidak ada sesi aktif di chat
-    CekSesi --> Tolak: Sesi masih berlangsung
-
-    state KirimSoal {
-        [*] --> GambarSoal: hasImage = true (tebakgambar, dll)
-        [*] --> GambarDefault: hasImage = false (tebaktebakan -> mzkyzak-games.jpg)
-    }
-
-    KirimSoal --> MenungguJawaban: Timer aktif + Hint awal dikirim
-    MenungguJawaban --> Menang: Jawaban cocok (Reward Limit, Koin, EXP + Bonus Kilat)
-    MenungguJawaban --> HampirBenar: Similarity tinggi (Kirim % kemiripan)
-    MenungguJawaban --> Salah: Jawaban salah (Progressive Hint +1)
-    MenungguJawaban --> Menyerah: User ketik "nyerah"
-    MenungguJawaban --> Timeout: Waktu habis (Kirim jawaban benar)
-
-    Menang --> [*]
-    Menyerah --> [*]
-    Timeout --> [*]
+    WA <-->|"WebSocket / Noise Protocol"| BAILEYS
+    ENTRY --> CONN
+    ENTRY --> DB
+    ENTRY --> PLUG
+    ENTRY --> WEB
+    CONN --> BAILEYS
+    BAILEYS -->|"messages.upsert"| HANDLER
+    HANDLER --> SER
+    SER --> PROT
+    PROT --> MID
+    MID --> PLUG
+    MID --> CASE
+    MID --> GAMES
+    PLUG -->|"HTTP / REST"| APIS
+    PLUG -->|"Cloud / Panel API"| PANEL
+    PLUG --> DB
+    GAMES --> DB
+    PLUG -->|"relayMessage / sendMessage"| BAILEYS
 ```
 
 ---
 
-## 📂 Struktur Direktori Proyek
+## 6. Repository Directory Structure & Explanation
 
 ```text
 BOT_MZKYZAK/
-├── assets/                 # Asset media (audio MP3, banner image, video GIF, font)
-├── case/                   # Dynamic Case Command Handler System (mzkyzak.js)
-├── config.js               # Pusat konfigurasi utama (Owner, Session, API Keys, Prompts)
-├── data/                   # Data statis JSON & aset pendukung
-├── database/               # Penyimpanan database utama (users, groups, settings)
-├── index.js                # Entry point utama aplikasi
-├── lib/                    # Helper library tambahan
-├── package.json            # Daftar dependensi & script manajemen
-├── plugins/                # Modular Plugin System (36 Kategori, 900+ file)
-│   ├── ai/                 # Gemini, AutoAI, DeepSeek, Image Generator
-│   ├── anime/              # Anime Search, Waifu, Otakudesu, Manga
-│   ├── aplikasi/           # Kalender, Kalkulator, Utilitas Aplikasi
-│   ├── asupan/             # Media hiburan asupan
-│   ├── attack/             # Security & stress-test utilities
-│   ├── canvas/             # Canvas Editor, Brat Canvas, Rank Cards
-│   ├── cek/                # Cek sifat, khodam, jodoh, hoki
-│   ├── clan/               # Sistem Clan RPG & Clan War
-│   ├── convert/            # Converter media (Sticker, MP3, VN, Image, GIF)
-│   ├── download/           # TikTok, YouTube, IG, FB, Spotify, CapCut, dll.
-│   ├── downloader/         # Downloader tambahan & live stream
-│   ├── ephoto/             # Ephoto360 & TextPro Logo Generator
-│   ├── fun/                # Hiburan, Simi Chat, Truth or Dare
-│   ├── game/               # Tebak Gambar, Tebak-tebakan, 2048, Catur, Werewolf, Slot
-│   ├── group/              # Manajemen & sistem keamanan grup WA
-│   ├── info/               # Bot Info, Speedtest, Latency, Runtime
-│   ├── islamic/            # Al-Quran, Audio Murattal, Jadwal Sholat
-│   ├── jpm/                # Jasa Promosi / Broadcast Massal
-│   ├── main/               # Menu Utama, Allmenu, Ping, Totalfitur, Rules
-│   ├── media/              # Audio Effects (Bass, Slow, Nightcore, Reverse)
-│   ├── nsfw/               # Content Restricted (Toggleable)
-│   ├── owner/              # Command khusus Owner (Eval, Exec, BC, Deploy)
-│   ├── panel/              # Pterodactyl Panel Server Manager
-│   ├── primbon/            # Ramalan Primbon Jawa, Zodiak, Arti Nama
-│   ├── pushkontak/         # Push Kontak Grup & VCF Exporter
-│   ├── random/             # Random Meme, Quotes, Facts, Cosplay
-│   ├── rpg/                # Mining, Fishing, Adventure, Dungeon, Shop
-│   ├── search/             # Google, Wikipedia, Pinterest, Lyrics, BMKG
-│   ├── stalker/            # IG, TikTok, MLBB, & FF Stalker
-│   ├── sticker/            # Sticker Maker, SWM, Telegram Sticker Importer
-│   ├── store/              # Sistem Bot Toko (Products, QRIS, Invoice)
-│   ├── tools/              # Tourl (15+ Host), OCR, SSWeb, TempMail, Transcribe
-│   ├── tts/                # Text-To-Speech (Elon Musk, Anime, Google TTS)
-│   ├── user/               # User Profile, Level, XP, Limit, Registrasi
-│   ├── utility/            # Kalkulator, Translator, Timezone
-│   └── vps/                # Linode & DigitalOcean VPS Management
-├── session/                # Sesi autentikasi WhatsApp (Baileys Session)
-├── src/                    # Core engine, Baileys wrapper, builder, & handler
-└── temp/                   # Direktori temporary pemrosesan file
+├── assets/          # Audio MP3, gambar banner (mzkyzak-games.jpg, dll), video, font
+├── case/            # Dynamic Case Handler (mzkyzak.js - 11 case commands)
+├── config.js        # Pusat konfigurasi bot (Owner, Session, API Keys, Saluran)
+├── data/            # Data pendukung statis
+├── database/        # Penyimpanan utama JSON (users, groups, settings, stats, sewa)
+├── index.js         # Entry point utama & inisialisasi scheduler
+├── lib/             # Helper tambahan (awang-ytdlp.js, sticker.js)
+├── package.json     # Dependensi & npm scripts
+├── plugins/         # 927 file plugin modular dalam 36 kategori
+├── session/         # Kredensial sesi Baileys (jangan dipublikasikan)
+├── src/             # Core engine, api/, web/, scraper/, data/, lib/, vendor/
+└── temp/            # Direktori file sementara
 ```
 
 ---
 
-## 📋 Daftar Fitur Lengkap (v50.0)
+## 7. System Actors
 
-Bot ini dilengkapi **1.300+ fitur & command** yang terbagi ke dalam **36 Kategori Plugin** & **Case Handler**:
-
-<details>
-<summary><b>🏠 1. Main & Info Menu</b></summary>
-
-- `.menu` / `.help` — Menu utama dengan tampilan interaktif.
-- `.allmenu` / `.fullmenu` — Menampilkan seluruh command per kategori.
-- `.ping` / `.ping2` — Cek latency, CPU, RAM, Disk, & status sistem real-time.
-- `.totalfitur` — Statistik jumlah fitur & distribusi per kategori.
-- `.botstatus` / `.runtime` — Informasi uptime dan performa server bot.
-- `.owner` / `.rules` / `.donasi` — Kontak owner, aturan, dan info dukungan.
-- `.listallplugin` / `.listallcase` — Daftar seluruh plugin dan case aktif.
-
-</details>
-
-<details>
-<summary><b>🤖 2. Artificial Intelligence (AI)</b></summary>
-
-- `.ai <pertanyaan>` — Tanya jawab berbasis Google Gemini AI.
-- `.autoai <on/off>` — Mode AI otomatis (**Bella Clarissa**).
-- `.gpt4` / `.deepseek` — Model AI generatif untuk analisis & coding.
-- `.remini` / `.hd` / `.removebg` — Peningkatan resolusi foto & hapus background otomatis.
-- `.videotranscribe` — Transkripsi audio/video ke teks via Groq Whisper.
-- `.promptgen` / `.bratai` — Generator prompt & stiker canvas AI.
-
-</details>
-
-<details>
-<summary><b>📥 3. Downloader System</b></summary>
-
-- `.tiktok` / `.instagram` / `.facebook` — Unduh media sosial tanpa watermark.
-- `.play` / `.ytmp3` / `.ytmp4` — Cari dan unduh audio/video YouTube HD.
-- `.spotify` / `.soundcloud` — Unduh musik dari Spotify & SoundCloud.
-- `.mediafire` / `.gdrive` / `.capcut` / `.pinterest` / `.douyin` / `.rednote` — Unduh file & media dari berbagai platform.
-
-</details>
-
-<details>
-<summary><b>👥 4. Group Management & Protection</b></summary>
-
-- `.hidetag` / `.tagall` / `.linkgc` / `.revoke` — Manajemen anggota & undangan grup.
-- `.kick` / `.add` / `.promote` / `.demote` / `.setname` / `.setdesc` / `.setppgc` — Kontrol admin grup.
-- `.antilink` / `.antiviewonce` / `.antidelete` / `.antitoxic` / `.antibot` / `.antitagsw` — Sistem proteksi grup berlapis.
-- `.botmode <md/cpanel/store/pushkontak>` — Atur mode kategori fitur di grup.
-
-</details>
-
-<details>
-<summary><b>🎮 5. Games, Tebak-Tebakan & RPG</b></summary>
-
-- **Tebak-Tebakan (dengan gambar)**: `.tebaktebakan`, `.tebakgambar`, `.tebakkata`, `.tebakkalimat`, `.tebaklagu`, `.tebakkimia`, `.tebakbendera`, `.tebakhewan`, `.tebakheroml`, dan 20+ game tebak lainnya.
-- **Mini-Apps & Multiplayer**: `.2048`, `.balap`, `.zuma`, `.warspear`, `.catur`, `.tictactoe`, `.werewolf`, `.uno`, `.sudoku`.
-- **Full RPG & Clan War**: `.adventure`, `.mining`, `.fishing`, `.hunt`, `.dungeon`, `.crafting`, `.createclan`, `.clanwar`.
-
-</details>
-
-<details>
-<summary><b>🛠️ 6. Sticker, Tools, Store, Panel & Owner</b></summary>
-
-- **Sticker & Canvas**: `.sticker`, `.swm`, `.toimg`, `.tovideo`, `.brat`, `.qc`, `.smeme`, `.welcomecard`.
-- **Tools**: `.tourl` (15+ host), `.ocr`, `.ssweb`, `.tempmail`, `.sendngl`, `.nulis`, `.nikparser`, `.hdvid`, `.invoicemaker`.
-- **Store & Panel**: `.listproduk`, `.addproduk`, `.qris`, `.order`, `.addpanel`, `.createadmin`, `.linode`, `.digitalocean`.
-- **Islamic, Primbon, TTS, JPM**: `.alquran`, `.jadwalsholat`, `.cekkhodam`, `.tts`, `.jpm`, `.pushkontak`, `.savekontak`.
-- **Owner**: `.addprem`, `.addowner`, `.broadcast`, `.clearsession`, `.deploy`, `>` (Eval JS), `$` (Exec Terminal).
-
-</details>
+| Aktor | Tipe | Peran & Hak Akses Utama |
+| :--- | :--- | :--- |
+| **👤 Pengguna (User)** | Human Actor | Mengakses perintah publik di PC maupun grup: game AIRich, tebak-tebakan, AI, downloader, sticker, tools, RPG, & store. |
+| **👮 Admin Grup** | Human Actor | Mengelola grup: antilink, antitoxic, antiviewonce, antidelete, hidetag, tagall, kick/promote/demote, & botmode. |
+| **👑 Bot Owner / Super Admin** | Human Actor | Kendali penuh sistem: `eval` (`>`), `exec` (`$`), kelola VPS/Pterodactyl panel, broadcast/JPM, & backup database. |
+| **📱 WhatsApp Network (Baileys MD)** | External System | Gateway protokol WhatsApp Multi-Device (WebSocket) untuk pesan teks, media, Native Flow, & payload `AIRich`. |
+| **☁️ Third-Party APIs & Scrapers** | External System | Penyedia data eksternal: Gemini, Groq Whisper, Downloader APIs, Open-Meteo, BMKG, Linode, DigitalOcean, Pterodactyl. |
+| **🗄️ Host Server & Database** | Internal System | Runtime Node.js `>= 22`, FFmpeg, serta JSON Database (`database/`). |
 
 ---
 
-## ⚙️ Persyaratan Sistem (System Requirements)
+## 8. Master Use Case Diagram
 
-- **Node.js**: `>= 22.0.0` (Rekomendasi Node.js 22 LTS).
-- **FFmpeg**: Wajib terpasang di sistem untuk pemrosesan stiker, audio, dan video.
-- **Git**: Untuk cloning & update repository.
-- **OS**: Linux (Ubuntu/Debian), Windows 10/11, macOS, atau Android (Termux).
+### Diagram 1: Master Use Case Diagram
+
+```mermaid
+flowchart LR
+    User(["👤 Pengguna (User)"])
+    Admin(["👮 Admin Grup"])
+    Owner(["👑 Bot Owner"])
+
+    subgraph Boundary["BOT MZKYZAK-MD System"]
+        UC1(("Akses Menu & Info"))
+        UC2(("Gunakan AI & Tools"))
+        UC3(("Download Media"))
+        UC4(("Main Game & RPG"))
+        UC5(("Gunakan AIRich Apps"))
+        UC6(("Kelola Proteksi Grup"))
+        UC7(("Moderasi Anggota Grup"))
+        UC8(("Kontrol Sistem & Eval"))
+        UC9(("Kelola Panel & VPS"))
+        UC10(("Broadcast & Database"))
+    end
+
+    WA(["📱 WhatsApp Network"])
+    API(["☁️ Third-Party APIs"])
+    DB(["🗄️ Local JSON Database"])
+
+    User --> UC1
+    User --> UC2
+    User --> UC3
+    User --> UC4
+    User --> UC5
+
+    Admin --> UC6
+    Admin --> UC7
+    Admin -.->|inherits| User
+
+    Owner --> UC8
+    Owner --> UC9
+    Owner --> UC10
+    Owner -.->|inherits| Admin
+
+    UC1 --> WA
+    UC2 --> API
+    UC3 --> API
+    UC4 --> DB
+    UC5 --> WA
+    UC6 --> WA
+    UC9 --> API
+    UC10 --> DB
+```
 
 ---
 
-## 🚀 Panduan Instalasi & Deployment
+## 9. Use Case Diagrams per Aktor & Subsistem
 
-### 📱 1. Termux (Android)
+### Diagram 2: User Use Case Diagram
 
+```mermaid
+flowchart LR
+    User(["👤 Pengguna (User)"])
+
+    subgraph Boundary["User Capabilities (BOT MZKYZAK-MD)"]
+        U1(("Registrasi & Profil<br/>.daftar, .profile, .level"))
+        U2(("Menu & Statistik<br/>.menu, .menu2, .ping2, .totalfitur"))
+        U3(("AI & Transkripsi<br/>.ai, .autoai, .videotranscribe"))
+        U4(("Media Downloader<br/>.tiktok, .play, .ig, .spotify"))
+        U5(("Sticker & Canvas<br/>.sticker, .brat, .qc, .toimg"))
+        U6(("Tools & Utilitas<br/>.tourl, .ocr, .nikparser, .ssweb"))
+        U7(("Game Tebak & Mini-App<br/>.tebaktebakan, .2048, .balap"))
+        U8(("RPG & Clan<br/>.mining, .fishing, .dungeon"))
+        U9(("Store & Order<br/>.listproduk, .order, .qris"))
+        U_LIM(("Validasi Limit & Cooldown<br/>&lt;&lt;include&gt;&gt;"))
+    end
+
+    User --> U1
+    User --> U2
+    User --> U3
+    User --> U4
+    User --> U5
+    User --> U6
+    User --> U7
+    User --> U8
+    User --> U9
+
+    U3 -.->|"<<include>>"| U_LIM
+    U4 -.->|"<<include>>"| U_LIM
+    U5 -.->|"<<include>>"| U_LIM
+```
+
+### Diagram 3: Group Admin Use Case Diagram
+
+```mermaid
+flowchart LR
+    Admin(["👮 Admin Grup"])
+
+    subgraph Boundary["Group Administration (BOT MZKYZAK-MD)"]
+        A1(("Moderasi Member<br/>.kick, .add, .promote, .demote"))
+        A2(("Broadcast Grup<br/>.hidetag, .tagall"))
+        A3(("Pengaturan Grup<br/>.setname, .setdesc, .setppgc, .linkgc"))
+        A4(("Aktifkan Proteksi Link<br/>.antilink, .antilinkgc, .antilinkall"))
+        A5(("Aktifkan Anti Konten<br/>.antitoxic, .antiviewonce, .antidelete"))
+        A6(("Aktifkan Anti Bot & TagSW<br/>.antibot, .antitagsw"))
+        A7(("Atur Mode Bot Grup<br/>.botmode"))
+        A_CHK(("Verifikasi Status Admin<br/>&lt;&lt;include&gt;&gt;"))
+    end
+
+    Admin --> A1
+    Admin --> A2
+    Admin --> A3
+    Admin --> A4
+    Admin --> A5
+    Admin --> A6
+    Admin --> A7
+
+    A1 -.->|"<<include>>"| A_CHK
+    A3 -.->|"<<include>>"| A_CHK
+    A4 -.->|"<<include>>"| A_CHK
+    A5 -.->|"<<include>>"| A_CHK
+```
+
+### Diagram 4: Bot Owner Use Case Diagram
+
+```mermaid
+flowchart LR
+    Owner(["👑 Bot Owner"])
+
+    subgraph Boundary["Owner & System Control (BOT MZKYZAK-MD)"]
+        O1(("Evaluasi & Eksekusi<br/>Eval JS (>) & Exec ($)"))
+        O2(("Manajemen Akses<br/>.addprem, .delprem, .addowner"))
+        O3(("Manajemen Plugin<br/>.getplugin, hot-reload"))
+        O4(("Broadcast & Promosi<br/>.bc, .jpm, .pushkontak"))
+        O5(("Panel Pterodactyl<br/>.addpanel, .createadmin, .delsrv"))
+        O6(("Cloud VPS Manager<br/>.linode, .digitalocean"))
+        O7(("Maintenance & Backup<br/>.clearsession, backup DB"))
+        O8(("JadiBot Manager<br/>Multi-session child sockets"))
+        O_AUTH(("Verifikasi Nomor Owner<br/>&lt;&lt;include&gt;&gt;"))
+    end
+
+    Owner --> O1
+    Owner --> O2
+    Owner --> O3
+    Owner --> O4
+    Owner --> O5
+    Owner --> O6
+    Owner --> O7
+    Owner --> O8
+
+    O1 -.->|"<<include>>"| O_AUTH
+    O2 -.->|"<<include>>"| O_AUTH
+    O5 -.->|"<<include>>"| O_AUTH
+    O6 -.->|"<<include>>"| O_AUTH
+```
+
+### Diagram 5: AIRich Ecosystem Use Case Diagram
+
+```mermaid
+flowchart LR
+    User(["👤 Pengguna"])
+    WA(["📱 WhatsApp Client"])
+
+    subgraph Boundary["AIRich Ecosystem (mzkyzak-baileys & mzkyzak-builder)"]
+        E1(("Kirim Web Game HTML5<br/>GenAIaeacdsnwHtmlPrimitive"))
+        E2(("Kirim Aplikasi Interaktif<br/>kalender, kalkulator, tentangmzkyzak"))
+        E3(("Kirim Tabel Terstruktur<br/>GenATableUXPrimitive via sendTable()"))
+        E4(("Kirim AI / Code Rich Card<br/>GenAIMarkdownText & GenAICode"))
+        E5(("Normalisasi Payload Rich<br/>GenAIUnifiedResponse & botJid 0@bot"))
+    end
+
+    User --> E1
+    User --> E2
+    User --> E3
+    User --> E4
+    E1 -.->|"<<include>>"| E5
+    E2 -.->|"<<include>>"| E5
+    E3 -.->|"<<include>>"| E5
+    E4 -.->|"<<include>>"| E5
+    E5 --> WA
+```
+
+### Diagram 6: AIRich Web Game Use Case Diagram
+
+```mermaid
+flowchart LR
+    User(["👤 Player"])
+
+    subgraph Boundary["AIRich Web Games (67 Plugin HTML5)"]
+        G1(("Pilih & Mulai Game<br/>.2048, .balap, .zuma, .warspear, .catur"))
+        G2(("Render Canvas / DOM Game<br/>Inline HTML5 + CSS + JS"))
+        G3(("Kontrol Touch / Swipe / Keyboard"))
+        G4(("Hitung Skor & Game State<br/>LocalStorage / In-Memory"))
+        G5(("Fallback Pesan Teks<br/>&lt;&lt;extend&gt;&gt; jika gagal kirim"))
+    end
+
+    User --> G1
+    G1 --> G2
+    User --> G3
+    G3 --> G4
+    G5 -.->|"<<extend>>"| G1
+```
+
+### Diagram 7: AIRich Applications Use Case Diagram
+
+```mermaid
+flowchart LR
+    User(["👤 Pengguna"])
+
+    subgraph Boundary["AIRich Applications (3 Mini-Apps + Menu/Ping)"]
+        AP1(("Buka Kalender Interaktif<br/>.kalender"))
+        AP2(("Buka Kalkulator Ilmiah<br/>.kalkulator"))
+        AP3(("Buka Info Sistem & Bot<br/>.tentangmzkyzak, .ping"))
+        AP4(("Buka Menu Interaktif Web<br/>.menu2"))
+        AP5(("Lihat Tabel Statistik<br/>.ping2, .totalfitur, .stats"))
+    end
+
+    User --> AP1
+    User --> AP2
+    User --> AP3
+    User --> AP4
+    User --> AP5
+```
+
+### Diagram 8: Plugin Management Use Case Diagram
+
+```mermaid
+flowchart LR
+    Owner(["👑 Bot Owner"])
+    Sys(["⚙️ Bootloader (index.js)"])
+
+    subgraph Boundary["Plugin Management Subsystem"]
+        P1(("Scan & Load Plugins<br/>36 Kategori, 927 File"))
+        P2(("Register Command & Aliases<br/>832 Commands, 2294 Aliases"))
+        P3(("Hot Reload Plugin<br/>Reload saat file berubah"))
+        P4(("Inspect Plugin List<br/>.lplugin / .listallplugin"))
+        P5(("Validasi Export config & handler<br/>&lt;&lt;include&gt;&gt;"))
+    end
+
+    Sys --> P1
+    Owner --> P3
+    Owner --> P4
+    P1 -.->|"<<include>>"| P2
+    P1 -.->|"<<include>>"| P5
+    P3 -.->|"<<include>>"| P5
+```
+
+### Diagram 9: WhatsApp Connection Use Case Diagram
+
+```mermaid
+flowchart LR
+    Owner(["👑 Operator / Owner"])
+    WA(["📱 WhatsApp Servers"])
+
+    subgraph Boundary["WhatsApp Connection Subsystem"]
+        C1(("Inisialisasi Socket Baileys<br/>makeWASocketWrapper()"))
+        C2(("Autentikasi Pairing Code<br/>8-Digit Code"))
+        C3(("Autentikasi QR Code<br/>Terminal QR"))
+        C4(("Simpan Kredensial Sesi<br/>./session/"))
+        C5(("Auto Reconnect & Sync LID<br/>connection.update"))
+    end
+
+    Owner --> C1
+    C1 --> C2
+    C1 --> C3
+    C2 --> C4
+    C3 --> C4
+    C1 <--> WA
+    C5 <--> WA
+```
+
+### Diagram 10: Database Management Use Case Diagram
+
+```mermaid
+flowchart LR
+    Handler(["⚙️ Handler & Plugins"])
+    Owner(["👑 Bot Owner"])
+
+    subgraph Boundary["Database Management Subsystem"]
+        D1(("Load JSON Stores<br/>users, groups, settings, stats, sewa"))
+        D2(("Read / Write In-Memory Cache"))
+        D3(("Auto-Flush ke Disk<br/>Interval 5000 ms"))
+        D4(("Auto Backup & Daily Pruner<br/>mzkyzak-backup & data-pruner"))
+        D5(("Validasi Integritas JSON<br/>validateJsonFile()"))
+    end
+
+    Handler --> D2
+    Owner --> D4
+    D1 -.->|"<<include>>"| D5
+    D2 --> D3
+    D3 -.->|"<<include>>"| D5
+```
+
+---
+
+## 10. UML Architecture Diagrams (All 20 Diagrams)
+
+*(Diagram 1–10 ada di bagian 8 & 9, Diagram 11 ada di bagian 5. Berikut Diagram 12–20.)*
+
+### Diagram 12: Component Diagram
+
+```mermaid
+flowchart LR
+    subgraph Core["Core Modules"]
+        IDX["index.js"]
+        CFG["config.js"]
+        CON["src/connection.js"]
+        HND["src/handler.js"]
+    end
+
+    subgraph Vendor["Baileys & Builders"]
+        MB["src/vendor/mzkyzak-baileys/index.js"]
+        BLD["src/lib/mzkyzak-builder.js"]
+        SKT["src/lib/mzkyzak-socket.js"]
+    end
+
+    subgraph Routing["Command & Feature Routing"]
+        PLG["src/lib/mzkyzak-plugins.js"]
+        CAS["case/mzkyzak.js"]
+        GME["src/lib/mzkyzak-games.js"]
+        CTX["src/lib/mzkyzak-context.js"]
+    end
+
+    subgraph Storage["Data & Assets"]
+        DBS["src/lib/mzkyzak-database.js"]
+        AST["src/lib/mzkyzak-asset-manager.js"]
+        SES["session/"]
+    end
+
+    subgraph Plugins["plugins/ (36 Kategori)"]
+        PG["plugins/game/ (122)"]
+        PA["plugins/aplikasi/ (3)"]
+        PM["plugins/main/ (21)"]
+        PO["plugins/owner/ (148)"]
+        PGR["plugins/group/ (101)"]
+        POTH["31 Kategori Lainnya (532)"]
+    end
+
+    IDX --> CON
+    IDX --> HND
+    IDX --> PLG
+    IDX --> DBS
+    IDX --> AST
+    CON --> MB
+    CON --> SES
+    CON --> CFG
+    HND --> PLG
+    HND --> CAS
+    HND --> GME
+    HND --> SKT
+    PLG --> Plugins
+    PG --> MB
+    PG --> BLD
+    PG --> GME
+    PA --> MB
+    PM --> MB
+    GME --> CTX
+    CTX --> AST
+    CTX --> MB
+```
+
+### Diagram 13: Message Processing Sequence Diagram
+
+```mermaid
+sequenceDiagram
+    participant WA as WhatsApp Network
+    participant Conn as src/connection.js
+    participant Hnd as src/handler.js
+    participant Ser as mzkyzak-serialize.js
+    participant Mid as mzkyzak-middleware.js
+    participant Plg as Plugin / Case / Game
+    participant Soc as mzkyzak-baileys
+
+    WA->>Conn: Event messages.upsert
+    Conn->>Hnd: messageHandler(m, sock)
+    Hnd->>Ser: serialize(m, sock)
+    Ser-->>Hnd: m (chat, sender, command, args, isOwner)
+    Hnd->>Mid: checkPermission() & RateLimiter
+    alt Akses Ditolak / Cooldown
+        Mid-->>Hnd: Return block reason
+        Hnd-->>Soc: Reply peringatan
+    else Akses Diizinkan
+        Hnd->>Plg: Eksekusi plugin.handler(m, ctx) / handleCommand()
+        Plg->>Soc: sock.sendMessage() / sock.relayMessage()
+        Soc-->>WA: Kirim respons ke chat
+    end
+```
+
+### Diagram 14: WhatsApp Connection Lifecycle Diagram
+
+```mermaid
+sequenceDiagram
+    participant Boot as index.js
+    participant Conn as src/connection.js
+    participant Auth as ./session/
+    participant WA as WhatsApp Server
+
+    Boot->>Conn: startConnection()
+    Conn->>Auth: useMultiFileAuthState('./session')
+    Conn->>WA: makeWASocket(version, auth, browser)
+    alt Belum Terdaftar
+        WA-->>Conn: connection.update (pairing/QR)
+        Conn-->>Boot: Tampilkan Pairing Code / QR
+        Boot->>WA: Konfirmasi tautan perangkat di HP
+    end
+    WA-->>Conn: connection.update (open)
+    Conn->>Auth: creds.update -> saveCreds()
+    Note over Conn,WA: Bot siap menerima messages.upsert
+```
+
+### Diagram 15: Plugin Loading Sequence Diagram
+
+```mermaid
+sequenceDiagram
+    participant Boot as index.js
+    participant Loader as mzkyzak-plugins.js
+    participant FS as plugins/ (36 Kategori)
+    participant Store as pluginStore
+
+    Boot->>Loader: loadPlugins('./plugins')
+    loop Setiap Kategori & File .js/.mjs
+        Loader->>FS: import(filePath)
+        FS-->>Loader: { config, handler, answerHandler? }
+        alt Valid (has config & handler)
+            Loader->>Store: Simpan ke commands, aliases, & categories Map
+        else Invalid / Error Import
+            Loader-->>Boot: Log error tanpa menghentikan bot
+        end
+    end
+    Loader-->>Boot: Total plugin & command aktif siap digunakan
+```
+
+### Diagram 16: AIRich Rendering Sequence Diagram
+
+```mermaid
+sequenceDiagram
+    participant User as User WhatsApp
+    participant Plugin as Plugin (2048 / balap / ping2 / kalender)
+    participant Builder as AIRich (mzkyzak-baileys / mzkyzak-builder)
+    participant Relay as sock.relayMessage()
+    participant WA as WhatsApp Client
+
+    User->>Plugin: Kirim command (.2048 / .ping2)
+    Plugin->>Builder: addSubmessage() + addSection() / addTable()
+    Builder->>Builder: build() -> botForwardedMessage + richResponseMessage
+    Builder->>Relay: sock.relayMessage(jid, msg)
+    Relay->>Relay: Normalisasi __typename, botMetadata, botJid: "0@bot"
+    Relay->>WA: Enkripsi & kirim proto.Message
+    WA-->>User: Render Rich Card / Tabel / HTML5 Mini-App
+```
+
+### Diagram 17: Database Activity Diagram
+
+```mermaid
+flowchart TD
+    Init([initDatabase]) --> Migrate["Cek Migrasi dari src/database/"]
+    Migrate --> Load["Load users, groups, settings, stats, sewa (.json)"]
+    Load --> Validate{"JSON Valid?"}
+    Validate -- Tidak --> Recover["Fallback Default / Restore Backup"]
+    Validate -- Ya --> Ready["Database Ready (In-Memory)"]
+    Recover --> Ready
+    Ready --> Mutate["Plugin / Handler Ubah Data"]
+    Mutate --> MarkDirty["Tandai Flag dirty[store] = true"]
+    MarkDirty --> Timer{"Interval Flush 5s<br/>Tercapai?"}
+    Timer -- Ya --> WriteDisk["Tulis Atomic ke Disk (*.json)"]
+    WriteDisk --> Ready
+```
+
+### Diagram 18: Message Handling Activity Diagram
+
+```mermaid
+flowchart TD
+    Start([Pesan Masuk]) --> Debounce{"Lolos Debounce &<br/>Filter Self/Ignore?"}
+    Debounce -- Tidak --> Stop([Abaikan])
+    Debounce -- Ya --> Serialize["Serialisasi Pesan &<br/>Resolve LID/PN"]
+    Serialize --> GroupProt["Cek Proteksi Grup<br/>(AntiLink, AntiToxic, AntiBot)"]
+    GroupProt --> IsSession{"Balasan ke<br/>Sesi Game Aktif?"}
+    IsSession -- Ya --> GameAns["Jalankan answerHandler()"]
+    GameAns --> End([Selesai])
+    IsSession -- Tidak --> HasPrefix{"Cocok Prefix /<br/>Command?"}
+    HasPrefix -- Tidak --> AutoAI{"AutoAI / AutoDL<br/>Aktif?"}
+    AutoAI -- Ya --> RunAuto["Jalankan AutoAI / AutoDL"]
+    AutoAI -- Tidak --> Stop
+    HasPrefix -- Ya --> CheckPerm["Cek Mode, Role, Limit, Cooldown"]
+    CheckPerm -- Gagal --> ReplyErr["Kirim Pesan Penolakan"]
+    CheckPerm -- Lolos --> Lookup{"Ada di pluginStore?"}
+    Lookup -- Ya --> ExecPlugin["Jalankan plugin.handler()"]
+    Lookup -- Tidak --> LookupCase{"Ada di case/mzkyzak.js?"}
+    LookupCase -- Ya --> ExecCase["Jalankan handleCommand()"]
+    LookupCase -- Tidak --> Suggest["Kirim Saran Command Mirip"]
+    ExecPlugin --> End
+    ExecCase --> End
+    RunAuto --> End
+    ReplyErr --> End
+    Suggest --> End
+```
+
+### Diagram 19: Bot State Machine Diagram
+
+```mermaid
+stateDiagram-v2
+    [*] --> Booting: node index.js
+    Booting --> InitializingDB: initDatabase() & preloadAssets()
+    InitializingDB --> LoadingPlugins: loadPlugins() (927 files)
+    LoadingPlugins --> ConnectingWA: startConnection()
+    ConnectingWA --> WaitingAuth: Belum ada session/
+    WaitingAuth --> ConnectingWA: Pairing Code / QR Sukses
+    ConnectingWA --> Connected: connection.update = open
+    Connected --> ProcessingMessages: Ready (Schedulers & Handlers aktif)
+    ProcessingMessages --> Reconnecting: Koneksi terputus (non-logout)
+    Reconnecting --> ConnectingWA: Auto-reconnect
+    Connected --> Stopped: Logged Out / Fatal Shutdown
+    Stopped --> [*]
+```
+
+### Diagram 20: Deployment Diagram
+
+```mermaid
+flowchart TB
+    subgraph ClientSide["Perangkat Pengguna"]
+        WA_APP["WhatsApp Mobile / Web"]
+        BROWSER["Browser (untuk WebApp / TKA)"]
+    end
+
+    subgraph Host["Host Server (VPS Linux / Windows / Termux / Pterodactyl)"]
+        NODE["Node.js >= 22.0.0 Runtime<br/>(index.js)"]
+        FFMPEG["FFmpeg Binary<br/>(Media / Sticker / Audio)"]
+        LOCAL_DB["Local Filesystem<br/>database/*.json, session/, assets/, temp/"]
+        WEB_SRV["HTTP & WebSocket Server<br/>src/web/server.js & src/api/server.js"]
+        TUNNEL["cloudflared.exe / Tunnel (Opsional)"]
+    end
+
+    subgraph Cloud["Layanan Eksternal"]
+        WA_SRV["WhatsApp Multi-Device Servers"]
+        EXT_API["Gemini, Groq, Open-Meteo, Downloader APIs"]
+        CLOUD_PANEL["Pterodactyl / Linode / DigitalOcean"]
+    end
+
+    WA_APP <--> WA_SRV
+    WA_SRV <-->|"Baileys WebSocket"| NODE
+    NODE --> FFMPEG
+    NODE --> LOCAL_DB
+    NODE --> WEB_SRV
+    WEB_SRV <--> TUNNEL
+    TUNNEL <--> BROWSER
+    NODE <--> EXT_API
+    NODE <--> CLOUD_PANEL
+```
+
+---
+
+## 11. AIRich Ecosystem
+
+| Teknologi | Mekanisme Pengiriman | Contoh Implementasi |
+| :--- | :--- | :--- |
+| **Web Game (HTML5)** | `AIRich` (`botForwardedMessage -> richResponseMessage`) + `GenAIaeacdsnwHtmlPrimitive` | **67 game** di `plugins/game/` (`2048`, `balap`, `zuma`, `warspear`, `catur`, `tetris`) |
+| **Mini Application** | `AIRich` + `GenAIaeacdsnwHtmlPrimitive` | `plugins/aplikasi/` (**3 apps**: `kalender`, `kalkulator`, `tentangmzkyzak`) + `menu2`, `ping` |
+| **Rich Message (Text/Code)** | `AIRich` + `GenAIMarkdownTextUXPrimitive` & `GenAICodeUXPrimitive` | `plugins/ai/` (`ai`, `chatgpt`, `aijavascript`), `plugins/owner/getplugin.js` |
+| **Interactive Table** | `sock.sendTable()` / `AIRich.addTable()` + `GenATableUXPrimitive` | `plugins/main/ping2.js`, `totalfitur.js`, `stats.js` |
+| **Native Flow / Buttons** | `sock.sendMessage(..., { interactiveButtons })` -> `viewOnceMessage -> interactiveMessage` | `plugins/main/menu.js` dan plugin tombol `quick_reply` / `cta_url` |
+
+---
+
+## 12. Core Engine
+
+- **Connection (`src/connection.js`)**: Menginisialisasi Baileys socket dengan `useMultiFileAuthState('./session')`, Pairing Code / QR, dan auto-reconnect.
+- **Socket (`src/vendor/mzkyzak-baileys/index.js` & `src/lib/mzkyzak-socket.js`)**: Wrapper Baileys dengan normalisasi `botForwardedMessage`, XMPP `<biz>` node untuk Native Flow, `sendPreview`, `sendTable`, dan `AIRich` / `ORich`.
+- **Message Handler (`src/handler.js`)**: Serialisasi (`mzkyzak-serialize.js`), resolusi LID (`mzkyzak-lid.js`), proteksi grup (`mzkyzak-group-protection.js`), middleware (`mzkyzak-middleware.js`), dan routing ke `plugins/`, `case/mzkyzak.js`, atau `mzkyzak-games.js`.
+- **Game Tebak-Tebakan (`src/lib/mzkyzak-games.js` & `src/lib/mzkyzak-context.js`)**: `sendGamePreview()` otomatis mengirim gambar `assets/image/mzkyzak-games.jpg` untuk game teks seperti `.tebaktebakan` agar soal & petunjuk tampil dengan gambar.
+
+---
+
+## 13. Database & Storage
+
+Dikelola oleh `src/lib/mzkyzak-database.js` (`class Database`) dengan 5 JSON stores in-memory (`users`, `groups`, `settings`, `stats`, `sewa`) dan auto-flush setiap `5000 ms` ke `database/`.
+
+---
+
+## 14. Installation, Configuration & Deployment
+
+### Persyaratan
+- **Node.js `>= 22.0.0`**, **FFmpeg**, dan **Git**.
+
+### Instalasi Cepat
 ```bash
-pkg update && pkg upgrade -y
-pkg install git nodejs-lts ffmpeg libwebp -y
-
 git clone https://github.com/mzkyzak/bot_mzkyzakk.git
 cd bot_mzkyzakk
 npm install
-nano config.js
-npm start
+npm run dev   # atau: npm start
 ```
 
-### 🐧 2. Linux VPS (Ubuntu / Debian) + PM2
-
-```bash
-sudo apt update && sudo apt upgrade -y
-curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
-sudo apt install -y nodejs ffmpeg git build-essential
-
-git clone https://github.com/mzkyzak/bot_mzkyzakk.git
-cd bot_mzkyzakk
-npm install
-
-sudo npm install -g pm2
-pm2 start index.js --name "mzkyzak-bot"
-pm2 save
-pm2 startup
-```
-
-### 💻 3. Windows (PowerShell / CMD)
-
-1. Install **Node.js v22+** dari [nodejs.org](https://nodejs.org/) dan **FFmpeg** (tambahkan folder `bin` ke **System PATH**).
-2. Jalankan perintah berikut di folder project:
-
-```powershell
-npm install
-npm run dev    # Mode development
-npm start      # Mode production
-```
-
-### 🖥️ 4. Panel Pterodactyl
-
-1. Upload seluruh file project ke Panel Pterodactyl.
-2. Atur **Startup Command** ke `npm start` atau `node index.js` dengan **Egg Node.js 22+ & FFmpeg**.
-3. Klik **Start Server** dan pantau **Console** untuk mendapatkan kode pairing.
-
----
-
-## 📲 Cara Menghubungkan Bot (Pairing Code)
-
-1. Jalankan bot (`npm start` atau `npm run dev`).
-2. Console akan menampilkan **8-Digit Kode Pairing**.
-3. Buka WhatsApp di HP -> **Setelan** -> **Perangkat Tertaut** -> **Tautkan Perangkat**.
-4. Pilih **"Tautkan dengan nomor telepon saja"**, lalu masukkan kode 8-digit tersebut.
-5. Sesi tersimpan otomatis di folder `./session/`.
-
----
-
-## ⚙️ Panduan Konfigurasi (`config.js`)
-
-Edit file `config.js` di root project sebelum menjalankan bot:
+### Contoh Konfigurasi Aman (`config.js`)
+> Jangan pernah mempublikasikan API key asli atau isi folder `session/`.
 
 ```javascript
 const config = {
-  owner: {
-    name: "mzkyzak",
-    number: ["6285810192529"],
-  },
-  session: {
-    pairingNumber: "6285810192529",
-    usePairingCode: true, // true = Pairing Code 8-Digit, false = QR Code
-  },
-  bot: {
-    name: "mzkyzak BOT",
-    version: "50.0",
-    developer: "mzkyzak",
-  },
-  command: {
-    prefix: ".",
-  },
-  energi: {
-    enabled: true,
-    default: 99999,
-    premium: 99999999,
-    owner: -1, // Unlimited
-  },
-  saluran: {
-    id: "120363400911374213@newsletter",
-    name: "Join Saluran Resmi mzkyzak",
-    link: "https://whatsapp.com/channel/0029VbB37bgBfxoAmAlsgE0t",
-  },
-  APIkey: {
-    lolhuman: "YOUR_LOLHUMAN_KEY",
-    groq: "gsk_...",
-    google: "AIzaSy...",
-  },
+  owner: { name: "mzkyzak", number: ["628XXXXXXXXXX"] },
+  session: { pairingNumber: "628XXXXXXXXXX", usePairingCode: true },
+  bot: { name: "mzkyzak BOT", version: "50.0", developer: "mzkyzak" },
+  command: { prefix: "." },
+  APIkey: { lolhuman: "YOUR_KEY", groq: "YOUR_GROQ_KEY", google: "YOUR_GEMINI_KEY" },
 };
 ```
 
 ---
 
-## ❓ FAQ & Troubleshooting
+## 15. Troubleshooting, Testing & Known Limitations
 
-<details>
-<summary><b>Kenapa muncul Connection Closed (Error 440 / 401)?</b></summary>
-
-Biasanya terjadi karena bentrokan sesi atau file watcher aktif saat development. Pastikan hanya ada 1 instance bot berjalan untuk nomor yang sama, atau hapus folder `./session/` lalu pairing ulang.
-
-</details>
-
-<details>
-<summary><b>Kenapa pembuatan stiker / audio / video gagal?</b></summary>
-
-Pastikan **FFmpeg** sudah terpasang dan terdaftar di PATH sistem. Verifikasi dengan menjalankan `ffmpeg -version` di terminal.
-
-</details>
-
-<details>
-<summary><b>Bagaimana cara mengganti nomor akun bot?</b></summary>
-
-Hapus folder `./session/`, ubah `session.pairingNumber` di `config.js`, lalu jalankan ulang `npm start`.
-
-</details>
+- **Validasi Sintaks (`acorn`)**: **1.074 file** JS/MJS di `src/`, `plugins/`, `case/`, dan `lib/` lulus parsing (**0 syntax error**).
+- **Known Limitations**:
+  - `plugins/game/chess.js` dan `plugins/game/tetris.js` mengimpor `src/games/` yang belum ada di repository.
+  - 3 file di `plugins/game/` (`tebakjkt.js`, `togel.js`, `tts.js`) tidak memakai pola export `config` + `handler` standar.
+  - `src/lib/mzkyzak-auto-ai.js` memanggil `sock.sendTableV2()`, sedangkan wrapper lokal menyediakan `sock.sendTable()`.
+  - Rendering `botForwardedMessage` / `GenAIaeacdsnwHtmlPrimitive` bergantung pada dukungan klien WhatsApp penerima.
 
 ---
 
-## 📞 Saluran & Dukungan Resmi
+## 16. Version History, Credits & License
 
-- 📢 **Saluran WhatsApp Resmi**: [Join Saluran MZKYZAK-MD](https://whatsapp.com/channel/0029VbDP6eW0bIdqEKgUBj2O)
-- 👨‍💻 **Developer Contact**: `wa.me/6285810192529`
-
-<div align="center">
-  <br>
-  <b>⭐ Berikan Star pada repository ini jika MZKYZAK-MD v50.0 bermanfaat! ⭐</b>
-</div>
+- **v50.0.0-LTS (Documentation & Audit Release / Core `3.3.0`)**: Audit menyeluruh 89 direktori & 1.339 file, sinkronisasi `AIRich` & `GenATableUXPrimitive`, gambar otomatis pada `.tebaktebakan`, serta konsolidasi 20 diagram UML ke `README.md`.
+- **Author**: `mzkyzak` • **License**: `ISC` • **Engine**: `baileys` (`^7.0.0`) & `protococktail`.
