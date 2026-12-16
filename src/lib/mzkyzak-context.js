@@ -85,6 +85,20 @@ function getRpgContextInfo(title, body) {
 }
 
 async function sendGamePreview(sock, jid, text, title, body, options) {
+  if (gameThumbBuffer && typeof sock?.sendMessage === "function") {
+    try {
+      const sent = await sock.sendMessage(
+        jid,
+        {
+          image: gameThumbBuffer,
+          caption: text,
+          contextInfo: _saluranCtx(),
+        },
+        options,
+      );
+      if (sent?.key) return sent;
+    } catch {}
+  }
   const msgId = await sock.sendPreview(
     jid,
     {

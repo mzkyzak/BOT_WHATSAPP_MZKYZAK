@@ -1506,7 +1506,7 @@ class AIRich extends BaseBuilder {
                 deviceListMetadata: {},
                 deviceListMetadataVersion: 2,
                 botMetadata: {
-                    messageDisclaimerText: this._title,
+                    messageDisclaimerText: this._title ?? '',
                     richResponseSourcesMetadata: { sources: this._richResponseSources },
                     ...notif,
                 },
@@ -1518,7 +1518,7 @@ class AIRich extends BaseBuilder {
                         messageType: 1,
                         submessages: includesSubmessages ? await waitAllPromises(this._submessages) : [],
                         unifiedResponse: {
-                            data: includesUnifiedResponse ? Buffer.from(JSON.stringify({ response_id: crypto.randomUUID(), sections })).toString('base64') : '',
+                            data: includesUnifiedResponse ? Buffer.from(JSON.stringify({ __typename: 'GenAIUnifiedResponse', response_id: crypto.randomUUID(), sections })).toString('base64') : '',
                         },
                         contextInfo: {
                             ...forward,
@@ -2252,6 +2252,7 @@ class AIRich extends BaseBuilder {
 
     static newLayout(name, data, extra = {}) {
         return {
+            __typename: 'GenAIUnifiedResponseSection',
             ...extra,
             view_model: {
                 [Array.isArray(data) ? 'primitives' : 'primitive']: data,
