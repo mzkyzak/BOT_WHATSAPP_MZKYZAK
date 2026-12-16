@@ -16,7 +16,7 @@
   <b>MZKYZAK-MD v50.0</b> adalah WhatsApp Bot Multi-Device modern dengan arsitektur <b>Modular Plugin System (36 Kategori)</b> dan <b>Dynamic Case Handler</b>. Dirancang untuk kecepatan respon tinggi, stabilitas jangka panjang, serta pengalaman visual interaktif (<i>Native Flow Buttons, Carousel, AI Rich Response, Voice Note Menu, & Live Weather</i>).
 </p>
 
-[Instalasi](#-panduan-instalasi--deployment) • [Konfigurasi](#%EF%B8%8F-panduan-konfigurasi-configjs) • [Daftar Fitur](#-daftar-fitur-lengkap-v500) • [Troubleshooting](#-faq--troubleshooting)
+[Instalasi](#-panduan-instalasi--deployment) • [Arsitektur & Tata Proses](#-arsitektur--tata-proses-sistem) • [Ekosistem Bot Rich](#-ekosistem-bot-rich-game-web-aplikasi-tabel--attack) • [Konfigurasi](#%EF%B8%8F-panduan-konfigurasi-configjs) • [Daftar Fitur](#-daftar-fitur-lengkap-v500) • [Troubleshooting](#-faq--troubleshooting)
 
 </div>
 
@@ -35,6 +35,96 @@
 | 🛡️ **Multi-Layer Group Defense** | AntiLink, AntiLinkGc, AntiTagSW, AntiViewOnce, AntiDelete, AntiToxic (Auto Warn/Kick), AntiBot, & AntiCall. |
 | ⚔️ **Full RPG Game & Clan War** | Sistem RPG lengkap (Mining, Fishing, Dungeon, Crafting), 30+ Game Tebak-tebakan & Mini-App, serta Clan War. |
 | 📱 **Lintas Platform** | Berjalan lancar di Linux VPS (Ubuntu/Debian), Windows PowerShell, Android Termux, & Pterodactyl Panel. |
+
+---
+
+## 🔄 Arsitektur & Tata Proses Sistem
+
+Berikut adalah alur pemrosesan pesan masuk secara menyeluruh dari `index.js` hingga eksekusi plugin, case, game session, dan pengiriman respons ke WhatsApp:
+
+```mermaid
+flowchart TD
+    WA["WhatsApp Server (Baileys WebSocket)"] --> CONN["src/connection.js<br/>startConnection() & Socket Wrapper"]
+    CONN --> INDEX["index.js<br/>Init DB, Schedulers, Asset Manager, & Web Server"]
+    INDEX --> HANDLER["src/handler.js<br/>messageHandler(m, sock)"]
+
+    HANDLER --> SER["src/lib/mzkyzak-serialize.js<br/>Serialize Message & Resolve LID/JID"]
+    SER --> PROT["src/lib/mzkyzak-group-protection.js<br/>AntiLink, AntiToxic, AntiDelete, AntiViewOnce"]
+    PROT --> MID["src/lib/mzkyzak-middleware.js<br/>RateLimiter, Permission, & BotMode Check"]
+
+    MID --> ROUTE{"Routing Eksekusi"}
+    ROUTE -->|"Command Plugin"| PLUG["src/lib/mzkyzak-plugins.js<br/>927 Plugins (36 Kategori)"]
+    ROUTE -->|"Case Command"| CASE["case/mzkyzak.js<br/>handleCommand()"]
+    ROUTE -->|"Reply Sesi Game"| GAME["src/lib/mzkyzak-games.js<br/>answerHandler() & Similarity Check"]
+
+    PLUG --> OUT["Output Engine<br/>src/vendor/mzkyzak-baileys/index.js"]
+    CASE --> OUT
+    GAME --> OUT
+
+    OUT -->|"Text / Image / Audio / NativeFlow"| WA
+    OUT -->|"AIRich / sendTable / botForwardedMessage"| WA
+```
+
+### Tata Proses Penanganan Pesan & Session
+1. **Inisialisasi (`index.js`)**: Memuat database (`mzkyzak-database.js`), asset gambar/audio ke memori (`mzkyzak-asset-manager.js`), seluruh plugin (`loadPlugins`), serta scheduler (sholat, sewa, memory monitor, temp cleaner).
+2. **Koneksi & Wrapper (`src/connection.js` + `src/vendor/mzkyzak-baileys/index.js`)**: Membungkus socket Baileys resmi dengan ekstensi `sock.sendMessage` (Native Flow buttons), `sock.sendPreview`, `sock.sendTable`, dan `AIRich` + normalisasi `sock.relayMessage`.
+3. **Middleware & Proteksi (`src/handler.js`)**: Setiap pesan diserialisasi, dicek proteksi grup, lalu diperiksa izin akses (`isOwner`, `isPremium`, `isGroup`, `botmode`, dan `RateLimiterMemory`).
+4. **Eksekusi**: Jika cocok dengan command di `plugins/`, handler plugin dijalankan; jika tidak, dicek ke `case/mzkyzak.js`; jika merupakan balasan ke sesi game aktif, diteruskan ke `answerHandler`.
+
+---
+
+## 🧩 Ekosistem Bot Rich (Game Web, Aplikasi, Tabel & Attack)
+
+Bot ini menggunakan protokol **AI Rich Response (`botForwardedMessage` -> `richResponseMessage`)** yang disatukan antara `src/vendor/mzkyzak-baileys/index.js` dan `src/lib/mzkyzak-builder.js` agar kompatibel dengan klien WhatsApp modern:
+
+```mermaid
+sequenceDiagram
+    participant U as User WhatsApp
+    participant H as src/handler.js
+    participant P as Plugin (Game / Aplikasi / Main / Attack)
+    participant B as AIRich Builder / mzkyzak-baileys
+    participant W as WhatsApp Client
+
+    U->>H: Kirim command (.balap / .2048 / .ping2 / .kalender / .lock)
+    H->>P: Jalankan handler(m, { sock })
+    P->>B: Susun submessages + sections (GenAIUnifiedResponse)
+    Note over B: Normalisasi botMetadata, GenAIUnifiedResponseSection,<br/>botJid: "0@bot", & GenATableUXPrimitive (untuk tabel)
+    B->>W: sock.relayMessage(jid, botForwardedMessage)
+    W-->>U: Render Rich Card / Tabel / Game HTML5 Interaktif
+```
+
+| Kategori Rich | Contoh Plugin | Tipe Primitive / Komponen | Fungsi Utama |
+| :--- | :--- | :--- | :--- |
+| 🎮 **Game Web HTML5** | `2048`, `balap`, `zuma`, `warspear`, `catur`, `tetris`, `dino`, `snake`, `ludo`, `uno` | `GenAIaeacdsnwHtmlPrimitive` | Game HTML5/Canvas interaktif langsung di dalam pesan Rich WhatsApp. |
+| 📱 **Aplikasi Rich** | `kalender`, `kalkulator`, `tentangmzkyzak` | `GenAIaeacdsnwHtmlPrimitive` | Mini-app utilitas interaktif (kalender, kalkulator, info sistem). |
+| 📊 **Tabel & System Info** | `ping2`, `totalfitur`, `sock.sendTable()` | `GenATableUXPrimitive` + `GenAIMarkdownTextUXPrimitive` | Menampilkan metrik sistem, distribusi fitur, & data terstruktur dalam tabel bawaan WA. |
+| 🛡️ **Security / Attack Card** | `lock.js` | `GenAIaeacdsnwHtmlPrimitive` + `capabilityMetadata` | Pengujian struktur kartu Rich & payload proteksi. |
+| 🤖 **AI & Downloader Rich** | `ai`, `chatgpt`, `play2`, `spotify2`, `tiktokdl` | `GenAIMarkdownTextUXPrimitive` & `GenAICodeUXPrimitive` | Respon AI dengan blok kode, tip, dan hasil pencarian interaktif. |
+
+### Alur State Game Tebak-Tebakan (`mzkyzak-games.js` & `mzkyzak-context.js`)
+
+```mermaid
+stateDiagram-v2
+    [*] --> CekSesi: User ketik .tebaktebakan / .tebakgambar
+    CekSesi --> KirimSoal: Tidak ada sesi aktif di chat
+    CekSesi --> Tolak: Sesi masih berlangsung
+
+    state KirimSoal {
+        [*] --> GambarSoal: hasImage = true (tebakgambar, dll)
+        [*] --> GambarDefault: hasImage = false (tebaktebakan -> mzkyzak-games.jpg)
+    }
+
+    KirimSoal --> MenungguJawaban: Timer aktif + Hint awal dikirim
+    MenungguJawaban --> Menang: Jawaban cocok (Reward Limit, Koin, EXP + Bonus Kilat)
+    MenungguJawaban --> HampirBenar: Similarity tinggi (Kirim % kemiripan)
+    MenungguJawaban --> Salah: Jawaban salah (Progressive Hint +1)
+    MenungguJawaban --> Menyerah: User ketik "nyerah"
+    MenungguJawaban --> Timeout: Waktu habis (Kirim jawaban benar)
+
+    Menang --> [*]
+    Menyerah --> [*]
+    Timeout --> [*]
+```
 
 ---
 
@@ -182,8 +272,8 @@ Bot ini dilengkapi **1.300+ fitur & command** yang terbagi ke dalam **36 Kategor
 pkg update && pkg upgrade -y
 pkg install git nodejs-lts ffmpeg libwebp -y
 
-git clone https://github.com/mzkyzak/BOT_WHATSAPP_MZKYZAK.git
-cd BOT_WHATSAPP_MZKYZAK
+git clone https://github.com/mzkyzak/bot_mzkyzakk.git
+cd bot_mzkyzakk
 npm install
 nano config.js
 npm start
@@ -196,8 +286,8 @@ sudo apt update && sudo apt upgrade -y
 curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
 sudo apt install -y nodejs ffmpeg git build-essential
 
-git clone BOT_WHATSAPP_MZKYZAK](https://github.com/mzkyzak/BOT_WHATSAPP_MZKYZAK.git)
-cd BOT_WHATSAPP_MZKYZAK
+git clone https://github.com/mzkyzak/bot_mzkyzakk.git
+cd bot_mzkyzakk
 npm install
 
 sudo npm install -g pm2

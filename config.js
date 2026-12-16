@@ -20,7 +20,7 @@ const config = {
 
   bot: {
     name: "mzkyzak BOT", // Nama bot
-    version: "30,0", // Versi bot
+    version: "50,0", // Versi bot
     developer: 'Taufiq ikhsan muzaky', // Nama developer
   },
 
