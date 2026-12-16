@@ -182,8 +182,8 @@ Bot ini dilengkapi **1.300+ fitur & command** yang terbagi ke dalam **36 Kategor
 pkg update && pkg upgrade -y
 pkg install git nodejs-lts ffmpeg libwebp -y
 
-git clone https://github.com/mzkyzak/bot_mzkyzakk.git
-cd bot_mzkyzakk
+git clone https://github.com/mzkyzak/BOT_WHATSAPP_MZKYZAK.git
+cd BOT_WHATSAPP_MZKYZAK
 npm install
 nano config.js
 npm start
@@ -196,8 +196,8 @@ sudo apt update && sudo apt upgrade -y
 curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
 sudo apt install -y nodejs ffmpeg git build-essential
 
-git clone https://github.com/mzkyzak/bot_mzkyzakk.git
-cd bot_mzkyzakk
+git clone BOT_WHATSAPP_MZKYZAK](https://github.com/mzkyzak/BOT_WHATSAPP_MZKYZAK.git)
+cd BOT_WHATSAPP_MZKYZAK
 npm install
 
 sudo npm install -g pm2
