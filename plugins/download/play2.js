@@ -19,7 +19,7 @@
 import { createDecipheriv, randomUUID } from 'crypto';
 import { spawn } from 'child_process';
 import yts from 'yt-search';
-import sharp from 'sharp';
+import sharp from '../../src/lib/mzkyzak-image.js';
 import { AIRich } from "mzkyzak";
 import te from "../../src/lib/mzkyzak-error.js";
 

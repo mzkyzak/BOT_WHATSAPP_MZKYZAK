@@ -25,7 +25,7 @@ import config from '../../config.js';
 import { createDecipheriv, randomUUID } from 'crypto';
 import { spawn } from 'child_process';
 import yts from 'yt-search';
-import sharp from 'sharp';
+import sharp from '../../src/lib/mzkyzak-image.js';
 import fs from 'fs/promises';
 import os from 'os';
 import path from 'path';

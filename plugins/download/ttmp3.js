@@ -1,9 +1,17 @@
 import ttdown from "../../src/scraper/tiktok.js";
 import axios from "axios";
+import fs from "fs";
+import path from "path";
+import { createRequire } from "module";
 import ffmpeg from "fluent-ffmpeg";
-import ffmpegInstaller from "@ffmpeg-installer/ffmpeg";
 import { saluranCtx } from "../../src/lib/mzkyzak-context.js";
-ffmpeg.setFfmpegPath(ffmpegInstaller.path);
+try {
+  const req = createRequire(import.meta.url);
+  const ffmpegInstaller = req("@ffmpeg-installer/ffmpeg");
+  if (ffmpegInstaller?.path && fs.existsSync(ffmpegInstaller.path)) {
+    ffmpeg.setFfmpegPath(ffmpegInstaller.path);
+  }
+} catch {}
 
 const pluginConfig = {
   name: ["ttmp3"],

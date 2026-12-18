@@ -321,7 +321,22 @@ async function getVideoInfo(url) {
 async function getMediaWithFallback(url, type = "video") {
   const errors = [];
 
-  // Engine 1: BTCH / YtDownloader (Paling stabil & anti-429)
+  // Engine 1: Local yt-dlp + ffmpeg (H.264 + AAC untuk WhatsApp)
+  try {
+    console.log(`[YTMP4] Mencoba Engine 1 (yt-dlp ${type})...`);
+    const { ytDlpExtractAudio, ytDlpExtractVideo } = await import("../../lib/awang-ytdlp.js");
+    const outPath = type === "video" ? await ytDlpExtractVideo(url) : await ytDlpExtractAudio(url);
+    if (outPath && fs.existsSync(outPath)) {
+      const buffer = fs.readFileSync(outPath);
+      fs.unlink(outPath, () => {});
+      return { title: "YouTube Media", buffer };
+    }
+  } catch (err) {
+    errors.push(`yt-dlp: ${err.message}`);
+    console.warn(`[YTMP4 Engine 1 yt-dlp Gagal]:`, err.message);
+  }
+
+  // Engine 2: BTCH / YtDownloader
   try {
     console.log(`[YTMP4] Mencoba Engine 1 (BTCH ${type})...`);
     const res = await downloadViaBtch(url, type);

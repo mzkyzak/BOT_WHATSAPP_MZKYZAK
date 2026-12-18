@@ -1,5 +1,5 @@
 import axios from "axios";
-import sharp from "sharp";
+import sharp from "../../src/lib/mzkyzak-image.js";
 import instagramDownloader from "../../src/scraper/ig.js";
 
 const pluginConfig = {

@@ -1,4 +1,5 @@
 import axios from "axios";
+import fs from "fs";
 import { createDecipheriv } from "crypto";
 import { ytmp3 as vredenYtmp3 } from "@vreden/youtube_scraper";
 import ytdl, { fallbackToMp3Buffer } from "../../src/scraper/ytdl.js";
@@ -71,6 +72,18 @@ async function savetube(url) {
 
 async function getAudioDownload(url) {
   try {
+    const { ytDlpExtractAudio } = await import("../../lib/awang-ytdlp.js");
+    const outPath = await ytDlpExtractAudio(url);
+    if (outPath && fs.existsSync(outPath)) {
+      const buffer = fs.readFileSync(outPath);
+      fs.unlink(outPath, () => {});
+      return { buffer, title: "Audio", isBuffer: true };
+    }
+  } catch (err) {
+    console.warn("[YTMP3 yt-dlp warning]:", err.message);
+  }
+
+  try {
     const vredenRes = await vredenYtmp3(url, 128);
     if (vredenRes?.status && vredenRes?.download?.url) {
       return { download: vredenRes.download.url, title: vredenRes.metadata?.title || "audio" };
@@ -99,18 +112,23 @@ async function getAudioDownload(url) {
     }
   } catch {}
 
-  const fallback = await ytdl(url, "mp3");
-  if (fallback?.status && fallback?.dl) {
-    return { download: fallback.dl, title: fallback.title, isFallback: true };
-  }
+  try {
+    const fallback = await ytdl(url, "mp3");
+    if (fallback?.status && fallback?.dl) {
+      return { download: fallback.dl, title: fallback.title, isFallback: true };
+    }
+  } catch {}
 
-  throw new Error(fallback?.mess || "Gagal mendapatkan audio download URL");
+  throw new Error("Gagal mendapatkan audio download URL");
 }
 
 async function handler(m, extra = {}) {
   const sock = extra.sock || extra.conn || extra.socket || (m && m.sock) || global.conn || global.sock;
   const rawText = extra.text || (m.args ? m.args.join(" ") : "") || m.text || "";
-  const url = rawText.trim().replace(/^[./#!\w]+\s*/, '').trim() || rawText.trim();
+  const trimmedRaw = rawText.trim();
+  const url = /^https?:\/\//i.test(trimmedRaw)
+    ? trimmedRaw.split(/\s+/)[0]
+    : trimmedRaw.replace(/^[./#!\w]+\s*/, "").trim() || trimmedRaw;
   const prefix = extra.prefix || extra.usedPrefix || m.prefix || ".";
 
   if (!url || (!url.includes("youtube.com") && !url.includes("youtu.be")))
@@ -121,7 +139,18 @@ async function handler(m, extra = {}) {
   try {
     const result = await getAudioDownload(url);
 
-    if (result.isFallback) {
+    if (result.isBuffer && result.buffer) {
+      await sock.sendMessage(
+        m.chat,
+        {
+          audio: result.buffer,
+          mimetype: "audio/mpeg",
+          ptt: false,
+          fileName: `${result.title || "audio"}.mp3`,
+        },
+        { quoted: m },
+      );
+    } else if (result.isFallback) {
       const mp3Buffer = await fallbackToMp3Buffer(result.download);
       await sock.sendMessage(
         m.chat,
